@@ -1,0 +1,1809 @@
+{
+  "version": 2,
+  "scale": "-2 anti-synergy, -1 awkward, 0 neutral, 1 workable, 2 excellent",
+  "notes": "Synonyms are directional. Missing entries are UNKNOWN: the engine uses the ally's own trait profile (healing, peel, dive) as a neutral baseline instead.",
+  "entries": [
+    {
+      "heroId": "black-panther",
+      "allyId": "venom",
+      "synergyScore": 2,
+      "coordinatedDive": 2,
+      "healingCompat": 0,
+      "defensiveSupport": 1,
+      "targetIsolation": 1,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Venom initiates and absorbs the first response, giving Panther a cleaner second-wave kill.",
+      "coordination": [
+        "Let Venom commit first, then dive on the displaced support"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "black-panther",
+      "allyId": "thor",
+      "synergyScore": 2,
+      "coordinatedDive": 2,
+      "healingCompat": 0,
+      "defensiveSupport": 1,
+      "targetIsolation": 1,
+      "ccCombo": 2,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Hammer stuns set up his burst window and Thor's body blocks the retreat.",
+      "coordination": [
+        "Chain off Hammer Throw stuns rather than diving first"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "black-panther",
+      "allyId": "captain-america",
+      "synergyScore": 1,
+      "coordinatedDive": 2,
+      "healingCompat": 0,
+      "defensiveSupport": 2,
+      "targetIsolation": 0,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Shield covers the disengage and charge creates the same window.",
+      "coordination": [
+        "Dive on the charge angle, exit behind the shield"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "black-panther",
+      "allyId": "psylocke",
+      "synergyScore": 2,
+      "coordinatedDive": 2,
+      "healingCompat": 0,
+      "defensiveSupport": 0,
+      "targetIsolation": 2,
+      "ccCombo": 0,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Two stealth angles split defensive attention and isolate a support.",
+      "coordination": [
+        "Pressure opposite angles so peel cannot cover both"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "black-panther",
+      "allyId": "spider-man",
+      "synergyScore": 2,
+      "coordinatedDive": 2,
+      "healingCompat": 0,
+      "defensiveSupport": 0,
+      "targetIsolation": 2,
+      "ccCombo": 0,
+      "timing": 2,
+      "antiSynergy": false,
+      "reason": "Simultaneous target pressure makes the support's peel tool insufficient.",
+      "coordination": [
+        "Synchronize the dive on the same target"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "black-panther",
+      "allyId": "magik",
+      "synergyScore": 2,
+      "coordinatedDive": 2,
+      "healingCompat": 0,
+      "defensiveSupport": 0,
+      "targetIsolation": 1,
+      "ccCombo": 0,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Her durable burst forces defensive cooldowns he can exploit immediately.",
+      "coordination": [
+        "She forces cooldowns, he confirms the kill"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "black-panther",
+      "allyId": "wolverine",
+      "synergyScore": 1,
+      "coordinatedDive": 1,
+      "healingCompat": 0,
+      "defensiveSupport": 0,
+      "targetIsolation": 0,
+      "ccCombo": 0,
+      "timing": 0,
+      "antiSynergy": false,
+      "reason": "Wolverine commits to tanks, which draws peel while Panther dives the backline.",
+      "coordination": [
+        "Wolverine holds the frontline; Panther takes the backline"
+      ],
+      "confidence": "low"
+    },
+    {
+      "heroId": "black-panther",
+      "allyId": "luna-snow",
+      "synergyScore": 2,
+      "coordinatedDive": 1,
+      "healingCompat": 2,
+      "defensiveSupport": 1,
+      "targetIsolation": 0,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Freeze peel saves his failed commit and burst healing keeps him alive on the exit.",
+      "coordination": [
+        "Dive only when her freeze is available"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "black-panther",
+      "allyId": "mantis",
+      "synergyScore": 2,
+      "coordinatedDive": 1,
+      "healingCompat": 2,
+      "defensiveSupport": 1,
+      "targetIsolation": 0,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Damage boost makes his burst lethal and sleep cancels enemy counter-peel.",
+      "coordination": [
+        "Ask for the damage boost before the commit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "black-panther",
+      "allyId": "adam-warlock",
+      "synergyScore": 2,
+      "coordinatedDive": 1,
+      "healingCompat": 2,
+      "defensiveSupport": 2,
+      "targetIsolation": 0,
+      "ccCombo": 0,
+      "timing": 0,
+      "antiSynergy": false,
+      "reason": "Soul bond negates his blow-up risk; revive covers a failed trade.",
+      "coordination": [
+        "Dive while soul bond is active"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "black-panther",
+      "allyId": "jeff",
+      "synergyScore": 1,
+      "coordinatedDive": 0,
+      "healingCompat": 2,
+      "defensiveSupport": 0,
+      "targetIsolation": 0,
+      "ccCombo": 0,
+      "timing": 0,
+      "antiSynergy": false,
+      "reason": "Huge healing throughput but no peel, so his own escapes matter more.",
+      "coordination": [
+        "Plan the exit route without relying on peel"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "black-panther",
+      "allyId": "invisible-woman",
+      "synergyScore": 2,
+      "coordinatedDive": 0,
+      "healingCompat": 1,
+      "defensiveSupport": 2,
+      "targetIsolation": 1,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Shield and knockback let him play more aggressively than his HP allows.",
+      "coordination": [
+        "Enter after the shield is placed on the dive target"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "black-panther",
+      "allyId": "doctor-strange",
+      "synergyScore": 1,
+      "coordinatedDive": 0,
+      "healingCompat": 1,
+      "defensiveSupport": 2,
+      "targetIsolation": 1,
+      "ccCombo": 0,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Barrier and control create the engage window but slow the rotation.",
+      "coordination": [
+        "Time the dive to the portal or eye window"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "black-panther",
+      "allyId": "hela",
+      "synergyScore": 1,
+      "coordinatedDive": 1,
+      "healingCompat": 0,
+      "defensiveSupport": 0,
+      "targetIsolation": 1,
+      "ccCombo": 0,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Her ranged burst finishes what his dive starts.",
+      "coordination": [
+        "Follow her chip damage onto the same target"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "black-panther",
+      "allyId": "punisher",
+      "synergyScore": 1,
+      "coordinatedDive": 0,
+      "healingCompat": 0,
+      "defensiveSupport": 1,
+      "targetIsolation": 1,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Turret covers his exit; the dive forces targets into rifle range.",
+      "coordination": [
+        "Dive inside the turret coverage angle"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "black-panther",
+      "allyId": "rocket",
+      "synergyScore": 1,
+      "coordinatedDive": 0,
+      "healingCompat": 1,
+      "defensiveSupport": 1,
+      "targetIsolation": 0,
+      "ccCombo": 0,
+      "timing": 0,
+      "antiSynergy": true,
+      "reason": "Good sustain, but the beacon is often placed too far back to support a deep dive.",
+      "coordination": [
+        "Keep the beacon on the dive line"
+      ],
+      "confidence": "low"
+    },
+    {
+      "heroId": "daredevil",
+      "allyId": "venom",
+      "synergyScore": 1,
+      "coordinatedDive": 1,
+      "healingCompat": 0,
+      "defensiveSupport": 1,
+      "targetIsolation": 1,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Venom gives him a brawling partner and absorbs the first response.",
+      "coordination": [
+        "Dive second on the same target"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "daredevil",
+      "allyId": "thor",
+      "synergyScore": 2,
+      "coordinatedDive": 2,
+      "healingCompat": 0,
+      "defensiveSupport": 1,
+      "targetIsolation": 1,
+      "ccCombo": 2,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Hammer stuns let him counter-swap the first target that tries to peel.",
+      "coordination": [
+        "Use Thor's stun to start his counter brawl"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "daredevil",
+      "allyId": "captain-america",
+      "synergyScore": 1,
+      "coordinatedDive": 2,
+      "healingCompat": 0,
+      "defensiveSupport": 2,
+      "targetIsolation": 0,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Shield covers the brawl he needs to win.",
+      "coordination": [
+        "Brawl behind the shield on defense"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "daredevil",
+      "allyId": "psylocke",
+      "synergyScore": 1,
+      "coordinatedDive": 1,
+      "healingCompat": 0,
+      "defensiveSupport": 0,
+      "targetIsolation": 2,
+      "ccCombo": 0,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "She isolates the target he then brawls; his peel can bail her out.",
+      "coordination": [
+        "She pulls a support, he holds the peel"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "daredevil",
+      "allyId": "black-panther",
+      "synergyScore": 2,
+      "coordinatedDive": 2,
+      "healingCompat": 0,
+      "defensiveSupport": 1,
+      "targetIsolation": 1,
+      "ccCombo": 0,
+      "timing": 2,
+      "antiSynergy": false,
+      "reason": "Daredevil can counter-peel for Panther, which covers Panther's weakness in trap comps.",
+      "coordination": [
+        "Panther dives, Daredevil holds the counter-dive"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "daredevil",
+      "allyId": "luna-snow",
+      "synergyScore": 2,
+      "coordinatedDive": 0,
+      "healingCompat": 2,
+      "defensiveSupport": 1,
+      "targetIsolation": 0,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Freeze gives him a second brawl window when his counter stance fails.",
+      "coordination": [
+        "Re-engage on her freeze"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "daredevil",
+      "allyId": "mantis",
+      "synergyScore": 1,
+      "coordinatedDive": 0,
+      "healingCompat": 2,
+      "defensiveSupport": 1,
+      "targetIsolation": 0,
+      "ccCombo": 1,
+      "timing": 0,
+      "antiSynergy": false,
+      "reason": "Damage boost makes his close-range trading decisive.",
+      "coordination": [
+        "Brawl inside the boost window"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "daredevil",
+      "allyId": "invisible-woman",
+      "synergyScore": 2,
+      "coordinatedDive": 0,
+      "healingCompat": 1,
+      "defensiveSupport": 2,
+      "targetIsolation": 1,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Her peel covers the melee exit that makes his kit work.",
+      "coordination": [
+        "Commit only when the ward is ready"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "daredevil",
+      "allyId": "adam-warlock",
+      "synergyScore": 1,
+      "coordinatedDive": 0,
+      "healingCompat": 2,
+      "defensiveSupport": 2,
+      "targetIsolation": 0,
+      "ccCombo": 0,
+      "timing": 0,
+      "antiSynergy": false,
+      "reason": "Soul bond keeps his brawl alive, though the tempo is slow.",
+      "coordination": [
+        "Brawl only while bonded"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "daredevil",
+      "allyId": "hawkeye",
+      "synergyScore": -1,
+      "coordinatedDive": 0,
+      "healingCompat": 0,
+      "defensiveSupport": 0,
+      "targetIsolation": 0,
+      "ccCombo": 0,
+      "timing": -1,
+      "antiSynergy": true,
+      "reason": "Both want different ranges; the sniper cannot follow his commits and he cannot protect the sniper.",
+      "coordination": [
+        "Play the same angle or accept split pressure"
+      ],
+      "confidence": "low"
+    },
+    {
+      "heroId": "daredevil",
+      "allyId": "jeff",
+      "synergyScore": 1,
+      "coordinatedDive": 0,
+      "healingCompat": 2,
+      "defensiveSupport": 0,
+      "targetIsolation": 0,
+      "ccCombo": 0,
+      "timing": 0,
+      "antiSynergy": false,
+      "reason": "Raw healing keeps his melee uptime, but no peel tools.",
+      "coordination": [
+        "Retreat early instead of relying on peel"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "black-cat",
+      "allyId": "venom",
+      "synergyScore": 2,
+      "coordinatedDive": 2,
+      "healingCompat": 0,
+      "defensiveSupport": 1,
+      "targetIsolation": 1,
+      "ccCombo": 0,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Venom's disruption covers her luck-variance skirmishes.",
+      "coordination": [
+        "Follow the swing-in on the same support"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "black-cat",
+      "allyId": "thor",
+      "synergyScore": 1,
+      "coordinatedDive": 2,
+      "healingCompat": 0,
+      "defensiveSupport": 1,
+      "targetIsolation": 1,
+      "ccCombo": 2,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Stuns lock the target she then finishes from the flank.",
+      "coordination": [
+        "Enter off the stun rather than first"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "black-cat",
+      "allyId": "captain-america",
+      "synergyScore": 1,
+      "coordinatedDive": 2,
+      "healingCompat": 0,
+      "defensiveSupport": 2,
+      "targetIsolation": 0,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Shield protects her re-engage and charge creates the window.",
+      "coordination": [
+        "Re-engage from behind the shield"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "black-cat",
+      "allyId": "psylocke",
+      "synergyScore": 2,
+      "coordinatedDive": 2,
+      "healingCompat": 0,
+      "defensiveSupport": 0,
+      "targetIsolation": 2,
+      "ccCombo": 0,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Two flanks split attention and isolate the support.",
+      "coordination": [
+        "Mirror each other on opposite flanks"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "black-cat",
+      "allyId": "spider-man",
+      "synergyScore": 2,
+      "coordinatedDive": 2,
+      "healingCompat": 0,
+      "defensiveSupport": 0,
+      "targetIsolation": 1,
+      "ccCombo": 0,
+      "timing": 2,
+      "antiSynergy": false,
+      "reason": "Fast simultaneous pressure overwhelms a single peel tool.",
+      "coordination": [
+        "Simultaneous commit on one support"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "black-cat",
+      "allyId": "luna-snow",
+      "synergyScore": 2,
+      "coordinatedDive": 1,
+      "healingCompat": 2,
+      "defensiveSupport": 1,
+      "targetIsolation": 0,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Freeze covers her re-engage risk and healing keeps the flank alive.",
+      "coordination": [
+        "Re-engage on freeze"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "black-cat",
+      "allyId": "mantis",
+      "synergyScore": 1,
+      "coordinatedDive": 1,
+      "healingCompat": 2,
+      "defensiveSupport": 0,
+      "targetIsolation": 0,
+      "ccCombo": 1,
+      "timing": 0,
+      "antiSynergy": false,
+      "reason": "Damage boost makes her chip lethal enough to confirm.",
+      "coordination": [
+        "Boost before the flank commit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "black-cat",
+      "allyId": "invisible-woman",
+      "synergyScore": 2,
+      "coordinatedDive": 0,
+      "healingCompat": 1,
+      "defensiveSupport": 2,
+      "targetIsolation": 1,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Ward and pulse make her re-engage much safer.",
+      "coordination": [
+        "Use the ward as the re-engage anchor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "black-cat",
+      "allyId": "rocket",
+      "synergyScore": 1,
+      "coordinatedDive": 0,
+      "healingCompat": 1,
+      "defensiveSupport": 1,
+      "targetIsolation": 0,
+      "ccCombo": 0,
+      "timing": 0,
+      "antiSynergy": true,
+      "reason": "Sustain is fine but neither hero can cover a failed flank.",
+      "coordination": [
+        "Do not double-flank; keep one on the beacon"
+      ],
+      "confidence": "low"
+    },
+    {
+      "heroId": "spider-man",
+      "allyId": "venom",
+      "synergyScore": 2,
+      "coordinatedDive": 2,
+      "healingCompat": 0,
+      "defensiveSupport": 1,
+      "targetIsolation": 1,
+      "ccCombo": 1,
+      "timing": 2,
+      "antiSynergy": false,
+      "reason": "The classic dive pairing: Venom engages, Spider-Man pulls a support out.",
+      "coordination": [
+        "Pull a target off Venom's engage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "spider-man",
+      "allyId": "thor",
+      "synergyScore": 2,
+      "coordinatedDive": 2,
+      "healingCompat": 0,
+      "defensiveSupport": 1,
+      "targetIsolation": 1,
+      "ccCombo": 2,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Stuns are the setup his web-pull combo needs.",
+      "coordination": [
+        "Pull after the hammer stun lands"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "spider-man",
+      "allyId": "black-panther",
+      "synergyScore": 2,
+      "coordinatedDive": 2,
+      "healingCompat": 0,
+      "defensiveSupport": 0,
+      "targetIsolation": 2,
+      "ccCombo": 0,
+      "timing": 2,
+      "antiSynergy": false,
+      "reason": "Two fast divers overwhelm a single backline peel tool.",
+      "coordination": [
+        "Simultaneous pressure on the support"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "spider-man",
+      "allyId": "psylocke",
+      "synergyScore": 2,
+      "coordinatedDive": 2,
+      "healingCompat": 0,
+      "defensiveSupport": 0,
+      "targetIsolation": 2,
+      "ccCombo": 0,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "One holds attention in the air, the other confirms from stealth.",
+      "coordination": [
+        "Spider-Man baits, Psylocke confirms"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "spider-man",
+      "allyId": "captain-america",
+      "synergyScore": 1,
+      "coordinatedDive": 2,
+      "healingCompat": 0,
+      "defensiveSupport": 2,
+      "targetIsolation": 0,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Shield and charge cover the aerial commit.",
+      "coordination": [
+        "Dive on the charge, exit behind the shield"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "spider-man",
+      "allyId": "luna-snow",
+      "synergyScore": 2,
+      "coordinatedDive": 1,
+      "healingCompat": 2,
+      "defensiveSupport": 1,
+      "targetIsolation": 0,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Freeze is the bail-out his low margin of error needs.",
+      "coordination": [
+        "Play around her freeze cooldown"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "spider-man",
+      "allyId": "mantis",
+      "synergyScore": 2,
+      "coordinatedDive": 1,
+      "healingCompat": 2,
+      "defensiveSupport": 0,
+      "targetIsolation": 0,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Damage boost makes his combo confirm through healing.",
+      "coordination": [
+        "Boost before the swing-in"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "spider-man",
+      "allyId": "jeff",
+      "synergyScore": 1,
+      "coordinatedDive": 0,
+      "healingCompat": 2,
+      "defensiveSupport": 0,
+      "targetIsolation": 0,
+      "ccCombo": 0,
+      "timing": 0,
+      "antiSynergy": false,
+      "reason": "His healing covers the retreat but his lack of peel means Spider-Man must reset early.",
+      "coordination": [
+        "Reset early, do not greed the combo"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "spider-man",
+      "allyId": "wolverine",
+      "synergyScore": 1,
+      "coordinatedDive": 1,
+      "healingCompat": 0,
+      "defensiveSupport": 0,
+      "targetIsolation": 0,
+      "ccCombo": 0,
+      "timing": 0,
+      "antiSynergy": true,
+      "reason": "Wolverine holds the frontline, which is not where Spider-Man's pressure converts.",
+      "coordination": [
+        "Use Wolverine's tank pressure as a distraction only"
+      ],
+      "confidence": "low"
+    },
+    {
+      "heroId": "psylocke",
+      "allyId": "venom",
+      "synergyScore": 2,
+      "coordinatedDive": 2,
+      "healingCompat": 0,
+      "defensiveSupport": 1,
+      "targetIsolation": 2,
+      "ccCombo": 0,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Venom holds attention while she executes from stealth.",
+      "coordination": [
+        "She confirms the target Venom displaces"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "psylocke",
+      "allyId": "black-panther",
+      "synergyScore": 2,
+      "coordinatedDive": 2,
+      "healingCompat": 0,
+      "defensiveSupport": 0,
+      "targetIsolation": 2,
+      "ccCombo": 0,
+      "timing": 2,
+      "antiSynergy": false,
+      "reason": "Dual backline pressure is her ideal — she can pressure from range while he dives.",
+      "coordination": [
+        "Panther commits, Psylocke pressures from range"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "psylocke",
+      "allyId": "spider-man",
+      "synergyScore": 2,
+      "coordinatedDive": 2,
+      "healingCompat": 0,
+      "defensiveSupport": 0,
+      "targetIsolation": 2,
+      "ccCombo": 0,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Isolation plus burst kills a backline support reliably.",
+      "coordination": [
+        "Spider-Man isolates, she confirms"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "psylocke",
+      "allyId": "thor",
+      "synergyScore": 2,
+      "coordinatedDive": 2,
+      "healingCompat": 0,
+      "defensiveSupport": 1,
+      "targetIsolation": 1,
+      "ccCombo": 2,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Stun holds the target for her stealth burst.",
+      "coordination": [
+        "Commit on the stun, not on the sightline"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "psylocke",
+      "allyId": "captain-america",
+      "synergyScore": 1,
+      "coordinatedDive": 2,
+      "healingCompat": 0,
+      "defensiveSupport": 2,
+      "targetIsolation": 0,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Shield makes her ranged pressure a real threat instead of a poke.",
+      "coordination": [
+        "Pressure from behind the shield line"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "psylocke",
+      "allyId": "luna-snow",
+      "synergyScore": 2,
+      "coordinatedDive": 1,
+      "healingCompat": 1,
+      "defensiveSupport": 1,
+      "targetIsolation": 0,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Freeze lets her play the ranged pressure mode safely.",
+      "coordination": [
+        "Pressure while freeze is available"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "psylocke",
+      "allyId": "mantis",
+      "synergyScore": 1,
+      "coordinatedDive": 1,
+      "healingCompat": 1,
+      "defensiveSupport": 0,
+      "targetIsolation": 0,
+      "ccCombo": 1,
+      "timing": 0,
+      "antiSynergy": false,
+      "reason": "Boost confirms her burst through healing.",
+      "coordination": [
+        "Pressure inside the boost window"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "psylocke",
+      "allyId": "invisible-woman",
+      "synergyScore": 2,
+      "coordinatedDive": 1,
+      "healingCompat": 1,
+      "defensiveSupport": 2,
+      "targetIsolation": 1,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Ward and pulse make her ranged pressure an actual kill threat.",
+      "coordination": [
+        "Trade from the anchored angle"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "psylocke",
+      "allyId": "groot",
+      "synergyScore": 1,
+      "coordinatedDive": 1,
+      "healingCompat": 0,
+      "defensiveSupport": 1,
+      "targetIsolation": 0,
+      "ccCombo": 1,
+      "timing": 0,
+      "antiSynergy": true,
+      "reason": "Groot walls can cut her sightlines as easily as the enemy's.",
+      "coordination": [
+        "Coordinate wall placement away from her angle"
+      ],
+      "confidence": "low"
+    },
+    {
+      "heroId": "star-lord",
+      "allyId": "venom",
+      "synergyScore": 1,
+      "coordinatedDive": 1,
+      "healingCompat": 0,
+      "defensiveSupport": 1,
+      "targetIsolation": 1,
+      "ccCombo": 0,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "He pressures the same target Venom displaces.",
+      "coordination": [
+        "Follow the displacement with ranged pressure"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "star-lord",
+      "allyId": "black-panther",
+      "synergyScore": 1,
+      "coordinatedDive": 1,
+      "healingCompat": 0,
+      "defensiveSupport": 0,
+      "targetIsolation": 1,
+      "ccCombo": 0,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Panther forces cooldowns, he converts them from range.",
+      "coordination": [
+        "Convert cooldowns, don't dive together"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "star-lord",
+      "allyId": "psylocke",
+      "synergyScore": 2,
+      "coordinatedDive": 1,
+      "healingCompat": 0,
+      "defensiveSupport": 0,
+      "targetIsolation": 2,
+      "ccCombo": 0,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Two players that convert pressure without hard committing.",
+      "coordination": [
+        "Hold the same off-angle range bracket"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "star-lord",
+      "allyId": "spider-man",
+      "synergyScore": 1,
+      "coordinatedDive": 1,
+      "healingCompat": 0,
+      "defensiveSupport": 0,
+      "targetIsolation": 1,
+      "ccCombo": 0,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Spider-Man draws attention and he converts the exposed support.",
+      "coordination": [
+        "Convert the target Spider-Man pulls"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "star-lord",
+      "allyId": "luna-snow",
+      "synergyScore": 2,
+      "coordinatedDive": 0,
+      "healingCompat": 2,
+      "defensiveSupport": 1,
+      "targetIsolation": 0,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Healing plus freeze supports his sustained ranged mode.",
+      "coordination": [
+        "Hold range while freeze is up"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "star-lord",
+      "allyId": "mantis",
+      "synergyScore": 2,
+      "coordinatedDive": 0,
+      "healingCompat": 2,
+      "defensiveSupport": 0,
+      "targetIsolation": 0,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Damage boost maximizes his sustained output.",
+      "coordination": [
+        "Boost during his barrage window"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "star-lord",
+      "allyId": "adam-warlock",
+      "synergyScore": 1,
+      "coordinatedDive": 0,
+      "healingCompat": 2,
+      "defensiveSupport": 2,
+      "targetIsolation": 0,
+      "ccCombo": 0,
+      "timing": 0,
+      "antiSynergy": false,
+      "reason": "Soul bond keeps his ranged pressure alive through a dive.",
+      "coordination": [
+        "Play bonded"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "star-lord",
+      "allyId": "invisible-woman",
+      "synergyScore": 1,
+      "coordinatedDive": 0,
+      "healingCompat": 1,
+      "defensiveSupport": 2,
+      "targetIsolation": 1,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Barrier makes his angle secure enough to hold.",
+      "coordination": [
+        "Hold the angled position she anchors"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "star-lord",
+      "allyId": "hawkeye",
+      "synergyScore": -1,
+      "coordinatedDive": 0,
+      "healingCompat": 0,
+      "defensiveSupport": 0,
+      "targetIsolation": -1,
+      "ccCombo": 0,
+      "timing": -1,
+      "antiSynergy": true,
+      "reason": "Both want the same high ground and neither can hold a dive line.",
+      "coordination": [
+        "Split angles deliberately"
+      ],
+      "confidence": "low"
+    },
+    {
+      "heroId": "gorr",
+      "allyId": "venom",
+      "synergyScore": 1,
+      "coordinatedDive": 1,
+      "healingCompat": 0,
+      "defensiveSupport": 1,
+      "targetIsolation": 1,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Venom disrupts what Gorr then grinds down.",
+      "coordination": [
+        "Let Venom start, Gorr applies attrition"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "gorr",
+      "allyId": "thor",
+      "synergyScore": 1,
+      "coordinatedDive": 2,
+      "healingCompat": 0,
+      "defensiveSupport": 1,
+      "targetIsolation": 1,
+      "ccCombo": 2,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Tendrils plus hammer stuns make an unbreakable hold.",
+      "coordination": [
+        "Chain tendrils into the stun"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "gorr",
+      "allyId": "black-panther",
+      "synergyScore": 1,
+      "coordinatedDive": 1,
+      "healingCompat": 0,
+      "defensiveSupport": 0,
+      "targetIsolation": 1,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Gorr's grab sets up Panther's burst.",
+      "coordination": [
+        "Grab, then Panther confirms"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "gorr",
+      "allyId": "luna-snow",
+      "synergyScore": 2,
+      "coordinatedDive": 1,
+      "healingCompat": 2,
+      "defensiveSupport": 1,
+      "targetIsolation": 0,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Healing and freeze make his slow attrition body viable.",
+      "coordination": [
+        "Grind behind her healing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "gorr",
+      "allyId": "mantis",
+      "synergyScore": 2,
+      "coordinatedDive": 1,
+      "healingCompat": 2,
+      "defensiveSupport": 0,
+      "targetIsolation": 0,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Damage boost turns his attrition into real pressure.",
+      "coordination": [
+        "Boost for the god-butcher window"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "gorr",
+      "allyId": "adam-warlock",
+      "synergyScore": 2,
+      "coordinatedDive": 0,
+      "healingCompat": 2,
+      "defensiveSupport": 2,
+      "targetIsolation": 0,
+      "ccCombo": 0,
+      "timing": 0,
+      "antiSynergy": false,
+      "reason": "Soul bond covers exactly the vulnerability his slow body has.",
+      "coordination": [
+        "Grind while bonded"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "gorr",
+      "allyId": "invisible-woman",
+      "synergyScore": 2,
+      "coordinatedDive": 0,
+      "healingCompat": 1,
+      "defensiveSupport": 2,
+      "targetIsolation": 1,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Barrier and pulse shore up his commitment risk.",
+      "coordination": [
+        "Grind from the anchored angle"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "gorr",
+      "allyId": "jeff",
+      "synergyScore": 1,
+      "coordinatedDive": 0,
+      "healingCompat": 2,
+      "defensiveSupport": 0,
+      "targetIsolation": 0,
+      "ccCombo": 0,
+      "timing": 0,
+      "antiSynergy": false,
+      "reason": "Healing out-sustain keeps his attrition plan on schedule.",
+      "coordination": [
+        "Grind, don't dive"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "iron-fist",
+      "allyId": "luna-snow",
+      "synergyScore": 2,
+      "coordinatedDive": 0,
+      "healingCompat": 2,
+      "defensiveSupport": 1,
+      "targetIsolation": 0,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Freeze stops the displacement that beats his parry.",
+      "coordination": [
+        "Parry into her freeze rather than into CC"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "iron-fist",
+      "allyId": "mantis",
+      "synergyScore": 2,
+      "coordinatedDive": 0,
+      "healingCompat": 2,
+      "defensiveSupport": 0,
+      "targetIsolation": 0,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Boost plus self-heal makes him the most durable dives duelist.",
+      "coordination": [
+        "Duel inside the boost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "iron-fist",
+      "allyId": "invisible-woman",
+      "synergyScore": 2,
+      "coordinatedDive": 0,
+      "healingCompat": 1,
+      "defensiveSupport": 2,
+      "targetIsolation": 1,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Ward covers the melee exit and pulse resets the counter-peel.",
+      "coordination": [
+        "Enter behind the ward"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "iron-fist",
+      "allyId": "thor",
+      "synergyScore": 2,
+      "coordinatedDive": 2,
+      "healingCompat": 0,
+      "defensiveSupport": 1,
+      "targetIsolation": 1,
+      "ccCombo": 2,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Hammer stun gives a melee brawler the window he needs.",
+      "coordination": [
+        "Chain off stuns, not off sightlines"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "iron-fist",
+      "allyId": "venom",
+      "synergyScore": 2,
+      "coordinatedDive": 2,
+      "healingCompat": 0,
+      "defensiveSupport": 1,
+      "targetIsolation": 1,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Two durable bodies create a dive line that cannot be peeled.",
+      "coordination": [
+        "Commit together on the same support"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "iron-fist",
+      "allyId": "daredevil",
+      "synergyScore": 1,
+      "coordinatedDive": 2,
+      "healingCompat": 0,
+      "defensiveSupport": 1,
+      "targetIsolation": 1,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Both want a messy brawl and both can peel for the other.",
+      "coordination": [
+        "Create a brawl the enemy must respect"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "magik",
+      "allyId": "thor",
+      "synergyScore": 2,
+      "coordinatedDive": 2,
+      "healingCompat": 0,
+      "defensiveSupport": 1,
+      "targetIsolation": 1,
+      "ccCombo": 2,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Stuns hold the target long enough for her huge burst.",
+      "coordination": [
+        "She domes the stunned target"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "magik",
+      "allyId": "venom",
+      "synergyScore": 2,
+      "coordinatedDive": 2,
+      "healingCompat": 0,
+      "defensiveSupport": 1,
+      "targetIsolation": 1,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Venom absorbs the response she needs to survive her commit.",
+      "coordination": [
+        "Venom first, she second"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "magik",
+      "allyId": "black-panther",
+      "synergyScore": 2,
+      "coordinatedDive": 2,
+      "healingCompat": 0,
+      "defensiveSupport": 0,
+      "targetIsolation": 2,
+      "ccCombo": 0,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Two divers split the backline's defensive cooldowns.",
+      "coordination": [
+        "Pressure both supports simultaneously"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "magik",
+      "allyId": "luna-snow",
+      "synergyScore": 2,
+      "coordinatedDive": 1,
+      "healingCompat": 2,
+      "defensiveSupport": 1,
+      "targetIsolation": 0,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Freeze lets her transformation window close the fight.",
+      "coordination": [
+        "Transform after the freeze lands"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "magik",
+      "allyId": "mantis",
+      "synergyScore": 1,
+      "coordinatedDive": 1,
+      "healingCompat": 2,
+      "defensiveSupport": 0,
+      "targetIsolation": 0,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Boost makes the burst lethal without a second hit.",
+      "coordination": [
+        "Boost for the execute"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "magik",
+      "allyId": "invisible-woman",
+      "synergyScore": 2,
+      "coordinatedDive": 0,
+      "healingCompat": 1,
+      "defensiveSupport": 2,
+      "targetIsolation": 1,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Ward covers her long commit path.",
+      "coordination": [
+        "Enter behind the ward"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "wolverine",
+      "allyId": "black-panther",
+      "synergyScore": 2,
+      "coordinatedDive": 2,
+      "healingCompat": 0,
+      "defensiveSupport": 0,
+      "targetIsolation": 2,
+      "ccCombo": 0,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Wolverine draws the tank and its peel, freeing Panther's dive line.",
+      "coordination": [
+        "Wolverine holds front, Panther takes back"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "wolverine",
+      "allyId": "magik",
+      "synergyScore": 2,
+      "coordinatedDive": 2,
+      "healingCompat": 0,
+      "defensiveSupport": 0,
+      "targetIsolation": 2,
+      "ccCombo": 0,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Two melee divers force a losing split for the enemy frontline.",
+      "coordination": [
+        "Both commit on the tank line"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "wolverine",
+      "allyId": "luna-snow",
+      "synergyScore": 2,
+      "coordinatedDive": 0,
+      "healingCompat": 2,
+      "defensiveSupport": 1,
+      "targetIsolation": 0,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Freeze prevents the displacement that ends his shred.",
+      "coordination": [
+        "Plan the dive window around freeze"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "wolverine",
+      "allyId": "invisible-woman",
+      "synergyScore": 2,
+      "coordinatedDive": 0,
+      "healingCompat": 1,
+      "defensiveSupport": 2,
+      "targetIsolation": 1,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Ward and pulse give him an exit he normally lacks.",
+      "coordination": [
+        "Exit into the ward"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "wolverine",
+      "allyId": "jeff",
+      "synergyScore": 1,
+      "coordinatedDive": 0,
+      "healingCompat": 2,
+      "defensiveSupport": 0,
+      "targetIsolation": 0,
+      "ccCombo": 0,
+      "timing": 0,
+      "antiSynergy": false,
+      "reason": "Raw healing keeps the shred going but no peel.",
+      "coordination": [
+        "Retreat before the healing runs out"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "wolverine",
+      "allyId": "hawkeye",
+      "synergyScore": -1,
+      "coordinatedDive": 0,
+      "healingCompat": 0,
+      "defensiveSupport": 0,
+      "targetIsolation": 0,
+      "ccCombo": 0,
+      "timing": -1,
+      "antiSynergy": true,
+      "reason": "Wolverine cannot protect a sniper and the sniper cannot follow his commits.",
+      "coordination": [
+        "Do not rely on each other"
+      ],
+      "confidence": "low"
+    },
+    {
+      "heroId": "deadpool",
+      "allyId": "luna-snow",
+      "synergyScore": 2,
+      "coordinatedDive": 0,
+      "healingCompat": 2,
+      "defensiveSupport": 1,
+      "targetIsolation": 0,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Healing plus freeze covers his flexible but unremarkable dive.",
+      "coordination": [
+        "Skirmish inside healing range"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "deadpool",
+      "allyId": "venom",
+      "synergyScore": 1,
+      "coordinatedDive": 1,
+      "healingCompat": 0,
+      "defensiveSupport": 1,
+      "targetIsolation": 1,
+      "ccCombo": 0,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Venom creates the window Deadpool uses flexibly.",
+      "coordination": [
+        "Follow Venom's engage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "deadpool",
+      "allyId": "mantis",
+      "synergyScore": 2,
+      "coordinatedDive": 0,
+      "healingCompat": 2,
+      "defensiveSupport": 0,
+      "targetIsolation": 0,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Damage boost makes his flexible kit decisive.",
+      "coordination": [
+        "Skirmish inside the boost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "deadpool",
+      "allyId": "invisible-woman",
+      "synergyScore": 2,
+      "coordinatedDive": 0,
+      "healingCompat": 1,
+      "defensiveSupport": 2,
+      "targetIsolation": 1,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Ward protects his repeated re-engages.",
+      "coordination": [
+        "Re-enter from the ward"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "human-torch",
+      "allyId": "black-panther",
+      "synergyScore": 1,
+      "coordinatedDive": 2,
+      "healingCompat": 0,
+      "defensiveSupport": 0,
+      "targetIsolation": 1,
+      "ccCombo": 0,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Aerial pressure plus ground dive splits the backline's attention.",
+      "coordination": [
+        "Torch zones from above while Panther dives"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "human-torch",
+      "allyId": "spider-man",
+      "synergyScore": 2,
+      "coordinatedDive": 2,
+      "healingCompat": 0,
+      "defensiveSupport": 0,
+      "targetIsolation": 2,
+      "ccCombo": 0,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Two aerial bodies make anti-air tools insufficient.",
+      "coordination": [
+        "Contest the air together"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "human-torch",
+      "allyId": "storm",
+      "synergyScore": 2,
+      "coordinatedDive": 1,
+      "healingCompat": 0,
+      "defensiveSupport": 0,
+      "targetIsolation": 1,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Layered aerial zones control the map's high ground.",
+      "coordination": [
+        "Layer zones rather than overlap them"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "human-torch",
+      "allyId": "luna-snow",
+      "synergyScore": 1,
+      "coordinatedDive": 0,
+      "healingCompat": 2,
+      "defensiveSupport": 1,
+      "targetIsolation": 0,
+      "ccCombo": 1,
+      "timing": 0,
+      "antiSynergy": false,
+      "reason": "Healing covers his exposed aerial position.",
+      "coordination": [
+        "Zone from her healing line"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "human-torch",
+      "allyId": "wolverine",
+      "synergyScore": 1,
+      "coordinatedDive": 1,
+      "healingCompat": 0,
+      "defensiveSupport": 0,
+      "targetIsolation": 1,
+      "ccCombo": 0,
+      "timing": 0,
+      "antiSynergy": false,
+      "reason": "The frontline tank draws attention while he zones the backline.",
+      "coordination": [
+        "Zone the enemy backline, not Wolverine's target"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "blade",
+      "allyId": "venom",
+      "synergyScore": 1,
+      "coordinatedDive": 1,
+      "healingCompat": 0,
+      "defensiveSupport": 1,
+      "targetIsolation": 1,
+      "ccCombo": 0,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Venom creates the window his surgical dive needs.",
+      "coordination": [
+        "Follow the swing-in"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "blade",
+      "allyId": "luna-snow",
+      "synergyScore": 2,
+      "coordinatedDive": 0,
+      "healingCompat": 2,
+      "defensiveSupport": 1,
+      "targetIsolation": 0,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Freeze protects his sustained fight and healing covers his dash.",
+      "coordination": [
+        "Fight inside her healing line"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "blade",
+      "allyId": "mantis",
+      "synergyScore": 2,
+      "coordinatedDive": 0,
+      "healingCompat": 2,
+      "defensiveSupport": 0,
+      "targetIsolation": 0,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Damage boost turns his sustain loop into a win condition.",
+      "coordination": [
+        "Enter inside the boost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "blade",
+      "allyId": "invisible-woman",
+      "synergyScore": 2,
+      "coordinatedDive": 0,
+      "healingCompat": 1,
+      "defensiveSupport": 2,
+      "targetIsolation": 1,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Ward makes his no-vertical-tool weakness survivable.",
+      "coordination": [
+        "Exit into the ward"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "captain-america",
+      "allyId": "black-panther",
+      "synergyScore": 2,
+      "coordinatedDive": 2,
+      "healingCompat": 0,
+      "defensiveSupport": 2,
+      "targetIsolation": 1,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Shield and charge are built for covering a Panther dive.",
+      "coordination": [
+        "Charge in, shield the exit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "thor",
+      "allyId": "magik",
+      "synergyScore": 2,
+      "coordinatedDive": 2,
+      "healingCompat": 0,
+      "defensiveSupport": 1,
+      "targetIsolation": 1,
+      "ccCombo": 2,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Stun into her burst is a reliable kill pattern.",
+      "coordination": [
+        "Hammer throw then dome"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "venom",
+      "allyId": "spider-man",
+      "synergyScore": 2,
+      "coordinatedDive": 2,
+      "healingCompat": 0,
+      "defensiveSupport": 1,
+      "targetIsolation": 1,
+      "ccCombo": 1,
+      "timing": 2,
+      "antiSynergy": false,
+      "reason": "The classic dive timing: tank initiates, Spider-Man confirms.",
+      "coordination": [
+        "Swing in after the symbiote commit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "heroId": "gambit",
+      "allyId": "black-panther",
+      "synergyScore": 1,
+      "coordinatedDive": 1,
+      "healingCompat": 0,
+      "defensiveSupport": 0,
+      "targetIsolation": 1,
+      "ccCombo": 1,
+      "timing": 1,
+      "antiSynergy": false,
+      "reason": "Ranged card pressure opens the angle Panther then dives.",
+      "coordination": [
+        "Pressure first, dive on the cooldown"
+      ],
+      "confidence": "low"
+    }
+  ]
+}

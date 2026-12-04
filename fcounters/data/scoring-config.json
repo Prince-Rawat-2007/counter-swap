@@ -1,0 +1,143 @@
+{
+  "version": 2,
+  "notes": "Weights are user-editable starting points, explicitly not empirically validated. Factor weights are normalized at runtime across whichever factors have usable data, so missing information reduces coverage (and confidence) instead of applying arbitrary penalties.",
+  "modes": {
+    "fun": {
+      "label": "Maximum Fun",
+      "description": "Prioritises your preferred characters whenever they remain viable.",
+      "multipliers": {
+        "enemyMatchup": 0.7,
+        "antiDiveResistance": 0.75,
+        "preference": 2.2,
+        "alliedSynergy": 1.0,
+        "mapObjective": 0.8,
+        "engagementEscape": 0.8
+      }
+    },
+    "balanced": {
+      "label": "Balanced",
+      "description": "Balances enjoyment and competitive suitability.",
+      "multipliers": {
+        "enemyMatchup": 1.0,
+        "antiDiveResistance": 1.0,
+        "preference": 1.0,
+        "alliedSynergy": 1.0,
+        "mapObjective": 1.0,
+        "engagementEscape": 1.0
+      }
+    },
+    "competitive": {
+      "label": "Maximum Competitive Value",
+      "description": "Minimises preference and prioritises matchup suitability.",
+      "multipliers": {
+        "enemyMatchup": 1.45,
+        "antiDiveResistance": 1.45,
+        "preference": 0.15,
+        "alliedSynergy": 1.1,
+        "mapObjective": 1.0,
+        "engagementEscape": 1.15
+      }
+    }
+  },
+  "baseWeights": {
+    "enemyMatchup": 25,
+    "antiDiveResistance": 20,
+    "preference": 20,
+    "alliedSynergy": 15,
+    "mapObjective": 10,
+    "engagementEscape": 10
+  },
+  "factorSignals": {
+    "notes": "The four value dimensions are kept separate on purpose. A hero that WINS a duel against The Thing is not equivalent to a hero that BYPASSES The Thing, and neither should be scored as if it were a backline assassination. See valueDimensions.",
+    "enemyMatchup": {
+      "valueDimensions": 0.5,
+      "backlineAccess": 0.2,
+      "survivability": 0.2,
+      "bypass": 0.1
+    },
+    "engagementEscape": {
+      "valueDimensions": 0.35,
+      "value": 0.3,
+      "survivability": 0.2,
+      "ownEscapeTrait": 0.15
+    },
+    "antiDiveResistance": {
+      "pairwiseThreat": 0.35,
+      "compositionOverlap": 0.45,
+      "traitResistance": 0.2
+    },
+    "mapObjective": {
+      "mapGeometry": 0.5,
+      "sideSuitability": 0.3,
+      "modePreference": 0.2
+    },
+    "alliedSynergy": {
+      "pairwiseSynergy": 0.35,
+      "healingSustain": 0.2,
+      "diveCoordination": 0.25,
+      "peelSupport": 0.2
+    },
+    "preference": {
+      "basePreference": 0.7,
+      "proficiency": 0.2,
+      "favorites": 0.1
+    }
+  },
+  "incumbentBias": {
+    "enabled": true,
+    "bonus": 7,
+    "appliesTo": "currentHero",
+    "requireViable": true,
+    "viabilityFloor": 42
+  },
+  "viabilityGate": {
+    "enabled": true,
+    "minMatchupFactor": 32,
+    "action": "suppressPreference",
+    "suppressedPreferenceWeight": 0.15,
+    "reason": "A preferred hero whose matchup profile makes the dive consistently ineffective should not be held onto.",
+    "notes": "The bands below come from the research playbook's viability-floor guidance. They describe how stubbornly to hold a preferred main, not a probability of winning.",
+    "bands": [
+      { "min": 70, "id": "keep", "label": "Keep the preferred hero", "description": "The preferred main is genuinely viable here; do not switch for a marginal score difference." },
+      { "min": 55, "id": "keep-with-alternative", "label": "Preferred hero first, show one alternative", "description": "Read the preferred hero first but surface one stronger alternative plus adaptation instructions." },
+      { "min": 40, "id": "recommend-secondary", "label": "Recommend the best secondary hero", "description": "The preferred main is inefficient in this composition; a secondary pick should be shown first." },
+      { "min": 0, "id": "allow-specialist", "label": "Allow low-preference specialists", "description": "The preferred main is consistently ineffective; a specialist pick is justified." }
+    ]
+  },
+  "gradeThresholds": [
+    { "grade": "S", "min": 78, "label": "Excellent" },
+    { "grade": "A", "min": 66, "label": "Good" },
+    { "grade": "B", "min": 54, "label": "Playable" },
+    { "grade": "C", "min": 42, "label": "Difficult" },
+    { "grade": "D", "min": 0, "label": "Avoid" }
+  ],
+  "matchupGradeScale": [
+    { "score": 2, "label": "Strongly favorable" },
+    { "score": 1, "label": "Favorable" },
+    { "score": 0, "label": "Neutral or manageable" },
+    { "score": -1, "label": "Unfavorable" },
+    { "score": -2, "label": "Hard counter" },
+    { "score": null, "label": "Unknown" }
+  ],
+  "confidence": {
+    "enemyCoverageWeight": 0.4,
+    "mapCoverageWeight": 0.15,
+    "allyCoverageWeight": 0.2,
+    "matchupEvidenceWeight": 0.25,
+    "highThreshold": 0.75,
+    "mediumThreshold": 0.45,
+    "labels": { "high": "High", "medium": "Medium", "low": "Low" }
+  },
+  "swap": {
+    "recommendSwapBelowScore": 50,
+    "recommendStayIfCurrentWithin": 8,
+    "meaningfulGap": 6,
+    "criticalEnemyCountForSwapTalk": 2,
+    "maxUltimateStayBonus": 5
+  },
+  "targetPriority": {
+    "primaryThreshold": 0.5,
+    "avoidThreshold": -1.0
+  },
+  "scoreRange": { "min": 0, "max": 100 }
+}

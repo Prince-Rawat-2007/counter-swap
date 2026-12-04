@@ -1,0 +1,197 @@
+{
+  "version": 3,
+  "notes": "Standard competitive maps as of Season 11 (6 Convoy, 6 Domination, 6 Convergence). Map geometry values (verticality/flankRoutes/openSpaces/enclosedSpaces/chokepoints) are ANALYTICAL ESTIMATES on a 0-5 scale, not official data, and are marked confidence 'low'. Map names and mode assignments are sourced.",
+  "sources": [
+    "https://marvelrivals.fandom.com/wiki/Maps"
+  ],
+  "modes": [
+    { "id": "convoy", "name": "Convoy", "objective": "Escort or defend a payload through checkpoints." },
+    { "id": "domination", "name": "Domination", "objective": "Capture and hold a single contested objective." },
+    { "id": "convergence", "name": "Convergence", "objective": "Contest a central objective that unlocks a forward spawn." },
+    { "id": "neutral", "name": "Unknown / Neutral", "objective": "No mode information available." }
+  ],
+  "maps": [
+    {
+      "id": "yggdrasill-path", "name": "Yggdrasill Path", "world": "Yggsgard",
+      "modes": ["convoy"],
+      "verticality": 4, "flankRoutes": 3, "openSpaces": 3, "enclosedSpaces": 2, "chokepoints": 3,
+      "features": ["elevated roots and platforms", "open central lane", "vertical anchors"],
+      "attackNotes": "Elevation lets a dive enter from above; the open lane punishes slow ground-level commits.",
+      "defenseNotes": "High-ground defenders can watch the flank, so the dive must break line of sight before entering.",
+      "tags": ["dive-friendly", "vertical"],
+      "confidence": "low"
+    },
+    {
+      "id": "spider-islands", "name": "Spider-Islands", "world": "Tokyo 2099",
+      "modes": ["convoy"],
+      "verticality": 3, "flankRoutes": 5, "openSpaces": 3, "enclosedSpaces": 2, "chokepoints": 2,
+      "features": ["multiple flank routes", "split levels", "wide flanks"],
+      "attackNotes": "Several flanks converge on the same backline angle, which is ideal for a dive.",
+      "defenseNotes": "Defenders cannot cover every flank, so peel has to rotate instead of holding.",
+      "tags": ["dive-friendly", "flank-heavy"],
+      "confidence": "low"
+    },
+    {
+      "id": "midtown", "name": "Midtown", "world": "Empire of Eternal Night",
+      "modes": ["convoy"],
+      "verticality": 3, "flankRoutes": 4, "openSpaces": 3, "enclosedSpaces": 3, "chokepoints": 4,
+      "features": ["street chokepoints", "side alleys", "elevated storefronts"],
+      "attackNotes": "Long payload push with strong side alleys; a dive can work the alleys while the frontline holds the street.",
+      "defenseNotes": "Defenders can set crossfire on the chokepoints; committing into the main street is punished.",
+      "tags": ["balanced", "vertical"],
+      "confidence": "low"
+    },
+    {
+      "id": "arakko", "name": "Arakko", "world": "Hellfire Gala",
+      "modes": ["convoy"],
+      "verticality": 2, "flankRoutes": 3, "openSpaces": 4, "enclosedSpaces": 1, "chokepoints": 2,
+      "features": ["open desert lanes", "rock cover", "wide sightlines"],
+      "attackNotes": "Open lanes favour ranged pressure; a melee dive is visible early.",
+      "defenseNotes": "Long sightlines let defenders punish predictable entries.",
+      "tags": ["open", "anti-dive"],
+      "confidence": "low"
+    },
+    {
+      "id": "museum-of-contemplation", "name": "Museum of Contemplation", "world": "Season 6",
+      "modes": ["convoy"],
+      "verticality": 2, "flankRoutes": 3, "openSpaces": 2, "enclosedSpaces": 4, "chokepoints": 4,
+      "features": ["museum halls", "interior cover", "tight exhibit lanes"],
+      "attackNotes": "Interior cover creates dive angles but also shelters the support line.",
+      "defenseNotes": "Enclosed halls let peel collapse quickly on a committed diver.",
+      "tags": ["enclosed", "chokepoint"],
+      "confidence": "low"
+    },
+    {
+      "id": "thebes", "name": "Thebes", "world": "Season 9",
+      "modes": ["convoy"],
+      "verticality": 3, "flankRoutes": 3, "openSpaces": 3, "enclosedSpaces": 2, "chokepoints": 3,
+      "features": ["temple steps", "open courtyards", "side routes"],
+      "attackNotes": "Courtyard fights favour quick dives; side routes allow repositioning.",
+      "defenseNotes": "Steps create natural denial angles for a committed diver.",
+      "tags": ["balanced"],
+      "confidence": "low"
+    },
+
+    {
+      "id": "royal-palace", "name": "Royal Palace", "world": "Yggsgard",
+      "modes": ["domination"],
+      "verticality": 3, "flankRoutes": 3, "openSpaces": 2, "enclosedSpaces": 3, "chokepoints": 4,
+      "features": ["throne room", "bifrost garden", "elevated side lines"],
+      "attackNotes": "The objective is enclosed, so denial zones cover the main entries.",
+      "defenseNotes": "Defenders hold the enclosed point and punish the collapse.",
+      "tags": ["enclosed", "chokepoint"],
+      "confidence": "low"
+    },
+    {
+      "id": "birnin-tchalla", "name": "Birnin T'Challa", "world": "Intergalactic Empire of Wakanda",
+      "modes": ["domination"],
+      "verticality": 3, "flankRoutes": 3, "openSpaces": 3, "enclosedSpaces": 2, "chokepoints": 3,
+      "features": ["elevated platforms", "open point", "side lanes"],
+      "attackNotes": "Open point with elevation: a dive has room to operate but is visible.",
+      "defenseNotes": "Defenders can contest perimeter angles rather than the centre.",
+      "tags": ["balanced", "vertical"],
+      "confidence": "low"
+    },
+    {
+      "id": "hells-heaven", "name": "Hell's Heaven", "world": "Hydra Charteris Base",
+      "modes": ["domination"],
+      "verticality": 2, "flankRoutes": 2, "openSpaces": 2, "enclosedSpaces": 4, "chokepoints": 5,
+      "features": ["tight corridors", "enclosed point", "limited flanks"],
+      "attackNotes": "Tight corridors punish a committed dive: denial zones cover the only entries.",
+      "defenseNotes": "Defenders have natural chokepoint control, so dive value drops sharply.",
+      "tags": ["anti-dive", "corridor", "chokepoint"],
+      "confidence": "low"
+    },
+    {
+      "id": "krakoa", "name": "Krakoa", "world": "Hellfire Gala",
+      "modes": ["domination"],
+      "verticality": 3, "flankRoutes": 3, "openSpaces": 4, "enclosedSpaces": 1, "chokepoints": 2,
+      "features": ["living terrain", "open cap point", "high ground"],
+      "attackNotes": "Open point means a dive is visible but has room to operate; zone denial is weak.",
+      "defenseNotes": "Holding the point needs the dive to contest the perimeter rather than the centre.",
+      "tags": ["balanced", "open"],
+      "confidence": "low"
+    },
+    {
+      "id": "celestial-husk", "name": "Celestial Husk", "world": "Klyntar",
+      "modes": ["domination"],
+      "verticality": 3, "flankRoutes": 2, "openSpaces": 2, "enclosedSpaces": 3, "chokepoints": 4,
+      "features": ["organic interior", "tunnel lanes", "raised centre"],
+      "attackNotes": "Tunnel lanes funnel entries, which is risky for a hard commit.",
+      "defenseNotes": "Narrow entries can be pre-held by a single denial tool.",
+      "tags": ["enclosed", "chokepoint"],
+      "confidence": "low"
+    },
+    {
+      "id": "god-quarry", "name": "God Quarry", "world": "Season 10",
+      "modes": ["domination"],
+      "verticality": 4, "flankRoutes": 3, "openSpaces": 3, "enclosedSpaces": 2, "chokepoints": 3,
+      "features": ["quarry elevation", "wide ramps", "high ground"],
+      "attackNotes": "Elevation rewards a dive that can take the high angle.",
+      "defenseNotes": "High ground gives defenders, and their peel, a strong view of entries.",
+      "tags": ["vertical", "balanced"],
+      "confidence": "low"
+    },
+
+    {
+      "id": "shin-shibuya", "name": "Shin-Shibuya", "world": "Tokyo 2099",
+      "modes": ["convergence"],
+      "verticality": 4, "flankRoutes": 4, "openSpaces": 2, "enclosedSpaces": 3, "chokepoints": 3,
+      "features": ["neon streets", "rooftop lines", "multi-level flanks"],
+      "attackNotes": "Rooftop entries land directly on supports, so the map rewards vertical mobility.",
+      "defenseNotes": "Support positions have vertical escape lines, making confirmation harder.",
+      "tags": ["dive-friendly", "vertical", "flank-heavy"],
+      "confidence": "low"
+    },
+    {
+      "id": "hall-of-djalia", "name": "Hall of Djalia", "world": "Intergalactic Empire of Wakanda",
+      "modes": ["convergence"],
+      "verticality": 2, "flankRoutes": 3, "openSpaces": 2, "enclosedSpaces": 4, "chokepoints": 4,
+      "features": ["temple halls", "interior pillars", "enclosed objective"],
+      "attackNotes": "Interior pillars create cover angles but also block dive exits.",
+      "defenseNotes": "The enclosed objective lets peel collapse on a diver.",
+      "tags": ["enclosed", "chokepoint"],
+      "confidence": "low"
+    },
+    {
+      "id": "symbiotic-surface", "name": "Symbiotic Surface", "world": "Klyntar",
+      "modes": ["convergence"],
+      "verticality": 2, "flankRoutes": 3, "openSpaces": 3, "enclosedSpaces": 2, "chokepoints": 3,
+      "features": ["symbiote terrain", "wide lanes", "organic cover"],
+      "attackNotes": "Wide lanes favour ranged pressure; dive angles exist but are exposed.",
+      "defenseNotes": "Lanewide sightlines let defenders track entries early.",
+      "tags": ["balanced", "open"],
+      "confidence": "low"
+    },
+    {
+      "id": "central-park", "name": "Central Park", "world": "Empire of Eternal Night",
+      "modes": ["convergence"],
+      "verticality": 3, "flankRoutes": 4, "openSpaces": 3, "enclosedSpaces": 2, "chokepoints": 2,
+      "features": ["parkland cover", "side paths", "elevated terrain"],
+      "attackNotes": "Cover and side paths give a dive several viable entries.",
+      "defenseNotes": "Multiple entries mean peel must rotate.",
+      "tags": ["dive-friendly", "flank-heavy"],
+      "confidence": "low"
+    },
+    {
+      "id": "heart-of-heaven", "name": "Heart of Heaven", "world": "K'un-Lun",
+      "modes": ["convergence"],
+      "verticality": 4, "flankRoutes": 2, "openSpaces": 3, "enclosedSpaces": 2, "chokepoints": 3,
+      "features": ["mountain temple", "vertical tiers", "open central platform"],
+      "attackNotes": "Vertical tiers let a mobile dive descend onto the objective.",
+      "defenseNotes": "Defenders can hold elevation and punish a predictable descent.",
+      "tags": ["vertical", "balanced"],
+      "confidence": "low"
+    },
+    {
+      "id": "lower-manhattan", "name": "Lower Manhattan", "world": "Season 7",
+      "modes": ["convergence"],
+      "verticality": 3, "flankRoutes": 4, "openSpaces": 2, "enclosedSpaces": 3, "chokepoints": 3,
+      "features": ["city blocks", "side streets", "rooftop access"],
+      "attackNotes": "City blocks break sightlines and support off-angle entries.",
+      "defenseNotes": "Broken sightlines cut both ways; peel cannot always see the entry.",
+      "tags": ["flank-heavy", "balanced"],
+      "confidence": "low"
+    }
+  ]
+}

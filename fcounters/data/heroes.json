@@ -1,0 +1,4189 @@
+{
+  "version": 2,
+  "portraitPattern": "assets/heroes/{id}.png",
+  "notes": "Trait/threat values are analytical estimates on a 0-5 scale, not official statistics. dataConfidence distinguishes verified mechanics, community consensus and theoretical analysis.",
+  "heroes": [
+    {
+      "id": "black-panther",
+      "name": "Black Panther",
+      "roles": [
+        "Duelist"
+      ],
+      "portrait": "assets/heroes/black-panther.png",
+      "dive": true,
+      "antiDive": "none",
+      "antiDiveSeverity": 1,
+      "difficulty": 4,
+      "tags": [
+        "flanker",
+        "burst",
+        "committed",
+        "high-mobility",
+        "vaulting"
+      ],
+      "traits": {
+        "mobility": 5,
+        "burst": 4,
+        "sustain": 2,
+        "range": 1,
+        "escape": 4,
+        "peel": 2,
+        "ccResistance": 3,
+        "shieldBreak": 2,
+        "antiAir": 1
+      },
+      "threat": {
+        "cc": 1,
+        "burst": 4,
+        "mobilityDenial": 1,
+        "defensiveCd": 1,
+        "deployables": 0,
+        "peel": 2,
+        "reveal": 0
+      },
+      "strengths": [
+        "Explosive single-target burst",
+        "Best-in-class backline access",
+        "Vaults and walls extend dive range"
+      ],
+      "weaknesses": [
+        "Fragile once committed",
+        "Punished by roots, traps and auto-aim",
+        "Needs a clean disengage route"
+      ],
+      "abilities": [
+        {
+          "name": "Vibranium Daggers",
+          "type": "burst",
+          "tag": "burst",
+          "cooldown": 6,
+          "description": "Primary ranged poke used to chip before committing."
+        },
+        {
+          "name": "Spirit Rend",
+          "type": "mobility",
+          "tag": "mobility",
+          "cooldown": 8,
+          "description": "Dash/mark combo that carries him into the backline; the main commitment tool."
+        },
+        {
+          "name": "Kinetic Armor",
+          "type": "defensive",
+          "tag": "sustain",
+          "cooldown": 14,
+          "description": "Brief damage mitigation used to survive the exit."
+        }
+      ],
+      "targetPreference": [
+        "support",
+        "dps",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "backline-assassination",
+        "forcing-defensive-cooldowns",
+        "off-angle-pressure"
+      ],
+      "dataConfidence": "community",
+      "diveNotes": "B tier: excellent into isolated Strategists, sharply worse into mobility denial and anti-melee tanks. Thing and Peni attack the reset chain his survival depends on."
+    },
+    {
+      "id": "daredevil",
+      "name": "Daredevil",
+      "roles": [
+        "Duelist"
+      ],
+      "portrait": "assets/heroes/daredevil.png",
+      "dive": true,
+      "antiDive": "situational",
+      "antiDiveSeverity": 3,
+      "difficulty": 3,
+      "tags": [
+        "brawler",
+        "burst",
+        "committed",
+        "counter-bruiser",
+        "peel"
+      ],
+      "traits": {
+        "mobility": 4,
+        "burst": 4,
+        "sustain": 3,
+        "range": 2,
+        "escape": 3,
+        "peel": 3,
+        "ccResistance": 3,
+        "shieldBreak": 3,
+        "antiAir": 1
+      },
+      "threat": {
+        "cc": 2,
+        "burst": 3,
+        "mobilityDenial": 2,
+        "defensiveCd": 2,
+        "deployables": 0,
+        "peel": 3,
+        "reveal": 1
+      },
+      "strengths": [
+        "Cadence-based brawling and counters",
+        "Can counter-dive and peel for his own backline",
+        "Strong into melee divers"
+      ],
+      "weaknesses": [
+        "Short effective range",
+        "Struggles into sustained poke",
+        "Needs to stay in the fight to get value"
+      ],
+      "abilities": [
+        {
+          "name": "Billy Club Volley",
+          "type": "ranged",
+          "tag": "poke",
+          "cooldown": 5,
+          "description": "Bouncing club projectile used to pressure before engaging."
+        },
+        {
+          "name": "Radar Sense",
+          "type": "utility",
+          "tag": "reveal",
+          "cooldown": 12,
+          "description": "Reveals nearby threats and enables counter-engage timing."
+        },
+        {
+          "name": "Devil's Dance",
+          "type": "burst",
+          "tag": "burst",
+          "cooldown": 10,
+          "description": "Close-range counter stance that punishes predictable attacks."
+        }
+      ],
+      "targetPreference": [
+        "support",
+        "dps",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "counter-diving",
+        "cleanup-elimination",
+        "peeling-allied-supports"
+      ],
+      "dataConfidence": "theoretical",
+      "diveNotes": "B tier: excellent backline pressure, but unusually vulnerable to Peni, Devil Dinosaur, Thing and Rogue."
+    },
+    {
+      "id": "black-cat",
+      "name": "Black Cat",
+      "roles": [
+        "Duelist"
+      ],
+      "portrait": "assets/heroes/black-cat.png",
+      "dive": true,
+      "antiDive": "none",
+      "antiDiveSeverity": 1,
+      "difficulty": 3,
+      "tags": [
+        "flanker",
+        "stealth",
+        "flexible",
+        "clean-disengage"
+      ],
+      "traits": {
+        "mobility": 4,
+        "burst": 3,
+        "sustain": 3,
+        "range": 2,
+        "escape": 4,
+        "peel": 2,
+        "ccResistance": 3,
+        "shieldBreak": 2,
+        "antiAir": 1
+      },
+      "threat": {
+        "cc": 2,
+        "burst": 3,
+        "mobilityDenial": 2,
+        "defensiveCd": 1,
+        "deployables": 0,
+        "peel": 2,
+        "reveal": 1
+      },
+      "strengths": [
+        "Elusive flanks and re-engage",
+        "Strong at farming isolated supports",
+        "Luck-based tools can swing skirmishes"
+      ],
+      "weaknesses": [
+        "Lower burst than true assassins",
+        "Needs clean disengage routes"
+      ],
+      "abilities": [
+        {
+          "name": "Bad Luck",
+          "type": "utility",
+          "tag": "debuff",
+          "cooldown": 12,
+          "description": "Applies bad-luck pressure that makes enemy trades less reliable."
+        },
+        {
+          "name": "Cat's Cradle",
+          "type": "mobility",
+          "tag": "mobility",
+          "cooldown": 8,
+          "description": "Swing/leap tool used to enter or leave a flank."
+        },
+        {
+          "name": "Nine Lives",
+          "type": "defensive",
+          "tag": "escape",
+          "cooldown": 16,
+          "description": "Safety valve that lets her reset an engagement."
+        }
+      ],
+      "targetPreference": [
+        "support",
+        "dps",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "backline-assassination",
+        "off-angle-pressure",
+        "forcing-defensive-cooldowns"
+      ],
+      "dataConfidence": "theoretical",
+      "diveNotes": "D tier: her cleanse fixes discrete CC but not spatial denial, tank durability or Gorr in the duel. Thing, Devil Dinosaur, Gorr, Peni and Mister Fantastic are the five worst."
+    },
+    {
+      "id": "spider-man",
+      "name": "Spider-Man",
+      "roles": [
+        "Duelist"
+      ],
+      "portrait": "assets/heroes/spider-man.png",
+      "dive": true,
+      "antiDive": "none",
+      "antiDiveSeverity": 1,
+      "difficulty": 4,
+      "tags": [
+        "flanker",
+        "aerial",
+        "burst",
+        "high-mobility",
+        "committed"
+      ],
+      "traits": {
+        "mobility": 5,
+        "burst": 4,
+        "sustain": 2,
+        "range": 2,
+        "escape": 5,
+        "peel": 2,
+        "ccResistance": 2,
+        "shieldBreak": 2,
+        "antiAir": 4
+      },
+      "threat": {
+        "cc": 2,
+        "burst": 4,
+        "mobilityDenial": 2,
+        "defensiveCd": 1,
+        "deployables": 1,
+        "peel": 2,
+        "reveal": 0
+      },
+      "strengths": [
+        "Unmatched vertical mobility",
+        "Contests fliers and isolated targets",
+        "Excellent reset potential"
+      ],
+      "weaknesses": [
+        "Punished by auto-aim and roots",
+        "Low margin for error",
+        "Combo must be executed cleanly"
+      ],
+      "abilities": [
+        {
+          "name": "Web-Shooter",
+          "type": "mobility",
+          "tag": "mobility",
+          "cooldown": 6,
+          "description": "Web-swing used for vertical repositioning and dive entries."
+        },
+        {
+          "name": "Web Pull",
+          "type": "cc",
+          "tag": "cc",
+          "cooldown": 10,
+          "description": "Pulls a target out of position for a follow-up combo."
+        },
+        {
+          "name": "Spider-Sense",
+          "type": "defensive",
+          "tag": "escape",
+          "cooldown": 14,
+          "description": "Dodge window that keeps him alive through burst windows."
+        }
+      ],
+      "targetPreference": [
+        "support",
+        "dps",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "backline-assassination",
+        "contesting-fliers",
+        "off-angle-pressure"
+      ],
+      "dataConfidence": "community",
+      "diveNotes": "B tier: huge bypass ceiling, but Thing, Strange and Gorr punish his engage route."
+    },
+    {
+      "id": "iron-fist",
+      "name": "Iron Fist",
+      "roles": [
+        "Duelist"
+      ],
+      "portrait": "assets/heroes/iron-fist.png",
+      "dive": true,
+      "antiDive": "situational",
+      "antiDiveSeverity": 2,
+      "difficulty": 3,
+      "tags": [
+        "brawler",
+        "committed",
+        "sustain-duelist",
+        "peel"
+      ],
+      "traits": {
+        "mobility": 4,
+        "burst": 3,
+        "sustain": 4,
+        "range": 1,
+        "escape": 3,
+        "peel": 3,
+        "ccResistance": 4,
+        "shieldBreak": 3,
+        "antiAir": 1
+      },
+      "threat": {
+        "cc": 2,
+        "burst": 4,
+        "mobilityDenial": 2,
+        "defensiveCd": 2,
+        "deployables": 0,
+        "peel": 3,
+        "reveal": 1
+      },
+      "strengths": [
+        "Self-sustaining duels",
+        "Parry beats telegraphed CC",
+        "Strong into melee comps"
+      ],
+      "weaknesses": [
+        "Needs melee range",
+        "Falls off against kiting comps"
+      ],
+      "abilities": [
+        {
+          "name": "Dragon's Rage",
+          "type": "mobility",
+          "tag": "mobility",
+          "cooldown": 9,
+          "description": "Gap-closer that starts the melee chain."
+        },
+        {
+          "name": "Chi Strike",
+          "type": "burst",
+          "tag": "burst",
+          "cooldown": 7,
+          "description": "Burst combo finisher that also returns health."
+        },
+        {
+          "name": "Parry",
+          "type": "defensive",
+          "tag": "cc-resistance",
+          "cooldown": 12,
+          "description": "Negates a telegraphed attack and converts it into tempo."
+        }
+      ],
+      "targetPreference": [
+        "support",
+        "dps",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "backline-assassination",
+        "counter-diving",
+        "cleanup-elimination"
+      ],
+      "dataConfidence": "community",
+      "diveNotes": "C tier: strong once allowed onto a target, poor against layered immobilise and anti-mobility tools."
+    },
+    {
+      "id": "magik",
+      "name": "Magik",
+      "roles": [
+        "Duelist"
+      ],
+      "portrait": "assets/heroes/magik.png",
+      "dive": true,
+      "antiDive": "situational",
+      "antiDiveSeverity": 2,
+      "difficulty": 4,
+      "tags": [
+        "brawler",
+        "burst",
+        "committed",
+        "tank-shred",
+        "sustain-duelist"
+      ],
+      "traits": {
+        "mobility": 3,
+        "burst": 5,
+        "sustain": 4,
+        "range": 1,
+        "escape": 3,
+        "peel": 2,
+        "ccResistance": 3,
+        "shieldBreak": 4,
+        "antiAir": 1
+      },
+      "threat": {
+        "cc": 2,
+        "burst": 5,
+        "mobilityDenial": 1,
+        "defensiveCd": 1,
+        "deployables": 0,
+        "peel": 2,
+        "reveal": 0
+      },
+      "strengths": [
+        "Huge burst on a durable body",
+        "Shreds barriers and tanks",
+        "Snowball potential from a won duel"
+      ],
+      "weaknesses": [
+        "Limited vertical access",
+        "Cooldown-dependent engage",
+        "Predictable commit path"
+      ],
+      "abilities": [
+        {
+          "name": "Stepping Discs",
+          "type": "mobility",
+          "tag": "mobility",
+          "cooldown": 8,
+          "description": "Short teleport used to close or escape."
+        },
+        {
+          "name": "Soulsword",
+          "type": "burst",
+          "tag": "burst",
+          "cooldown": 5,
+          "description": "Heavy melee damage that cuts through barriers."
+        },
+        {
+          "name": "Darkchild",
+          "type": "transformation",
+          "tag": "defensive",
+          "cooldown": 20,
+          "description": "Durable transformation that extends her commit window."
+        }
+      ],
+      "targetPreference": [
+        "support",
+        "dps",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "backline-assassination",
+        "destroying-deployables",
+        "tank-disruption"
+      ],
+      "dataConfidence": "community",
+      "diveNotes": "C tier: high overall Season 11 strength does not translate into anti-dive breadth. Peni, Thing, Rogue and Mister Fantastic are the hardest answers."
+    },
+    {
+      "id": "psylocke",
+      "name": "Psylocke",
+      "roles": [
+        "Duelist"
+      ],
+      "portrait": "assets/heroes/psylocke.png",
+      "dive": true,
+      "antiDive": "none",
+      "antiDiveSeverity": 1,
+      "difficulty": 3,
+      "tags": [
+        "flanker",
+        "stealth",
+        "burst",
+        "flexible",
+        "ranged-pressure",
+        "clean-disengage"
+      ],
+      "traits": {
+        "mobility": 3,
+        "burst": 5,
+        "sustain": 2,
+        "range": 3,
+        "escape": 4,
+        "peel": 2,
+        "ccResistance": 2,
+        "shieldBreak": 3,
+        "antiAir": 2
+      },
+      "threat": {
+        "cc": 1,
+        "burst": 5,
+        "mobilityDenial": 1,
+        "defensiveCd": 1,
+        "deployables": 0,
+        "peel": 2,
+        "reveal": 0
+      },
+      "strengths": [
+        "Stealth engage with clean escapes",
+        "Assassinates out-of-position supports",
+        "Can pressure from range without hard committing"
+      ],
+      "weaknesses": [
+        "Squishy if revealed",
+        "Needs setup for the full combo",
+        "Low sustain"
+      ],
+      "abilities": [
+        {
+          "name": "Psi-Blade",
+          "type": "ranged",
+          "tag": "poke",
+          "cooldown": 4,
+          "description": "Ranged pressure that does not require a commit."
+        },
+        {
+          "name": "Shadow Dash",
+          "type": "mobility",
+          "tag": "stealth",
+          "cooldown": 9,
+          "description": "Stealth approach that doubles as an exit."
+        },
+        {
+          "name": "Psychic Knife",
+          "type": "burst",
+          "tag": "burst",
+          "cooldown": 8,
+          "description": "Assassination burst on a marked target."
+        }
+      ],
+      "targetPreference": [
+        "support",
+        "dps",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "backline-assassination",
+        "forcing-defensive-cooldowns",
+        "off-angle-pressure"
+      ],
+      "dataConfidence": "community",
+      "diveNotes": "A tier: strong bypass, stealth and target selection; vulnerable to dedicated counter-divers (Daredevil, Black Panther, Black Cat) and Peni zoning."
+    },
+    {
+      "id": "star-lord",
+      "name": "Star-Lord",
+      "roles": [
+        "Duelist"
+      ],
+      "portrait": "assets/heroes/star-lord.png",
+      "dive": true,
+      "antiDive": "situational",
+      "antiDiveSeverity": 1,
+      "difficulty": 2,
+      "tags": [
+        "ranged-pressure",
+        "aerial",
+        "flexible",
+        "clean-disengage"
+      ],
+      "traits": {
+        "mobility": 4,
+        "burst": 4,
+        "sustain": 2,
+        "range": 4,
+        "escape": 3,
+        "peel": 1,
+        "ccResistance": 2,
+        "shieldBreak": 3,
+        "antiAir": 4
+      },
+      "threat": {
+        "cc": 1,
+        "burst": 4,
+        "mobilityDenial": 2,
+        "defensiveCd": 2,
+        "deployables": 0,
+        "peel": 1,
+        "reveal": 0
+      },
+      "strengths": [
+        "Flexible mid-range pressure",
+        "Punishes fliers and exposed targets",
+        "Can dive or play for picks without committing"
+      ],
+      "weaknesses": [
+        "No true backline burst",
+        "Dive can be traded back",
+        "Low peel"
+      ],
+      "abilities": [
+        {
+          "name": "Element Guns",
+          "type": "ranged",
+          "tag": "poke",
+          "cooldown": 0,
+          "description": "Sustained ranged pressure from off-angles."
+        },
+        {
+          "name": "Rocket Boots",
+          "type": "mobility",
+          "tag": "mobility",
+          "cooldown": 7,
+          "description": "Air mobility used to take high ground."
+        },
+        {
+          "name": "Blaster Barrage",
+          "type": "burst",
+          "tag": "burst",
+          "cooldown": 12,
+          "description": "Short burst window that punishes isolated targets."
+        }
+      ],
+      "targetPreference": [
+        "support",
+        "dps",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "off-angle-pressure",
+        "contesting-fliers",
+        "cleanup-elimination"
+      ],
+      "dataConfidence": "community",
+      "diveNotes": "A tier: rarely fully shut down because he can abort an entry and relocate. Mister Fantastic, Magneto and Daredevil are the main problems."
+    },
+    {
+      "id": "gorr",
+      "name": "Gorr",
+      "roles": [
+        "Duelist"
+      ],
+      "portrait": "assets/heroes/gorr.png",
+      "dive": true,
+      "antiDive": "situational",
+      "antiDiveSeverity": 2,
+      "difficulty": 3,
+      "tags": [
+        "ranged-pressure",
+        "brawler",
+        "tank-shred",
+        "flexible",
+        "sustain-duelist"
+      ],
+      "traits": {
+        "mobility": 3,
+        "burst": 4,
+        "sustain": 3,
+        "range": 3,
+        "escape": 3,
+        "peel": 3,
+        "ccResistance": 3,
+        "shieldBreak": 4,
+        "antiAir": 2
+      },
+      "threat": {
+        "cc": 2,
+        "burst": 4,
+        "mobilityDenial": 3,
+        "defensiveCd": 2,
+        "deployables": 1,
+        "peel": 3,
+        "reveal": 1
+      },
+      "strengths": [
+        "Attrition pressure that breaks formations",
+        "Strong into tank-heavy comps",
+        "Allfather's tendrils rework the battlefield"
+      ],
+      "weaknesses": [
+        "Slow to reach high ground",
+        "Vulnerable when focused",
+        "Needs sustained uptime"
+      ],
+      "abilities": [
+        {
+          "name": "All-Black",
+          "type": "ranged",
+          "tag": "poke",
+          "cooldown": 6,
+          "description": "Dark projectile pressure that chips backlines."
+        },
+        {
+          "name": "Tendrils",
+          "type": "cc",
+          "tag": "cc",
+          "cooldown": 12,
+          "description": "Grab/root tool that sets up allied follow-up."
+        },
+        {
+          "name": "God Butcher",
+          "type": "burst",
+          "tag": "burst",
+          "cooldown": 16,
+          "description": "Heavy execute window into low-health targets."
+        }
+      ],
+      "targetPreference": [
+        "vanguard",
+        "dps",
+        "support"
+      ],
+      "responsibilities": [
+        "tank-disruption",
+        "off-angle-pressure",
+        "forcing-defensive-cooldowns"
+      ],
+      "dataConfidence": "theoretical",
+      "diveNotes": "S tier: broad matchup spread; sustain and re-entry make one peel cooldown insufficient. Peni, Devil Dinosaur and Ultron are the hardest answers."
+    },
+    {
+      "id": "deadpool",
+      "name": "Deadpool",
+      "roles": [
+        "Duelist",
+        "Vanguard",
+        "Strategist"
+      ],
+      "portrait": "assets/heroes/deadpool.png",
+      "dive": true,
+      "antiDive": "situational",
+      "antiDiveSeverity": 2,
+      "difficulty": 3,
+      "tags": [
+        "brawler",
+        "committed",
+        "sustain-duelist",
+        "flexible"
+      ],
+      "traits": {
+        "mobility": 3,
+        "burst": 3,
+        "sustain": 4,
+        "range": 3,
+        "escape": 3,
+        "peel": 2,
+        "ccResistance": 3,
+        "shieldBreak": 2,
+        "antiAir": 1
+      },
+      "threat": {
+        "cc": 2,
+        "burst": 3,
+        "mobilityDenial": 2,
+        "defensiveCd": 2,
+        "deployables": 1,
+        "peel": 2,
+        "reveal": 1
+      },
+      "strengths": [
+        "Self-revive resilience",
+        "Flexible skirmisher",
+        "Hard to fully remove from a fight"
+      ],
+      "weaknesses": [
+        "Jack-of-all-trades damage",
+        "Predictable dive patterns"
+      ],
+      "abilities": [
+        {
+          "name": "Dual Blades",
+          "type": "ranged",
+          "tag": "poke",
+          "cooldown": 0,
+          "description": "Mixed melee/ranged pressure."
+        },
+        {
+          "name": "Teleport Belt",
+          "type": "mobility",
+          "tag": "mobility",
+          "cooldown": 10,
+          "description": "Repositioning tool used to set up or bail out."
+        },
+        {
+          "name": "Maximum Effort",
+          "type": "defensive",
+          "tag": "sustain",
+          "cooldown": 18,
+          "description": "Self-sustain that keeps him in losing trades."
+        }
+      ],
+      "targetPreference": [
+        "dps",
+        "support",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "off-angle-pressure",
+        "cleanup-elimination",
+        "forcing-defensive-cooldowns"
+      ],
+      "dataConfidence": "theoretical",
+      "diveNotes": "A tier: very few impossible support matchups; tank-heavy peel is the main problem (Peni, Thing, Rogue, Gorr)."
+    },
+    {
+      "id": "human-torch",
+      "name": "Human Torch",
+      "roles": [
+        "Duelist"
+      ],
+      "portrait": "assets/heroes/human-torch.png",
+      "dive": true,
+      "antiDive": "none",
+      "antiDiveSeverity": 1,
+      "difficulty": 3,
+      "tags": [
+        "aerial",
+        "ranged-pressure",
+        "flexible",
+        "area-denial"
+      ],
+      "traits": {
+        "mobility": 5,
+        "burst": 3,
+        "sustain": 2,
+        "range": 4,
+        "escape": 3,
+        "peel": 1,
+        "ccResistance": 2,
+        "shieldBreak": 2,
+        "antiAir": 5
+      },
+      "threat": {
+        "cc": 1,
+        "burst": 3,
+        "mobilityDenial": 3,
+        "defensiveCd": 1,
+        "deployables": 1,
+        "peel": 1,
+        "reveal": 0
+      },
+      "strengths": [
+        "Aerial area denial",
+        "Controls high ground and flanks",
+        "Excellent anti-air"
+      ],
+      "weaknesses": [
+        "Easily poked out of the sky",
+        "Low burst for a dive",
+        "Poor peel"
+      ],
+      "abilities": [
+        {
+          "name": "Fireballs",
+          "type": "ranged",
+          "tag": "poke",
+          "cooldown": 0,
+          "description": "Aerial projectile pressure and area denial."
+        },
+        {
+          "name": "Flame Dash",
+          "type": "mobility",
+          "tag": "mobility",
+          "cooldown": 8,
+          "description": "Flight repositioning for off-angles."
+        },
+        {
+          "name": "Supernova",
+          "type": "area",
+          "tag": "area-denial",
+          "cooldown": 15,
+          "description": "Zone ultimate that forces enemy repositioning."
+        }
+      ],
+      "targetPreference": [
+        "support",
+        "dps",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "contesting-fliers",
+        "off-angle-pressure",
+        "destroying-deployables"
+      ],
+      "dataConfidence": "theoretical",
+      "diveNotes": "S tier on anti-dive breadth: bypass value from verticality and range avoids the ground-space denial that ruins melee divers. Only Magneto is a clear problem."
+    },
+    {
+      "id": "wolverine",
+      "name": "Wolverine",
+      "roles": [
+        "Duelist"
+      ],
+      "portrait": "assets/heroes/wolverine.png",
+      "dive": true,
+      "antiDive": "situational",
+      "antiDiveSeverity": 2,
+      "difficulty": 3,
+      "tags": [
+        "brawler",
+        "committed",
+        "tank-shred",
+        "sustain-duelist"
+      ],
+      "traits": {
+        "mobility": 2,
+        "burst": 4,
+        "sustain": 4,
+        "range": 1,
+        "escape": 2,
+        "peel": 2,
+        "ccResistance": 4,
+        "shieldBreak": 5,
+        "antiAir": 1
+      },
+      "threat": {
+        "cc": 2,
+        "burst": 4,
+        "mobilityDenial": 2,
+        "defensiveCd": 1,
+        "deployables": 0,
+        "peel": 3,
+        "reveal": 0
+      },
+      "strengths": [
+        "Best tank shred in the game",
+        "Wins extended melee trades",
+        "Heals through focused damage"
+      ],
+      "weaknesses": [
+        "Poor escape once committed",
+        "Kited by range and flight",
+        "Can be ignored while kited"
+      ],
+      "abilities": [
+        {
+          "name": "Adamantium Claws",
+          "type": "burst",
+          "tag": "burst",
+          "cooldown": 0,
+          "description": "Sustained melee shred that ignores tank durability."
+        },
+        {
+          "name": "Feral Leap",
+          "type": "mobility",
+          "tag": "mobility",
+          "cooldown": 9,
+          "description": "Pounce used to start a melee commit."
+        },
+        {
+          "name": "Regeneration",
+          "type": "defensive",
+          "tag": "sustain",
+          "cooldown": 14,
+          "description": "Health regeneration that sustains a long fight."
+        }
+      ],
+      "targetPreference": [
+        "vanguard",
+        "dps",
+        "support"
+      ],
+      "responsibilities": [
+        "tank-disruption",
+        "counter-diving",
+        "cleanup-elimination"
+      ],
+      "dataConfidence": "community",
+      "diveNotes": "S tier on anti-dive breadth only: structurally excellent into Vanguards, poor into aerial and kiting denial. Not an S-tier ladder hero."
+    },
+    {
+      "id": "blade",
+      "name": "Blade",
+      "roles": [
+        "Duelist"
+      ],
+      "portrait": "assets/heroes/blade.png",
+      "dive": true,
+      "antiDive": "none",
+      "antiDiveSeverity": 1,
+      "difficulty": 3,
+      "tags": [
+        "brawler",
+        "committed",
+        "burst",
+        "sustain-duelist"
+      ],
+      "traits": {
+        "mobility": 3,
+        "burst": 4,
+        "sustain": 3,
+        "range": 2,
+        "escape": 3,
+        "peel": 2,
+        "ccResistance": 3,
+        "shieldBreak": 3,
+        "antiAir": 1
+      },
+      "threat": {
+        "cc": 2,
+        "burst": 4,
+        "mobilityDenial": 1,
+        "defensiveCd": 1,
+        "deployables": 0,
+        "peel": 2,
+        "reveal": 0
+      },
+      "strengths": [
+        "Surgical single-target dives",
+        "Strong mid-fight sustain"
+      ],
+      "weaknesses": [
+        "No vertical tool",
+        "Needs a flank route",
+        "Commits to melee range"
+      ],
+      "abilities": [
+        {
+          "name": "Blade's Edge",
+          "type": "ranged",
+          "tag": "poke",
+          "cooldown": 5,
+          "description": "Short-range projectile used to chip."
+        },
+        {
+          "name": "Vampiric Dash",
+          "type": "mobility",
+          "tag": "mobility",
+          "cooldown": 8,
+          "description": "Gap close that also starts his sustain loop."
+        },
+        {
+          "name": "Bloodlust",
+          "type": "defensive",
+          "tag": "sustain",
+          "cooldown": 15,
+          "description": "Sustain mode that keeps him alive in extended fights."
+        }
+      ],
+      "targetPreference": [
+        "support",
+        "dps",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "backline-assassination",
+        "off-angle-pressure",
+        "cleanup-elimination"
+      ],
+      "dataConfidence": "theoretical",
+      "diveNotes": "C tier: reasonably stable into soft peel; hard denial and aerial enemies reduce access. Human Torch is the strongest direct counter."
+    },
+    {
+      "id": "captain-america",
+      "name": "Captain America",
+      "roles": [
+        "Vanguard"
+      ],
+      "portrait": "assets/heroes/captain-america.png",
+      "dive": true,
+      "antiDive": "situational",
+      "antiDiveSeverity": 2,
+      "difficulty": 2,
+      "tags": [
+        "brawler",
+        "peel",
+        "barrier",
+        "committed",
+        "detain"
+      ],
+      "traits": {
+        "mobility": 4,
+        "burst": 2,
+        "sustain": 4,
+        "range": 1,
+        "escape": 3,
+        "peel": 3,
+        "ccResistance": 4,
+        "shieldBreak": 2,
+        "antiAir": 1
+      },
+      "threat": {
+        "cc": 2,
+        "burst": 2,
+        "mobilityDenial": 2,
+        "defensiveCd": 3,
+        "deployables": 0,
+        "peel": 3,
+        "reveal": 0
+      },
+      "strengths": [
+        "Mobile disruption",
+        "Shield protects allied divers",
+        "Reliable frontline presence"
+      ],
+      "weaknesses": [
+        "Low damage",
+        "Needs follow-up from DPS"
+      ],
+      "abilities": [
+        {
+          "name": "Vibranium Shield",
+          "type": "defensive",
+          "tag": "barrier",
+          "cooldown": 10,
+          "description": "Barrier that blocks dive sightlines and peel."
+        },
+        {
+          "name": "Shield Charge",
+          "type": "mobility",
+          "tag": "mobility",
+          "cooldown": 9,
+          "description": "Displacement engage that can also extract a diver."
+        }
+      ],
+      "targetPreference": [
+        "vanguard",
+        "dps",
+        "support"
+      ],
+      "responsibilities": [
+        "tank-disruption",
+        "peeling-allied-supports"
+      ],
+      "dataConfidence": "community"
+    },
+    {
+      "id": "doctor-strange",
+      "name": "Doctor Strange",
+      "roles": [
+        "Vanguard"
+      ],
+      "portrait": "assets/heroes/doctor-strange.png",
+      "dive": false,
+      "antiDive": "situational",
+      "antiDiveSeverity": 3,
+      "difficulty": 3,
+      "tags": [
+        "barrier",
+        "peel",
+        "cc",
+        "portal",
+        "ranged"
+      ],
+      "traits": {
+        "mobility": 2,
+        "burst": 3,
+        "sustain": 4,
+        "range": 3,
+        "escape": 2,
+        "peel": 4,
+        "ccResistance": 4,
+        "shieldBreak": 3,
+        "antiAir": 2
+      },
+      "threat": {
+        "cc": 3,
+        "burst": 3,
+        "mobilityDenial": 2,
+        "defensiveCd": 4,
+        "deployables": 1,
+        "peel": 4,
+        "reveal": 1
+      },
+      "strengths": [
+        "Barrier control",
+        "Portal repositioning",
+        "Levitation and shield mitigate dive burst"
+      ],
+      "weaknesses": [
+        "Slow",
+        "Barrier cooldown windows"
+      ],
+      "abilities": [
+        {
+          "name": "Shield of the Seraphim",
+          "type": "defensive",
+          "tag": "barrier",
+          "cooldown": 8,
+          "description": "Cast barrier that dead-stops ranged dive poke."
+        },
+        {
+          "name": "Eye of Agamotto",
+          "type": "cc",
+          "tag": "cc",
+          "cooldown": 14,
+          "description": "Targeted control that punishes committed divers."
+        },
+        {
+          "name": "Portal",
+          "type": "utility",
+          "tag": "portal",
+          "cooldown": 25,
+          "description": "Repositions the whole team's engagement angle."
+        }
+      ],
+      "targetPreference": [
+        "vanguard",
+        "dps",
+        "support"
+      ],
+      "responsibilities": [
+        "peeling-allied-supports",
+        "tank-disruption"
+      ],
+      "dataConfidence": "community",
+      "antiDiveNotes": "Shielding and team protection deny clean assassination windows. Particularly punishing for Spider-Man; Wolverine handles him well."
+    },
+    {
+      "id": "emma-frost",
+      "name": "Emma Frost",
+      "roles": [
+        "Vanguard"
+      ],
+      "portrait": "assets/heroes/emma-frost.png",
+      "dive": false,
+      "antiDive": "situational",
+      "antiDiveSeverity": 3,
+      "difficulty": 2,
+      "tags": [
+        "peel",
+        "brawler",
+        "cc",
+        "damage-reduction",
+        "zone-control"
+      ],
+      "traits": {
+        "mobility": 2,
+        "burst": 2,
+        "sustain": 4,
+        "range": 3,
+        "escape": 2,
+        "peel": 3,
+        "ccResistance": 3,
+        "shieldBreak": 3,
+        "antiAir": 2
+      },
+      "threat": {
+        "cc": 3,
+        "burst": 2,
+        "mobilityDenial": 3,
+        "defensiveCd": 3,
+        "deployables": 1,
+        "peel": 4,
+        "reveal": 1
+      },
+      "strengths": [
+        "Diamond-form survivability",
+        "Zone control",
+        "Telepathic control punishes off-angles"
+      ],
+      "weaknesses": [
+        "Limited mobility",
+        "Low burst"
+      ],
+      "abilities": [
+        {
+          "name": "Diamond Form",
+          "type": "defensive",
+          "tag": "damage-reduction",
+          "cooldown": 12,
+          "description": "Damage reduction that blanks burst windows."
+        },
+        {
+          "name": "Telepathic Push",
+          "type": "cc",
+          "tag": "cc",
+          "cooldown": 10,
+          "description": "Control that pulls a diver off a support."
+        }
+      ],
+      "targetPreference": [
+        "vanguard",
+        "dps",
+        "support"
+      ],
+      "responsibilities": [
+        "tank-disruption",
+        "peeling-allied-supports"
+      ],
+      "dataConfidence": "community",
+      "antiDiveNotes": "Diamond-form survivability and zone control; a measured problem for Panther, Daredevil, Spider-Man and Psylocke."
+    },
+    {
+      "id": "groot",
+      "name": "Groot",
+      "roles": [
+        "Vanguard"
+      ],
+      "portrait": "assets/heroes/groot.png",
+      "dive": false,
+      "antiDive": "situational",
+      "antiDiveSeverity": 4,
+      "difficulty": 3,
+      "tags": [
+        "peel",
+        "barrier",
+        "area-denial",
+        "walls",
+        "mobility-denial"
+      ],
+      "traits": {
+        "mobility": 1,
+        "burst": 2,
+        "sustain": 5,
+        "range": 2,
+        "escape": 1,
+        "peel": 4,
+        "ccResistance": 3,
+        "shieldBreak": 4,
+        "antiAir": 1
+      },
+      "threat": {
+        "cc": 3,
+        "burst": 2,
+        "mobilityDenial": 4,
+        "defensiveCd": 3,
+        "deployables": 2,
+        "peel": 4,
+        "reveal": 0
+      },
+      "strengths": [
+        "Wall zone control",
+        "Huge sustain",
+        "Segments dive routes"
+      ],
+      "weaknesses": [
+        "Immobile",
+        "Walls can be broken"
+      ],
+      "abilities": [
+        {
+          "name": "Vine Wall",
+          "type": "zone",
+          "tag": "mobility-denial",
+          "cooldown": 12,
+          "description": "Wall that cuts dive corridors and forces alternates."
+        },
+        {
+          "name": "Bramble Snare",
+          "type": "cc",
+          "tag": "cc",
+          "cooldown": 10,
+          "description": "Root that stops a committed diver in place."
+        }
+      ],
+      "targetPreference": [
+        "vanguard",
+        "dps",
+        "support"
+      ],
+      "responsibilities": [
+        "peeling-allied-supports",
+        "tank-disruption"
+      ],
+      "dataConfidence": "community"
+    },
+    {
+      "id": "hulk",
+      "name": "Hulk",
+      "roles": [
+        "Vanguard"
+      ],
+      "portrait": "assets/heroes/hulk.png",
+      "dive": false,
+      "antiDive": "situational",
+      "antiDiveSeverity": 3,
+      "difficulty": 2,
+      "tags": [
+        "brawler",
+        "peel",
+        "cc",
+        "knockback",
+        "displacement"
+      ],
+      "traits": {
+        "mobility": 4,
+        "burst": 3,
+        "sustain": 5,
+        "range": 1,
+        "escape": 3,
+        "peel": 4,
+        "ccResistance": 4,
+        "shieldBreak": 3,
+        "antiAir": 1
+      },
+      "threat": {
+        "cc": 4,
+        "burst": 3,
+        "mobilityDenial": 2,
+        "defensiveCd": 2,
+        "deployables": 0,
+        "peel": 4,
+        "reveal": 0
+      },
+      "strengths": [
+        "Displacement and stuns",
+        "Hard to kill",
+        "Body-blocks dive paths"
+      ],
+      "weaknesses": [
+        "Large hitbox",
+        "Predictable engage"
+      ],
+      "abilities": [
+        {
+          "name": "Gamma Slam",
+          "type": "cc",
+          "tag": "cc",
+          "cooldown": 11,
+          "description": "Stun/displacement that interrupts a dive combo."
+        },
+        {
+          "name": "Monster Leap",
+          "type": "mobility",
+          "tag": "mobility",
+          "cooldown": 8,
+          "description": "Leap used to contest or peel."
+        }
+      ],
+      "targetPreference": [
+        "vanguard",
+        "dps",
+        "support"
+      ],
+      "responsibilities": [
+        "tank-disruption",
+        "peeling-allied-supports"
+      ],
+      "dataConfidence": "community"
+    },
+    {
+      "id": "magneto",
+      "name": "Magneto",
+      "roles": [
+        "Vanguard"
+      ],
+      "portrait": "assets/heroes/magneto.png",
+      "dive": false,
+      "antiDive": "situational",
+      "antiDiveSeverity": 4,
+      "difficulty": 3,
+      "tags": [
+        "barrier",
+        "peel",
+        "ranged",
+        "invulnerability",
+        "knockback"
+      ],
+      "traits": {
+        "mobility": 2,
+        "burst": 3,
+        "sustain": 5,
+        "range": 3,
+        "escape": 2,
+        "peel": 4,
+        "ccResistance": 4,
+        "shieldBreak": 3,
+        "antiAir": 2
+      },
+      "threat": {
+        "cc": 3,
+        "burst": 3,
+        "mobilityDenial": 3,
+        "defensiveCd": 5,
+        "deployables": 1,
+        "peel": 4,
+        "reveal": 0
+      },
+      "strengths": [
+        "Bubble saves anyone",
+        "Knockback peel",
+        "Cooldown-dense defensive utility"
+      ],
+      "weaknesses": [
+        "Slow rotations",
+        "Cooldown dependent"
+      ],
+      "abilities": [
+        {
+          "name": "Metal Bubble",
+          "type": "defensive",
+          "tag": "invulnerability",
+          "cooldown": 14,
+          "description": "Bubble that fully denies an assassination attempt."
+        },
+        {
+          "name": "Magnetic Push",
+          "type": "cc",
+          "tag": "knockback",
+          "cooldown": 9,
+          "description": "Knockback that resets a dive engage."
+        }
+      ],
+      "targetPreference": [
+        "vanguard",
+        "dps",
+        "support"
+      ],
+      "responsibilities": [
+        "peeling-allied-supports",
+        "tank-disruption"
+      ],
+      "dataConfidence": "community",
+      "antiDiveNotes": "Bubble saves and knockback peel. A measured hard counter for Star-Lord and a problem for Black Cat."
+    },
+    {
+      "id": "peni-parker",
+      "name": "Peni Parker",
+      "roles": [
+        "Vanguard"
+      ],
+      "portrait": "assets/heroes/peni-parker.png",
+      "dive": false,
+      "antiDive": "dedicated",
+      "antiDiveSeverity": 5,
+      "difficulty": 3,
+      "tags": [
+        "deployables",
+        "peel",
+        "area-denial",
+        "mines",
+        "root",
+        "mobility-denial"
+      ],
+      "traits": {
+        "mobility": 2,
+        "burst": 3,
+        "sustain": 4,
+        "range": 3,
+        "escape": 2,
+        "peel": 4,
+        "ccResistance": 3,
+        "shieldBreak": 2,
+        "antiAir": 3
+      },
+      "threat": {
+        "cc": 4,
+        "burst": 3,
+        "mobilityDenial": 5,
+        "defensiveCd": 3,
+        "deployables": 5,
+        "peel": 4,
+        "reveal": 1
+      },
+      "strengths": [
+        "Mine nests deny flanks",
+        "Web snare locks divers",
+        "Automated damage punishes blind entries"
+      ],
+      "weaknesses": [
+        "Nest can be cleared",
+        "Low mobility"
+      ],
+      "abilities": [
+        {
+          "name": "Cyber-Nest",
+          "type": "deployable",
+          "tag": "deployable",
+          "cooldown": 15,
+          "description": "Mine field that denies flank corridors and dive paths."
+        },
+        {
+          "name": "Web Snare",
+          "type": "cc",
+          "tag": "root",
+          "cooldown": 10,
+          "description": "Root that catches a committed diver."
+        },
+        {
+          "name": "B.R.U.T.E. Shield",
+          "type": "defensive",
+          "tag": "barrier",
+          "cooldown": 12,
+          "description": "Front barrier that limits engage angles."
+        }
+      ],
+      "targetPreference": [
+        "vanguard",
+        "dps",
+        "support"
+      ],
+      "responsibilities": [
+        "peeling-allied-supports",
+        "tank-disruption"
+      ],
+      "dataConfidence": "community",
+      "antiDiveNotes": "Persistent area denial and landing-zone punishment. Nearly every melee diver suffers; her snare needs a Web-Tracer follow-up to immobilise, so coordination matters."
+    },
+    {
+      "id": "the-thing",
+      "name": "The Thing",
+      "roles": [
+        "Vanguard"
+      ],
+      "portrait": "assets/heroes/the-thing.png",
+      "dive": false,
+      "antiDive": "dedicated",
+      "antiDiveSeverity": 5,
+      "difficulty": 2,
+      "tags": [
+        "peel",
+        "brawler",
+        "cc",
+        "knockback",
+        "displacement",
+        "bodyguard"
+      ],
+      "traits": {
+        "mobility": 2,
+        "burst": 3,
+        "sustain": 5,
+        "range": 1,
+        "escape": 2,
+        "peel": 4,
+        "ccResistance": 4,
+        "shieldBreak": 4,
+        "antiAir": 1
+      },
+      "threat": {
+        "cc": 4,
+        "burst": 3,
+        "mobilityDenial": 3,
+        "defensiveCd": 3,
+        "deployables": 0,
+        "peel": 4,
+        "reveal": 0
+      },
+      "strengths": [
+        "Charge stun and displacement",
+        "Bulwark for supports",
+        "Punishes melee commits"
+      ],
+      "weaknesses": [
+        "Short range",
+        "Kited easily"
+      ],
+      "abilities": [
+        {
+          "name": "Rock Charge",
+          "type": "cc",
+          "tag": "knockback",
+          "cooldown": 10,
+          "description": "Charge stun that interrupts a dive and displaces the diver."
+        },
+        {
+          "name": "Haymaker",
+          "type": "burst",
+          "tag": "cc",
+          "cooldown": 8,
+          "description": "Knockback that resets an engagement."
+        }
+      ],
+      "targetPreference": [
+        "vanguard",
+        "dps",
+        "support"
+      ],
+      "responsibilities": [
+        "peeling-allied-supports",
+        "tank-disruption"
+      ],
+      "dataConfidence": "community",
+      "antiDiveNotes": "Durable bodyguard with an 8m zone that disables mobility abilities; can leap to an ally for damage reduction. The strongest measured anti-Panther and anti-Spider-Man piece."
+    },
+    {
+      "id": "thor",
+      "name": "Thor",
+      "roles": [
+        "Vanguard"
+      ],
+      "portrait": "assets/heroes/thor.png",
+      "dive": true,
+      "antiDive": "situational",
+      "antiDiveSeverity": 2,
+      "difficulty": 2,
+      "tags": [
+        "brawler",
+        "burst",
+        "committed",
+        "cc"
+      ],
+      "traits": {
+        "mobility": 4,
+        "burst": 4,
+        "sustain": 4,
+        "range": 1,
+        "escape": 3,
+        "peel": 3,
+        "ccResistance": 4,
+        "shieldBreak": 3,
+        "antiAir": 1
+      },
+      "threat": {
+        "cc": 3,
+        "burst": 4,
+        "mobilityDenial": 2,
+        "defensiveCd": 2,
+        "deployables": 0,
+        "peel": 3,
+        "reveal": 0
+      },
+      "strengths": [
+        "Hammer dive pressure",
+        "Strong brawling"
+      ],
+      "weaknesses": [
+        "Can be kited",
+        "Needs cooldown management"
+      ],
+      "abilities": [
+        {
+          "name": "Hammer Throw",
+          "type": "cc",
+          "tag": "cc",
+          "cooldown": 7,
+          "description": "Stun/displacement that starts a dive."
+        },
+        {
+          "name": "God of Thunder",
+          "type": "burst",
+          "tag": "burst",
+          "cooldown": 14,
+          "description": "Burst window that punishes clumped supports."
+        }
+      ],
+      "targetPreference": [
+        "support",
+        "dps",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "tank-disruption",
+        "coordinated-dive",
+        "backline-assassination"
+      ],
+      "dataConfidence": "community"
+    },
+    {
+      "id": "venom",
+      "name": "Venom",
+      "roles": [
+        "Vanguard"
+      ],
+      "portrait": "assets/heroes/venom.png",
+      "dive": true,
+      "antiDive": "situational",
+      "antiDiveSeverity": 2,
+      "difficulty": 2,
+      "tags": [
+        "brawler",
+        "sustain",
+        "committed",
+        "dive-tank"
+      ],
+      "traits": {
+        "mobility": 4,
+        "burst": 3,
+        "sustain": 5,
+        "range": 1,
+        "escape": 3,
+        "peel": 3,
+        "ccResistance": 4,
+        "shieldBreak": 3,
+        "antiAir": 1
+      },
+      "threat": {
+        "cc": 2,
+        "burst": 3,
+        "mobilityDenial": 2,
+        "defensiveCd": 2,
+        "deployables": 0,
+        "peel": 3,
+        "reveal": 0
+      },
+      "strengths": [
+        "Durable dive initiator",
+        "Swing-in disruption"
+      ],
+      "weaknesses": [
+        "Low burst",
+        "Relies on follow-up"
+      ],
+      "abilities": [
+        {
+          "name": "Symbiote Swing",
+          "type": "mobility",
+          "tag": "mobility",
+          "cooldown": 8,
+          "description": "Swing engage used to start a coordinated dive."
+        },
+        {
+          "name": "Symbiote Shield",
+          "type": "defensive",
+          "tag": "sustain",
+          "cooldown": 13,
+          "description": "Self-shield that soaks the first defensive response."
+        }
+      ],
+      "targetPreference": [
+        "support",
+        "dps",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "coordinated-dive",
+        "tank-disruption"
+      ],
+      "dataConfidence": "community"
+    },
+    {
+      "id": "rogue",
+      "name": "Rogue",
+      "roles": [
+        "Vanguard"
+      ],
+      "portrait": "assets/heroes/rogue.png",
+      "dive": false,
+      "antiDive": "dedicated",
+      "antiDiveSeverity": 4,
+      "difficulty": 3,
+      "tags": [
+        "peel",
+        "brawler",
+        "cc",
+        "invulnerability",
+        "bodyguard",
+        "detain"
+      ],
+      "traits": {
+        "mobility": 3,
+        "burst": 3,
+        "sustain": 5,
+        "range": 1,
+        "escape": 2,
+        "peel": 4,
+        "ccResistance": 4,
+        "shieldBreak": 3,
+        "antiAir": 1
+      },
+      "threat": {
+        "cc": 4,
+        "burst": 3,
+        "mobilityDenial": 3,
+        "defensiveCd": 3,
+        "deployables": 0,
+        "peel": 4,
+        "reveal": 0
+      },
+      "strengths": [
+        "Power absorption punishes dive burst",
+        "Detains and displaces divers",
+        "Strong bodyguard framing"
+      ],
+      "weaknesses": [
+        "Short range",
+        "Needs to stay near her backline",
+        "Dataset entry is low confidence"
+      ],
+      "abilities": [
+        {
+          "name": "Power Absorption",
+          "type": "defensive",
+          "tag": "invulnerability",
+          "cooldown": 14,
+          "description": "Absorbs an incoming dive burst and converts it to self-sustain."
+        },
+        {
+          "name": "Detain",
+          "type": "cc",
+          "tag": "cc",
+          "cooldown": 10,
+          "description": "Grab/detain that removes a diver from the fight temporarily."
+        }
+      ],
+      "targetPreference": [
+        "vanguard",
+        "dps",
+        "support"
+      ],
+      "responsibilities": [
+        "peeling-allied-supports",
+        "tank-disruption"
+      ],
+      "dataConfidence": "theoretical",
+      "antiDiveNotes": "Durable close-range denial. Season 11 reduced Defensive Stance absorption radius but she remains a major melee-dive problem."
+    },
+    {
+      "id": "hawkeye",
+      "name": "Hawkeye",
+      "roles": [
+        "Duelist"
+      ],
+      "portrait": "assets/heroes/hawkeye.png",
+      "dive": false,
+      "antiDive": "situational",
+      "antiDiveSeverity": 2,
+      "difficulty": 3,
+      "tags": [
+        "ranged",
+        "sniper",
+        "one-shot",
+        "reveal"
+      ],
+      "traits": {
+        "mobility": 2,
+        "burst": 5,
+        "sustain": 2,
+        "range": 5,
+        "escape": 2,
+        "peel": 1,
+        "ccResistance": 1,
+        "shieldBreak": 2,
+        "antiAir": 4
+      },
+      "threat": {
+        "cc": 2,
+        "burst": 5,
+        "mobilityDenial": 2,
+        "defensiveCd": 1,
+        "deployables": 1,
+        "peel": 1,
+        "reveal": 2
+      },
+      "strengths": [
+        "One-shot potential",
+        "Zone control from height"
+      ],
+      "weaknesses": [
+        "Helpless if closed on",
+        "Low mobility"
+      ],
+      "abilities": [
+        {
+          "name": "Piercing Arrow",
+          "type": "ranged",
+          "tag": "burst",
+          "cooldown": 0,
+          "description": "Long-range burst that punishes predictable dive arcs."
+        },
+        {
+          "name": "Recon Arrow",
+          "type": "utility",
+          "tag": "reveal",
+          "cooldown": 12,
+          "description": "Reveal that tracks flankers before they commit."
+        }
+      ],
+      "targetPreference": [
+        "support",
+        "dps",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "off-angle-pressure"
+      ],
+      "dataConfidence": "community",
+      "antiDiveNotes": "Long-range one-shot and reveal, but helpless once closed on."
+    },
+    {
+      "id": "hela",
+      "name": "Hela",
+      "roles": [
+        "Duelist"
+      ],
+      "portrait": "assets/heroes/hela.png",
+      "dive": false,
+      "antiDive": "situational",
+      "antiDiveSeverity": 2,
+      "difficulty": 3,
+      "tags": [
+        "ranged",
+        "sniper",
+        "cc",
+        "teleport"
+      ],
+      "traits": {
+        "mobility": 2,
+        "burst": 5,
+        "sustain": 2,
+        "range": 5,
+        "escape": 4,
+        "peel": 1,
+        "ccResistance": 2,
+        "shieldBreak": 2,
+        "antiAir": 4
+      },
+      "threat": {
+        "cc": 3,
+        "burst": 5,
+        "mobilityDenial": 2,
+        "defensiveCd": 2,
+        "deployables": 1,
+        "peel": 1,
+        "reveal": 1
+      },
+      "strengths": [
+        "Dominant ranged damage",
+        "Teleport escape"
+      ],
+      "weaknesses": [
+        "Slow to relocate",
+        "Diveable before she sets up"
+      ],
+      "abilities": [
+        {
+          "name": "Necro-Blades",
+          "type": "ranged",
+          "tag": "burst",
+          "cooldown": 0,
+          "description": "High ranged burst that punishes slow dive entries."
+        },
+        {
+          "name": "Astral Projection",
+          "type": "mobility",
+          "tag": "escape",
+          "cooldown": 12,
+          "description": "Teleport escape that punishes over-commitment."
+        }
+      ],
+      "targetPreference": [
+        "support",
+        "dps",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "off-angle-pressure"
+      ],
+      "dataConfidence": "community"
+    },
+    {
+      "id": "iron-man",
+      "name": "Iron Man",
+      "roles": [
+        "Duelist"
+      ],
+      "portrait": "assets/heroes/iron-man.png",
+      "dive": false,
+      "antiDive": "none",
+      "antiDiveSeverity": 1,
+      "difficulty": 2,
+      "tags": [
+        "aerial",
+        "ranged",
+        "poke"
+      ],
+      "traits": {
+        "mobility": 4,
+        "burst": 4,
+        "sustain": 2,
+        "range": 4,
+        "escape": 3,
+        "peel": 0,
+        "ccResistance": 2,
+        "shieldBreak": 3,
+        "antiAir": 3
+      },
+      "threat": {
+        "cc": 1,
+        "burst": 4,
+        "mobilityDenial": 2,
+        "defensiveCd": 2,
+        "deployables": 1,
+        "peel": 1,
+        "reveal": 0
+      },
+      "strengths": [
+        "Aerial poke and beam pressure",
+        "Hard to reach from the ground"
+      ],
+      "weaknesses": [
+        "Diveable with anti-air tools",
+        "Low objective presence"
+      ],
+      "abilities": [
+        {
+          "name": "Repulsor Beam",
+          "type": "ranged",
+          "tag": "poke",
+          "cooldown": 0,
+          "description": "Sustained aerial pressure."
+        },
+        {
+          "name": "Flight",
+          "type": "mobility",
+          "tag": "aerial",
+          "cooldown": 6,
+          "description": "Flight tool used to hold height."
+        }
+      ],
+      "targetPreference": [
+        "support",
+        "dps",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "off-angle-pressure"
+      ],
+      "dataConfidence": "community"
+    },
+    {
+      "id": "mister-fantastic",
+      "name": "Mister Fantastic",
+      "roles": [
+        "Duelist"
+      ],
+      "portrait": "assets/heroes/mister-fantastic.png",
+      "dive": false,
+      "antiDive": "dedicated",
+      "antiDiveSeverity": 4,
+      "difficulty": 2,
+      "tags": [
+        "peel",
+        "brawler",
+        "bodyguard",
+        "zone-control"
+      ],
+      "traits": {
+        "mobility": 2,
+        "burst": 2,
+        "sustain": 4,
+        "range": 3,
+        "escape": 2,
+        "peel": 5,
+        "ccResistance": 4,
+        "shieldBreak": 3,
+        "antiAir": 2
+      },
+      "threat": {
+        "cc": 3,
+        "burst": 3,
+        "mobilityDenial": 3,
+        "defensiveCd": 3,
+        "deployables": 1,
+        "peel": 5,
+        "reveal": 0
+      },
+      "strengths": [
+        "Built to bodyguard supports",
+        "Grab and stretch denial"
+      ],
+      "weaknesses": [
+        "Modest damage output",
+        "Slow to rotate"
+      ],
+      "abilities": [
+        {
+          "name": "Stretch Grab",
+          "type": "cc",
+          "tag": "cc",
+          "cooldown": 9,
+          "description": "Grab that yanks a diver out of the backline."
+        },
+        {
+          "name": "Inflated Form",
+          "type": "defensive",
+          "tag": "damage-reduction",
+          "cooldown": 12,
+          "description": "Durable form used to body-block dive damage."
+        }
+      ],
+      "targetPreference": [
+        "support",
+        "dps",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "peeling-allied-supports"
+      ],
+      "dataConfidence": "community",
+      "antiDiveNotes": "CC that entangles and pulls, plus defensive tools that survive burst windows. One of Black Cat's hardest opponents and a problem for Psylocke, Magik, Iron Fist and Star-Lord."
+    },
+    {
+      "id": "moon-knight",
+      "name": "Moon Knight",
+      "roles": [
+        "Duelist"
+      ],
+      "portrait": "assets/heroes/moon-knight.png",
+      "dive": false,
+      "antiDive": "situational",
+      "antiDiveSeverity": 2,
+      "difficulty": 2,
+      "tags": [
+        "ranged",
+        "area-denial",
+        "deployables"
+      ],
+      "traits": {
+        "mobility": 3,
+        "burst": 4,
+        "sustain": 2,
+        "range": 4,
+        "escape": 3,
+        "peel": 1,
+        "ccResistance": 2,
+        "shieldBreak": 2,
+        "antiAir": 3
+      },
+      "threat": {
+        "cc": 2,
+        "burst": 4,
+        "mobilityDenial": 2,
+        "defensiveCd": 1,
+        "deployables": 2,
+        "peel": 1,
+        "reveal": 1
+      },
+      "strengths": [
+        "Ankh area denial",
+        "High burst on clumped targets"
+      ],
+      "weaknesses": [
+        "Fragile",
+        "Ankhs are breakable"
+      ],
+      "abilities": [
+        {
+          "name": "Ankh",
+          "type": "deployable",
+          "tag": "deployable",
+          "cooldown": 10,
+          "description": "Deployable that redirects damage and zones a flank."
+        },
+        {
+          "name": "Crescent Dart",
+          "type": "ranged",
+          "tag": "poke",
+          "cooldown": 0,
+          "description": "Ranged pressure on isolated targets."
+        }
+      ],
+      "targetPreference": [
+        "support",
+        "dps",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "off-angle-pressure"
+      ],
+      "dataConfidence": "community"
+    },
+    {
+      "id": "namor",
+      "name": "Namor",
+      "roles": [
+        "Duelist"
+      ],
+      "portrait": "assets/heroes/namor.png",
+      "dive": false,
+      "antiDive": "dedicated",
+      "antiDiveSeverity": 5,
+      "difficulty": 2,
+      "tags": [
+        "peel",
+        "deployables",
+        "ranged",
+        "turrets",
+        "mobility-denial"
+      ],
+      "traits": {
+        "mobility": 3,
+        "burst": 4,
+        "sustain": 3,
+        "range": 3,
+        "escape": 3,
+        "peel": 4,
+        "ccResistance": 3,
+        "shieldBreak": 3,
+        "antiAir": 3
+      },
+      "threat": {
+        "cc": 3,
+        "burst": 4,
+        "mobilityDenial": 3,
+        "defensiveCd": 2,
+        "deployables": 5,
+        "peel": 4,
+        "reveal": 1
+      },
+      "strengths": [
+        "Turrets punish dive paths",
+        "Strong anti-dive zoning",
+        "Automated pressure covers supports"
+      ],
+      "weaknesses": [
+        "Turrets can be shot",
+        "Needs setup time"
+      ],
+      "abilities": [
+        {
+          "name": "Trident Turrets",
+          "type": "deployable",
+          "tag": "deployable",
+          "cooldown": 12,
+          "description": "Automated damage that tracks divers entering the backline."
+        },
+        {
+          "name": "Tidal Wave",
+          "type": "cc",
+          "tag": "knockback",
+          "cooldown": 11,
+          "description": "Knockback that resets a dive engage."
+        }
+      ],
+      "targetPreference": [
+        "support",
+        "dps",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "peeling-allied-supports"
+      ],
+      "dataConfidence": "community",
+      "antiDiveNotes": "Persistent autonomous pressure that punishes repeated short entries. A common anti-dive piece."
+    },
+    {
+      "id": "punisher",
+      "name": "The Punisher",
+      "roles": [
+        "Duelist"
+      ],
+      "portrait": "assets/heroes/punisher.png",
+      "dive": false,
+      "antiDive": "situational",
+      "antiDiveSeverity": 3,
+      "difficulty": 2,
+      "tags": [
+        "ranged",
+        "deployables",
+        "turret",
+        "peel"
+      ],
+      "traits": {
+        "mobility": 2,
+        "burst": 5,
+        "sustain": 2,
+        "range": 5,
+        "escape": 2,
+        "peel": 2,
+        "ccResistance": 2,
+        "shieldBreak": 3,
+        "antiAir": 3
+      },
+      "threat": {
+        "cc": 1,
+        "burst": 5,
+        "mobilityDenial": 2,
+        "defensiveCd": 2,
+        "deployables": 3,
+        "peel": 2,
+        "reveal": 1
+      },
+      "strengths": [
+        "Turret and rifle damage",
+        "Punishes exposed dives"
+      ],
+      "weaknesses": [
+        "Static",
+        "Dies if flanked properly"
+      ],
+      "abilities": [
+        {
+          "name": "Auto-Turret",
+          "type": "deployable",
+          "tag": "deployable",
+          "cooldown": 14,
+          "description": "Automated damage that punishes exposed dive exits."
+        },
+        {
+          "name": "Rifle Fire",
+          "type": "ranged",
+          "tag": "burst",
+          "cooldown": 0,
+          "description": "Sustained ranged damage."
+        }
+      ],
+      "targetPreference": [
+        "support",
+        "dps",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "off-angle-pressure"
+      ],
+      "dataConfidence": "community"
+    },
+    {
+      "id": "scarlet-witch",
+      "name": "Scarlet Witch",
+      "roles": [
+        "Duelist"
+      ],
+      "portrait": "assets/heroes/scarlet-witch.png",
+      "dive": false,
+      "antiDive": "situational",
+      "antiDiveSeverity": 3,
+      "difficulty": 2,
+      "tags": [
+        "ranged",
+        "peel",
+        "auto-aim",
+        "phase",
+        "mobility-denial"
+      ],
+      "traits": {
+        "mobility": 3,
+        "burst": 4,
+        "sustain": 2,
+        "range": 3,
+        "escape": 4,
+        "peel": 2,
+        "ccResistance": 3,
+        "shieldBreak": 2,
+        "antiAir": 4
+      },
+      "threat": {
+        "cc": 2,
+        "burst": 4,
+        "mobilityDenial": 3,
+        "defensiveCd": 2,
+        "deployables": 1,
+        "peel": 2,
+        "reveal": 0
+      },
+      "strengths": [
+        "Auto-aim pressure on divers",
+        "Phase escape"
+      ],
+      "weaknesses": [
+        "Low range for a duelist",
+        "Struggles vs burst"
+      ],
+      "abilities": [
+        {
+          "name": "Hex Bolt",
+          "type": "ranged",
+          "tag": "auto-aim",
+          "cooldown": 0,
+          "description": "Auto-aim damage that tracks mobile divers."
+        },
+        {
+          "name": "Astral Phase",
+          "type": "defensive",
+          "tag": "phase",
+          "cooldown": 12,
+          "description": "Phase escape that blanks an assassination."
+        }
+      ],
+      "targetPreference": [
+        "support",
+        "dps",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "counter-diving"
+      ],
+      "dataConfidence": "community",
+      "antiDiveNotes": "Auto-aim pressure and phase escape. A measured problem for Iron Fist and a general anti-mobility answer."
+    },
+    {
+      "id": "squirrel-girl",
+      "name": "Squirrel Girl",
+      "roles": [
+        "Duelist"
+      ],
+      "portrait": "assets/heroes/squirrel-girl.png",
+      "dive": false,
+      "antiDive": "situational",
+      "antiDiveSeverity": 3,
+      "difficulty": 1,
+      "tags": [
+        "ranged",
+        "area-denial",
+        "root",
+        "trap"
+      ],
+      "traits": {
+        "mobility": 2,
+        "burst": 3,
+        "sustain": 3,
+        "range": 3,
+        "escape": 2,
+        "peel": 3,
+        "ccResistance": 3,
+        "shieldBreak": 3,
+        "antiAir": 2
+      },
+      "threat": {
+        "cc": 4,
+        "burst": 3,
+        "mobilityDenial": 3,
+        "defensiveCd": 1,
+        "deployables": 3,
+        "peel": 3,
+        "reveal": 0
+      },
+      "strengths": [
+        "Root and trap zones",
+        "Denies dive corridors"
+      ],
+      "weaknesses": [
+        "Slow projectiles",
+        "Not a duel winner"
+      ],
+      "abilities": [
+        {
+          "name": "Acorn Snare",
+          "type": "cc",
+          "tag": "root",
+          "cooldown": 10,
+          "description": "Root that punishes a committed dive path."
+        },
+        {
+          "name": "Squirrel Trap",
+          "type": "deployable",
+          "tag": "trap",
+          "cooldown": 12,
+          "description": "Trap that catches divers in flank corridors."
+        }
+      ],
+      "targetPreference": [
+        "support",
+        "dps",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "peeling-allied-supports"
+      ],
+      "dataConfidence": "community"
+    },
+    {
+      "id": "storm",
+      "name": "Storm",
+      "roles": [
+        "Duelist"
+      ],
+      "portrait": "assets/heroes/storm.png",
+      "dive": false,
+      "antiDive": "situational",
+      "antiDiveSeverity": 2,
+      "difficulty": 2,
+      "tags": [
+        "aerial",
+        "ranged",
+        "area-denial",
+        "peel"
+      ],
+      "traits": {
+        "mobility": 3,
+        "burst": 3,
+        "sustain": 3,
+        "range": 4,
+        "escape": 3,
+        "peel": 2,
+        "ccResistance": 2,
+        "shieldBreak": 2,
+        "antiAir": 4
+      },
+      "threat": {
+        "cc": 2,
+        "burst": 3,
+        "mobilityDenial": 3,
+        "defensiveCd": 2,
+        "deployables": 1,
+        "peel": 2,
+        "reveal": 1
+      },
+      "strengths": [
+        "Aerial control and storm zones",
+        "Strong team-fight ultimate"
+      ],
+      "weaknesses": [
+        "Exposed in the air",
+        "Moderate single-target damage"
+      ],
+      "abilities": [
+        {
+          "name": "Storm Surge",
+          "type": "area",
+          "tag": "area-denial",
+          "cooldown": 10,
+          "description": "Weather zone that slows and pressures a flank."
+        },
+        {
+          "name": "Wind Boost",
+          "type": "utility",
+          "tag": "mobility",
+          "cooldown": 12,
+          "description": "Team movement boost for coordinated engages."
+        }
+      ],
+      "targetPreference": [
+        "support",
+        "dps",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "off-angle-pressure",
+        "coordinated-dive"
+      ],
+      "dataConfidence": "community"
+    },
+    {
+      "id": "winter-soldier",
+      "name": "Winter Soldier",
+      "roles": [
+        "Duelist"
+      ],
+      "portrait": "assets/heroes/winter-soldier.png",
+      "dive": false,
+      "antiDive": "situational",
+      "antiDiveSeverity": 3,
+      "difficulty": 3,
+      "tags": [
+        "ranged",
+        "peel",
+        "hook",
+        "cc",
+        "counter-bruiser"
+      ],
+      "traits": {
+        "mobility": 3,
+        "burst": 4,
+        "sustain": 3,
+        "range": 4,
+        "escape": 3,
+        "peel": 2,
+        "ccResistance": 3,
+        "shieldBreak": 3,
+        "antiAir": 2
+      },
+      "threat": {
+        "cc": 3,
+        "burst": 4,
+        "mobilityDenial": 2,
+        "defensiveCd": 1,
+        "deployables": 1,
+        "peel": 2,
+        "reveal": 0
+      },
+      "strengths": [
+        "Hook punishes overextension",
+        "Strong pick potential"
+      ],
+      "weaknesses": [
+        "Reload windows",
+        "Mid-range only"
+      ],
+      "abilities": [
+        {
+          "name": "Hydraulic Hook",
+          "type": "cc",
+          "tag": "cc",
+          "cooldown": 9,
+          "description": "Hook that grabs a diver mid-commit."
+        },
+        {
+          "name": "Arm Cannon",
+          "type": "ranged",
+          "tag": "burst",
+          "cooldown": 6,
+          "description": "Burst projectile that punches through dive HP."
+        }
+      ],
+      "targetPreference": [
+        "support",
+        "dps",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "counter-diving"
+      ],
+      "dataConfidence": "community"
+    },
+    {
+      "id": "gambit",
+      "name": "Gambit",
+      "roles": [
+        "Strategist"
+      ],
+      "portrait": "assets/heroes/gambit.png",
+      "dive": false,
+      "antiDive": "situational",
+      "antiDiveSeverity": 2,
+      "difficulty": 3,
+      "tags": [
+        "sustain",
+        "peel",
+        "ranged",
+        "flexible"
+      ],
+      "traits": {
+        "mobility": 4,
+        "burst": 4,
+        "sustain": 2,
+        "range": 3,
+        "escape": 3,
+        "peel": 1,
+        "ccResistance": 2,
+        "shieldBreak": 2,
+        "antiAir": 2
+      },
+      "threat": {
+        "cc": 3,
+        "burst": 4,
+        "mobilityDenial": 2,
+        "defensiveCd": 1,
+        "deployables": 1,
+        "peel": 1,
+        "reveal": 0
+      },
+      "strengths": [
+        "Backline value worth protecting",
+        "Kinetic card pressure from a safe angle"
+      ],
+      "weaknesses": [
+        "Low peel for a dive engine",
+        "Squishy"
+      ],
+      "abilities": [
+        {
+          "name": "Kinetic Cards",
+          "type": "ranged",
+          "tag": "poke",
+          "cooldown": 0,
+          "description": "Projectile pressure from an off-angle."
+        },
+        {
+          "name": "Card Toss",
+          "type": "burst",
+          "tag": "burst",
+          "cooldown": 8,
+          "description": "Charged card burst on an exposed target."
+        }
+      ],
+      "targetPreference": [
+        "support",
+        "dps",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "sustain-allied-dives",
+        "off-angle-pressure"
+      ],
+      "dataConfidence": "community",
+      "antiDiveNotes": "Backline value worth protecting; ranged card pressure makes the dive more expensive."
+    },
+    {
+      "id": "white-fox",
+      "name": "White Fox",
+      "roles": [
+        "Strategist"
+      ],
+      "portrait": "assets/heroes/white-fox.png",
+      "dive": false,
+      "antiDive": "dedicated",
+      "antiDiveSeverity": 3,
+      "difficulty": 3,
+      "tags": [
+        "peel",
+        "reveal",
+        "sustain",
+        "zone-control",
+        "bodyguard"
+      ],
+      "traits": {
+        "mobility": 3,
+        "burst": 2,
+        "sustain": 5,
+        "range": 4,
+        "escape": 3,
+        "peel": 4,
+        "ccResistance": 3,
+        "shieldBreak": 1,
+        "antiAir": 2
+      },
+      "threat": {
+        "cc": 3,
+        "burst": 2,
+        "mobilityDenial": 3,
+        "defensiveCd": 3,
+        "deployables": 1,
+        "peel": 4,
+        "reveal": 2
+      },
+      "strengths": [
+        "Reveal and tracking deny flanks",
+        "Sustain keeps her carry alive"
+      ],
+      "weaknesses": [
+        "Dataset entry is low confidence",
+        "Low direct damage"
+      ],
+      "abilities": [
+        {
+          "name": "Fox Fire Ward",
+          "type": "defensive",
+          "tag": "barrier",
+          "cooldown": 12,
+          "description": "Ward that protects a support during a dive."
+        },
+        {
+          "name": "Spirit Trace",
+          "type": "utility",
+          "tag": "reveal",
+          "cooldown": 14,
+          "description": "Reveal that exposes an approaching flanker."
+        }
+      ],
+      "targetPreference": [
+        "support",
+        "dps",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "peeling-allied-supports",
+        "coordinated-dive"
+      ],
+      "dataConfidence": "theoretical",
+      "antiDiveNotes": "Control and healing package with a strong anti-Iron-Fist profile; her CC frequency was reduced in Season 11."
+    },
+    {
+      "id": "adam-warlock",
+      "name": "Adam Warlock",
+      "roles": [
+        "Strategist"
+      ],
+      "portrait": "assets/heroes/adam-warlock.png",
+      "dive": false,
+      "antiDive": "situational",
+      "antiDiveSeverity": 2,
+      "difficulty": 2,
+      "tags": [
+        "sustain",
+        "peel",
+        "damage-reduction",
+        "revive"
+      ],
+      "traits": {
+        "mobility": 2,
+        "burst": 3,
+        "sustain": 5,
+        "range": 4,
+        "escape": 2,
+        "peel": 3,
+        "ccResistance": 3,
+        "shieldBreak": 2,
+        "antiAir": 2
+      },
+      "threat": {
+        "cc": 2,
+        "burst": 3,
+        "mobilityDenial": 2,
+        "defensiveCd": 3,
+        "deployables": 0,
+        "peel": 3,
+        "reveal": 0
+      },
+      "strengths": [
+        "Soul bond damage sharing",
+        "Team-wide sustain",
+        "Revive potential"
+      ],
+      "weaknesses": [
+        "Immobile",
+        "Long cooldowns"
+      ],
+      "abilities": [
+        {
+          "name": "Soul Bond",
+          "type": "defensive",
+          "tag": "damage-reduction",
+          "cooldown": 16,
+          "description": "Shares damage across the team, negating dive blowups."
+        },
+        {
+          "name": "Regeneration Cocoon",
+          "type": "utility",
+          "tag": "revive",
+          "cooldown": 30,
+          "description": "Revive that undoes a successful dive trade."
+        }
+      ],
+      "targetPreference": [
+        "support",
+        "dps",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "peeling-allied-supports"
+      ],
+      "dataConfidence": "community"
+    },
+    {
+      "id": "cloak-dagger",
+      "name": "Cloak & Dagger",
+      "roles": [
+        "Strategist"
+      ],
+      "portrait": "assets/heroes/cloak-dagger.png",
+      "dive": false,
+      "antiDive": "situational",
+      "antiDiveSeverity": 3,
+      "difficulty": 2,
+      "tags": [
+        "sustain",
+        "peel",
+        "blind",
+        "phase",
+        "counter-dive"
+      ],
+      "traits": {
+        "mobility": 3,
+        "burst": 3,
+        "sustain": 5,
+        "range": 3,
+        "escape": 4,
+        "peel": 3,
+        "ccResistance": 2,
+        "shieldBreak": 2,
+        "antiAir": 2
+      },
+      "threat": {
+        "cc": 2,
+        "burst": 3,
+        "mobilityDenial": 2,
+        "defensiveCd": 4,
+        "deployables": 1,
+        "peel": 3,
+        "reveal": 0
+      },
+      "strengths": [
+        "Healing veil and blind",
+        "Strong anti-dive utility",
+        "Cloak can phase out of danger"
+      ],
+      "weaknesses": [
+        "Squishy when exposed",
+        "Form management"
+      ],
+      "abilities": [
+        {
+          "name": "Terror Cape",
+          "type": "cc",
+          "tag": "blind",
+          "cooldown": 11,
+          "description": "Blind that breaks a dive's target tracking."
+        },
+        {
+          "name": "Dagger's Veil",
+          "type": "utility",
+          "tag": "sustain",
+          "cooldown": 8,
+          "description": "Healing veil that out-sustains dive chip."
+        }
+      ],
+      "targetPreference": [
+        "support",
+        "dps",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "peeling-allied-supports"
+      ],
+      "dataConfidence": "community",
+      "antiDiveNotes": "Healing veil and blind. Season 11 reduced blind duration, but the sustain still invalidates short dive windows."
+    },
+    {
+      "id": "invisible-woman",
+      "name": "Invisible Woman",
+      "roles": [
+        "Strategist"
+      ],
+      "portrait": "assets/heroes/invisible-woman.png",
+      "dive": false,
+      "antiDive": "dedicated",
+      "antiDiveSeverity": 4,
+      "difficulty": 3,
+      "tags": [
+        "peel",
+        "barrier",
+        "sustain",
+        "knockback",
+        "reveal",
+        "bodyguard"
+      ],
+      "traits": {
+        "mobility": 3,
+        "burst": 3,
+        "sustain": 5,
+        "range": 4,
+        "escape": 3,
+        "peel": 5,
+        "ccResistance": 3,
+        "shieldBreak": 2,
+        "antiAir": 2
+      },
+      "threat": {
+        "cc": 3,
+        "burst": 3,
+        "mobilityDenial": 3,
+        "defensiveCd": 4,
+        "deployables": 2,
+        "peel": 5,
+        "reveal": 1
+      },
+      "strengths": [
+        "Shields and knockback peel",
+        "Denies dive paths",
+        "Excellent bodyguard support"
+      ],
+      "weaknesses": [
+        "Shield placement matters",
+        "Low damage"
+      ],
+      "abilities": [
+        {
+          "name": "Force Barrier",
+          "type": "defensive",
+          "tag": "barrier",
+          "cooldown": 10,
+          "description": "Shield that blocks a dive's burst window."
+        },
+        {
+          "name": "Repulsor Pulse",
+          "type": "cc",
+          "tag": "knockback",
+          "cooldown": 9,
+          "description": "Knockback that launches a diver off a support."
+        }
+      ],
+      "targetPreference": [
+        "support",
+        "dps",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "peeling-allied-supports"
+      ],
+      "dataConfidence": "community",
+      "antiDiveNotes": "Shields and knockback peel deny dive paths, but she is also one of the most vulnerable backline targets for Black Cat, Panther, Magik and Black Cat."
+    },
+    {
+      "id": "jeff",
+      "name": "Jeff the Land Shark",
+      "roles": [
+        "Strategist"
+      ],
+      "portrait": "assets/heroes/jeff.png",
+      "dive": false,
+      "antiDive": "none",
+      "antiDiveSeverity": 1,
+      "difficulty": 1,
+      "tags": [
+        "sustain",
+        "elusive",
+        "mobile"
+      ],
+      "traits": {
+        "mobility": 4,
+        "burst": 2,
+        "sustain": 5,
+        "range": 3,
+        "escape": 4,
+        "peel": 2,
+        "ccResistance": 3,
+        "shieldBreak": 1,
+        "antiAir": 1
+      },
+      "threat": {
+        "cc": 2,
+        "burst": 2,
+        "mobilityDenial": 2,
+        "defensiveCd": 2,
+        "deployables": 1,
+        "peel": 2,
+        "reveal": 0
+      },
+      "strengths": [
+        "Massive healing output",
+        "Elusive and hard to pin"
+      ],
+      "weaknesses": [
+        "No peel tools",
+        "Low damage"
+      ],
+      "abilities": [
+        {
+          "name": "Healing Spray",
+          "type": "utility",
+          "tag": "sustain",
+          "cooldown": 0,
+          "description": "High-throughput healing that out-sustains dives."
+        },
+        {
+          "name": "Submerge",
+          "type": "mobility",
+          "tag": "escape",
+          "cooldown": 9,
+          "description": "Submerge escape that makes him slippery to confirm."
+        }
+      ],
+      "targetPreference": [
+        "support",
+        "dps",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "sustain-allied-dives"
+      ],
+      "dataConfidence": "community"
+    },
+    {
+      "id": "loki",
+      "name": "Loki",
+      "roles": [
+        "Strategist"
+      ],
+      "portrait": "assets/heroes/loki.png",
+      "dive": false,
+      "antiDive": "situational",
+      "antiDiveSeverity": 3,
+      "difficulty": 3,
+      "tags": [
+        "sustain",
+        "deployables",
+        "invulnerability",
+        "clones"
+      ],
+      "traits": {
+        "mobility": 3,
+        "burst": 3,
+        "sustain": 4,
+        "range": 4,
+        "escape": 5,
+        "peel": 3,
+        "ccResistance": 3,
+        "shieldBreak": 2,
+        "antiAir": 2
+      },
+      "threat": {
+        "cc": 2,
+        "burst": 3,
+        "mobilityDenial": 2,
+        "defensiveCd": 4,
+        "deployables": 2,
+        "peel": 3,
+        "reveal": 0
+      },
+      "strengths": [
+        "Rune protection",
+        "Clones and swaps"
+      ],
+      "weaknesses": [
+        "Setup reliant",
+        "Low direct healing"
+      ],
+      "abilities": [
+        {
+          "name": "Rune of Protection",
+          "type": "defensive",
+          "tag": "invulnerability",
+          "cooldown": 18,
+          "description": "Invulnerability field that fully blanks a dive."
+        },
+        {
+          "name": "Illusion Swap",
+          "type": "mobility",
+          "tag": "escape",
+          "cooldown": 10,
+          "description": "Swap with an illusion to escape a dive."
+        }
+      ],
+      "targetPreference": [
+        "support",
+        "dps",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "peeling-allied-supports"
+      ],
+      "dataConfidence": "community"
+    },
+    {
+      "id": "luna-snow",
+      "name": "Luna Snow",
+      "roles": [
+        "Strategist"
+      ],
+      "portrait": "assets/heroes/luna-snow.png",
+      "dive": false,
+      "antiDive": "situational",
+      "antiDiveSeverity": 3,
+      "difficulty": 2,
+      "tags": [
+        "sustain",
+        "peel",
+        "freeze",
+        "cc",
+        "burst-heal"
+      ],
+      "traits": {
+        "mobility": 3,
+        "burst": 3,
+        "sustain": 5,
+        "range": 4,
+        "escape": 3,
+        "peel": 3,
+        "ccResistance": 2,
+        "shieldBreak": 2,
+        "antiAir": 3
+      },
+      "threat": {
+        "cc": 3,
+        "burst": 3,
+        "mobilityDenial": 2,
+        "defensiveCd": 3,
+        "deployables": 0,
+        "peel": 3,
+        "reveal": 0
+      },
+      "strengths": [
+        "Freeze peel",
+        "Best-in-class healing ultimate"
+      ],
+      "weaknesses": [
+        "Freeze is skill-shot reliant",
+        "Immobile while healing"
+      ],
+      "abilities": [
+        {
+          "name": "Absolute Zero",
+          "type": "cc",
+          "tag": "freeze",
+          "cooldown": 11,
+          "description": "Freeze projectile that stops a committed dive."
+        },
+        {
+          "name": "Ice Arts",
+          "type": "utility",
+          "tag": "burst-heal",
+          "cooldown": 14,
+          "description": "Burst healing that saves a dived teammate."
+        }
+      ],
+      "targetPreference": [
+        "support",
+        "dps",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "sustain-allied-dives",
+        "peeling-allied-supports"
+      ],
+      "dataConfidence": "community",
+      "antiDiveNotes": "CC plus high defensive output. Especially dangerous when another peeler is present; her freeze was shortened in Season 11."
+    },
+    {
+      "id": "mantis",
+      "name": "Mantis",
+      "roles": [
+        "Strategist"
+      ],
+      "portrait": "assets/heroes/mantis.png",
+      "dive": false,
+      "antiDive": "situational",
+      "antiDiveSeverity": 3,
+      "difficulty": 2,
+      "tags": [
+        "sustain",
+        "peel",
+        "sleep",
+        "damage-boost",
+        "cc"
+      ],
+      "traits": {
+        "mobility": 3,
+        "burst": 3,
+        "sustain": 4,
+        "range": 4,
+        "escape": 3,
+        "peel": 2,
+        "ccResistance": 2,
+        "shieldBreak": 2,
+        "antiAir": 2
+      },
+      "threat": {
+        "cc": 3,
+        "burst": 3,
+        "mobilityDenial": 2,
+        "defensiveCd": 2,
+        "deployables": 0,
+        "peel": 2,
+        "reveal": 0
+      },
+      "strengths": [
+        "Sleep shuts down dives",
+        "Damage boost enables divers"
+      ],
+      "weaknesses": [
+        "Squishy",
+        "Requires line of sight"
+      ],
+      "abilities": [
+        {
+          "name": "Spore Slumber",
+          "type": "cc",
+          "tag": "sleep",
+          "cooldown": 12,
+          "description": "Sleep that cancels an assassination attempt."
+        },
+        {
+          "name": "Nature's Favor",
+          "type": "utility",
+          "tag": "damage-boost",
+          "cooldown": 6,
+          "description": "Damage boost that lets her team trade a dive."
+        }
+      ],
+      "targetPreference": [
+        "support",
+        "dps",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "sustain-allied-dives",
+        "peeling-allied-supports"
+      ],
+      "dataConfidence": "community",
+      "antiDiveNotes": "Sleep cancels an assassination attempt, and the damage boost lets her team trade a dive. A strong CC punish for melee divers."
+    },
+    {
+      "id": "rocket",
+      "name": "Rocket Raccoon",
+      "roles": [
+        "Strategist"
+      ],
+      "portrait": "assets/heroes/rocket.png",
+      "dive": false,
+      "antiDive": "situational",
+      "antiDiveSeverity": 2,
+      "difficulty": 2,
+      "tags": [
+        "sustain",
+        "deployables",
+        "revive",
+        "elusive"
+      ],
+      "traits": {
+        "mobility": 4,
+        "burst": 2,
+        "sustain": 4,
+        "range": 3,
+        "escape": 4,
+        "peel": 2,
+        "ccResistance": 2,
+        "shieldBreak": 2,
+        "antiAir": 1
+      },
+      "threat": {
+        "cc": 1,
+        "burst": 2,
+        "mobilityDenial": 2,
+        "defensiveCd": 2,
+        "deployables": 3,
+        "peel": 2,
+        "reveal": 1
+      },
+      "strengths": [
+        "Beacon and revive utility",
+        "Hard to catch"
+      ],
+      "weaknesses": [
+        "Low burst healing",
+        "Needs team positioning"
+      ],
+      "abilities": [
+        {
+          "name": "Guardian Beacon",
+          "type": "deployable",
+          "tag": "revive",
+          "cooldown": 25,
+          "description": "Revive beacon that punishes a failed dive trade."
+        },
+        {
+          "name": "Jetpack Dash",
+          "type": "mobility",
+          "tag": "escape",
+          "cooldown": 8,
+          "description": "Escape dash that makes him hard to confirm."
+        }
+      ],
+      "targetPreference": [
+        "support",
+        "dps",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "sustain-allied-dives"
+      ],
+      "dataConfidence": "community"
+    },
+    {
+      "id": "ultron",
+      "name": "Ultron",
+      "roles": [
+        "Strategist"
+      ],
+      "portrait": "assets/heroes/ultron.png",
+      "dive": false,
+      "antiDive": "situational",
+      "antiDiveSeverity": 2,
+      "difficulty": 3,
+      "tags": [
+        "sustain",
+        "peel",
+        "aerial",
+        "drone"
+      ],
+      "traits": {
+        "mobility": 3,
+        "burst": 3,
+        "sustain": 4,
+        "range": 4,
+        "escape": 3,
+        "peel": 3,
+        "ccResistance": 3,
+        "shieldBreak": 2,
+        "antiAir": 2
+      },
+      "threat": {
+        "cc": 2,
+        "burst": 3,
+        "mobilityDenial": 2,
+        "defensiveCd": 3,
+        "deployables": 1,
+        "peel": 3,
+        "reveal": 1
+      },
+      "strengths": [
+        "Drone healing and flight",
+        "Enables dive sustain"
+      ],
+      "weaknesses": [
+        "Moderate healing throughput",
+        "Cooldown reliant"
+      ],
+      "abilities": [
+        {
+          "name": "Repair Drone",
+          "type": "utility",
+          "tag": "sustain",
+          "cooldown": 10,
+          "description": "Drone healing that follows a diver in."
+        },
+        {
+          "name": "Flight Protocol",
+          "type": "mobility",
+          "tag": "aerial",
+          "cooldown": 8,
+          "description": "Flight repositioning that keeps him safe from melee."
+        }
+      ],
+      "targetPreference": [
+        "support",
+        "dps",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "sustain-allied-dives"
+      ],
+      "dataConfidence": "community",
+      "antiDiveNotes": "Not a conventional stun anti-diver, but a measured hard counter to Gorr while Psylocke and Star-Lord exploit him from range."
+    },
+    {
+      "id": "devil-dinosaur",
+      "name": "Devil Dinosaur",
+      "roles": [
+        "Vanguard"
+      ],
+      "portrait": "assets/heroes/devil-dinosaur.png",
+      "dive": false,
+      "antiDive": "dedicated",
+      "antiDiveSeverity": 5,
+      "difficulty": 3,
+      "tags": [
+        "peel",
+        "brawler",
+        "cc",
+        "mobility-denial",
+        "bodyguard",
+        "displacement"
+      ],
+      "traits": {
+        "mobility": 3,
+        "burst": 3,
+        "sustain": 5,
+        "range": 1,
+        "escape": 2,
+        "peel": 5,
+        "ccResistance": 5,
+        "shieldBreak": 4,
+        "antiAir": 2
+      },
+      "threat": {
+        "cc": 4,
+        "burst": 4,
+        "mobilityDenial": 3,
+        "defensiveCd": 3,
+        "deployables": 0,
+        "peel": 5,
+        "reveal": 1
+      },
+      "strengths": [
+        "Massive body presence and displacement",
+        "Punishes close-range commitment",
+        "Season 11 research ranks it the hardest counter for several divers"
+      ],
+      "weaknesses": [
+        "Large hitbox",
+        "Limited ranged presence"
+      ],
+      "abilities": [
+        {
+          "name": "Dino Charge",
+          "type": "cc",
+          "tag": "knockback",
+          "cooldown": 10,
+          "description": "Displacement charge that removes a diver from the backline."
+        },
+        {
+          "name": "Savage Roar",
+          "type": "cc",
+          "tag": "cc",
+          "cooldown": 12,
+          "description": "Area control that interrupts a committed combo."
+        }
+      ],
+      "targetPreference": [
+        "vanguard",
+        "dps",
+        "support"
+      ],
+      "responsibilities": [
+        "peeling-allied-supports",
+        "tank-disruption"
+      ],
+      "dataConfidence": "community",
+      "notes": "Included from the Season 11 research pass: measured as a strong counter into Daredevil, Black Cat, The Thing and Mister Fantastic interactions.",
+      "antiDiveNotes": "Massive body presence and close-range punishment. Measured as the hardest counter for Daredevil and a major threat to Black Cat, Mister Fantastic and Gorr."
+    },
+    {
+      "id": "elsa-bloodstone",
+      "name": "Elsa Bloodstone",
+      "roles": [
+        "Duelist"
+      ],
+      "portrait": "assets/heroes/elsa-bloodstone.png",
+      "dive": false,
+      "antiDive": "dedicated",
+      "antiDiveSeverity": 4,
+      "difficulty": 3,
+      "tags": [
+        "peel",
+        "trap",
+        "root",
+        "ranged",
+        "area-denial"
+      ],
+      "traits": {
+        "mobility": 3,
+        "burst": 4,
+        "sustain": 3,
+        "range": 4,
+        "escape": 3,
+        "peel": 4,
+        "ccResistance": 3,
+        "shieldBreak": 2,
+        "antiAir": 3
+      },
+      "threat": {
+        "cc": 4,
+        "burst": 4,
+        "mobilityDenial": 4,
+        "defensiveCd": 2,
+        "deployables": 4,
+        "peel": 4,
+        "reveal": 1
+      },
+      "strengths": [
+        "Smoky Snare trap immobilises a predictable entry",
+        "Punishes deterministic dive paths"
+      ],
+      "weaknesses": [
+        "Trap must be pre-placed",
+        "Less valuable on open maps"
+      ],
+      "abilities": [
+        {
+          "name": "Smoky Snare",
+          "type": "deployable",
+          "tag": "trap",
+          "cooldown": 14,
+          "description": "Invisible and invulnerable trap that immobilises a triggered target for up to 1.2s."
+        },
+        {
+          "name": "Bloodstone Volley",
+          "type": "ranged",
+          "tag": "poke",
+          "cooldown": 0,
+          "description": "Ranged pressure that punishes a committed diver's exit."
+        }
+      ],
+      "targetPreference": [
+        "support",
+        "dps",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "peeling-allied-supports"
+      ],
+      "dataConfidence": "community",
+      "notes": "Season 11 reduced her Devil Dinosaur interaction after it was flagged as excessively punishing for high-mobility heroes.",
+      "antiDiveNotes": "Smoky Snare is invisible and invulnerable after deployment and immobilises the triggered target for up to 1.2s. Punishes deterministic entry paths."
+    },
+    {
+      "id": "angela",
+      "name": "Angela",
+      "roles": [
+        "Vanguard"
+      ],
+      "portrait": "assets/heroes/angela.png",
+      "dive": true,
+      "antiDive": "dedicated",
+      "antiDiveSeverity": 4,
+      "difficulty": 3,
+      "tags": [
+        "brawler",
+        "committed",
+        "cc",
+        "anti-air",
+        "mobility-denial",
+        "counter-diver"
+      ],
+      "traits": {
+        "mobility": 5,
+        "burst": 4,
+        "sustain": 5,
+        "range": 1,
+        "escape": 3,
+        "peel": 4,
+        "ccResistance": 4,
+        "shieldBreak": 4,
+        "antiAir": 5
+      },
+      "threat": {
+        "cc": 4,
+        "burst": 4,
+        "mobilityDenial": 4,
+        "defensiveCd": 3,
+        "deployables": 1,
+        "peel": 4,
+        "reveal": 2
+      },
+      "strengths": [
+        "Can contest and ground mobile heroes",
+        "Conditional dive and anti-dive in the same pick",
+        "Star-Lord Team-Up reveals, slams and grounds enemies"
+      ],
+      "weaknesses": [
+        "Devil Dinosaur is a measured hard counter",
+        "Needs team support to anchor a frontline"
+      ],
+      "abilities": [
+        {
+          "name": "Grounding Slam",
+          "type": "cc",
+          "tag": "mobility-denial",
+          "cooldown": 11,
+          "description": "Grounds aerial and mobile divers, denying their escape."
+        },
+        {
+          "name": "Star-Lord Team-Up",
+          "type": "utility",
+          "tag": "reveal",
+          "cooldown": 18,
+          "description": "Reveals, slams and grounds enemies; a strong anti-mobility tool."
+        }
+      ],
+      "targetPreference": [
+        "support",
+        "dps",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "counter-diving",
+        "tank-disruption",
+        "coordinated-dive"
+      ],
+      "dataConfidence": "community",
+      "notes": "Research lists her among the hardest counters for Spider-Man and Human Torch; Devil Dinosaur counters her in turn.",
+      "antiDiveNotes": "Contests mobility and grounds flyers, and doubles as a counter-diver. Devil Dinosaur is her measured hard counter."
+    },
+    {
+      "id": "the-hood",
+      "name": "The Hood",
+      "roles": [
+        "Vanguard"
+      ],
+      "portrait": "assets/heroes/the-hood.png",
+      "dive": true,
+      "antiDive": "situational",
+      "antiDiveSeverity": 2,
+      "difficulty": 3,
+      "tags": [
+        "brawler",
+        "committed",
+        "ranged",
+        "dive-tank"
+      ],
+      "traits": {
+        "mobility": 4,
+        "burst": 4,
+        "sustain": 4,
+        "range": 2,
+        "escape": 3,
+        "peel": 2,
+        "ccResistance": 3,
+        "shieldBreak": 3,
+        "antiAir": 2
+      },
+      "threat": {
+        "cc": 3,
+        "burst": 4,
+        "mobilityDenial": 2,
+        "defensiveCd": 2,
+        "deployables": 1,
+        "peel": 2,
+        "reveal": 1
+      },
+      "strengths": [
+        "Better target access than static shield tanks",
+        "Mobile burst pressure on the backline"
+      ],
+      "weaknesses": [
+        "Can leave the team without conventional protection",
+        "Measured hard counter is Wolverine"
+      ],
+      "abilities": [
+        {
+          "name": "Cloak of Shadows",
+          "type": "mobility",
+          "tag": "mobility",
+          "cooldown": 9,
+          "description": "Mobile repositioning used for off-angle dives."
+        },
+        {
+          "name": "Brimstone Burst",
+          "type": "burst",
+          "tag": "burst",
+          "cooldown": 12,
+          "description": "Close-range burst that pressures vulnerable backliners."
+        }
+      ],
+      "targetPreference": [
+        "support",
+        "dps",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "coordinated-dive",
+        "tank-disruption"
+      ],
+      "dataConfidence": "theoretical"
+    },
+    {
+      "id": "phoenix",
+      "name": "Phoenix",
+      "roles": [
+        "Duelist"
+      ],
+      "portrait": "assets/heroes/phoenix.png",
+      "dive": true,
+      "antiDive": "none",
+      "antiDiveSeverity": 1,
+      "difficulty": 3,
+      "tags": [
+        "flanker",
+        "burst",
+        "aerial",
+        "clean-disengage"
+      ],
+      "traits": {
+        "mobility": 4,
+        "burst": 5,
+        "sustain": 2,
+        "range": 3,
+        "escape": 4,
+        "peel": 1,
+        "ccResistance": 2,
+        "shieldBreak": 3,
+        "antiAir": 4
+      },
+      "threat": {
+        "cc": 1,
+        "burst": 5,
+        "mobilityDenial": 3,
+        "defensiveCd": 1,
+        "deployables": 0,
+        "peel": 1,
+        "reveal": 0
+      },
+      "strengths": [
+        "Unexpected-angle flanking",
+        "Strong burst potential and escape access"
+      ],
+      "weaknesses": [
+        "Season 11 reduced Spark detonation damage",
+        "Fragile when revealed"
+      ],
+      "abilities": [
+        {
+          "name": "Spark Detonation",
+          "type": "burst",
+          "tag": "burst",
+          "cooldown": 8,
+          "description": "Burst detonation; Season 11 reduced its damage after over-performance."
+        },
+        {
+          "name": "Flame Ascend",
+          "type": "mobility",
+          "tag": "aerial",
+          "cooldown": 10,
+          "description": "Vertical repositioning for off-angle entries."
+        }
+      ],
+      "targetPreference": [
+        "support",
+        "dps",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "off-angle-pressure",
+        "backline-assassination"
+      ],
+      "dataConfidence": "theoretical"
+    },
+    {
+      "id": "black-widow",
+      "name": "Black Widow",
+      "roles": [
+        "Duelist"
+      ],
+      "portrait": "assets/heroes/black-widow.png",
+      "dive": false,
+      "antiDive": "situational",
+      "antiDiveSeverity": 2,
+      "difficulty": 3,
+      "colors": [
+        "#2b2b33",
+        "#0a0a0d"
+      ],
+      "initials": "BW",
+      "tags": [
+        "ranged",
+        "sniper",
+        "reveal"
+      ],
+      "traits": {
+        "mobility": 3,
+        "burst": 4,
+        "sustain": 2,
+        "range": 5,
+        "escape": 3,
+        "peel": 1,
+        "ccResistance": 2,
+        "shieldBreak": 2,
+        "antiAir": 4
+      },
+      "threat": {
+        "cc": 2,
+        "burst": 4,
+        "mobilityDenial": 2,
+        "defensiveCd": 1,
+        "deployables": 1,
+        "peel": 1,
+        "reveal": 2
+      },
+      "strengths": [
+        "Long-range picks",
+        "Punishes exposed fliers"
+      ],
+      "weaknesses": [
+        "Fragile when dived",
+        "Needs peel from her team"
+      ],
+      "abilities": [
+        {
+          "name": "Widow's Bite",
+          "type": "ranged",
+          "tag": "one-shot",
+          "cooldown": 0,
+          "description": "Long-range burst that punishes predictable dive arcs."
+        },
+        {
+          "name": "Recon Scope",
+          "type": "utility",
+          "tag": "reveal",
+          "cooldown": 12,
+          "description": "Reveal that tracks flankers before they commit."
+        }
+      ],
+      "targetPreference": [
+        "support",
+        "dps",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "off-angle-pressure"
+      ],
+      "dataConfidence": "theoretical"
+    },
+    {
+      "id": "cyclops",
+      "name": "Cyclops",
+      "roles": [
+        "Duelist"
+      ],
+      "portrait": "assets/heroes/cyclops.png",
+      "dive": false,
+      "antiDive": "situational",
+      "antiDiveSeverity": 2,
+      "difficulty": 2,
+      "colors": [
+        "#d4b13a",
+        "#1a1408"
+      ],
+      "initials": "CYC",
+      "tags": [
+        "ranged",
+        "poke",
+        "area-denial"
+      ],
+      "traits": {
+        "mobility": 2,
+        "burst": 4,
+        "sustain": 3,
+        "range": 5,
+        "escape": 2,
+        "peel": 2,
+        "ccResistance": 2,
+        "shieldBreak": 3,
+        "antiAir": 3
+      },
+      "threat": {
+        "cc": 2,
+        "burst": 4,
+        "mobilityDenial": 2,
+        "defensiveCd": 1,
+        "deployables": 0,
+        "peel": 2,
+        "reveal": 1
+      },
+      "strengths": [
+        "Long-range optic pressure",
+        "Punishes exposed dive exits"
+      ],
+      "weaknesses": [
+        "Low mobility",
+        "Vulnerable when closed on"
+      ],
+      "abilities": [
+        {
+          "name": "Optic Blast",
+          "type": "ranged",
+          "tag": "poke",
+          "cooldown": 0,
+          "description": "Long-range beam pressure."
+        },
+        {
+          "name": "Ricochet Beam",
+          "type": "ranged",
+          "tag": "burst",
+          "cooldown": 8,
+          "description": "Angled burst that punishes clustered entries."
+        }
+      ],
+      "targetPreference": [
+        "support",
+        "dps",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "off-angle-pressure"
+      ],
+      "dataConfidence": "theoretical"
+    },
+    {
+      "id": "jubilee",
+      "name": "Jubilee",
+      "roles": [
+        "Strategist"
+      ],
+      "portrait": "assets/heroes/jubilee.png",
+      "dive": false,
+      "antiDive": "situational",
+      "antiDiveSeverity": 2,
+      "difficulty": 2,
+      "colors": [
+        "#f2c84b",
+        "#1a1408"
+      ],
+      "initials": "JUB",
+      "tags": [
+        "sustain",
+        "peel",
+        "blind"
+      ],
+      "traits": {
+        "mobility": 3,
+        "burst": 3,
+        "sustain": 4,
+        "range": 4,
+        "escape": 3,
+        "peel": 3,
+        "ccResistance": 2,
+        "shieldBreak": 2,
+        "antiAir": 2
+      },
+      "threat": {
+        "cc": 3,
+        "burst": 3,
+        "mobilityDenial": 2,
+        "defensiveCd": 2,
+        "deployables": 0,
+        "peel": 3,
+        "reveal": 1
+      },
+      "strengths": [
+        "Blinding utility against divers",
+        "Sustain support"
+      ],
+      "weaknesses": [
+        "Squishy",
+        "Requires line of sight"
+      ],
+      "abilities": [
+        {
+          "name": "Photon Flash",
+          "type": "cc",
+          "tag": "blind",
+          "cooldown": 11,
+          "description": "Blind that breaks a dive tracker."
+        },
+        {
+          "name": "Fireworks Field",
+          "type": "utility",
+          "tag": "sustain",
+          "cooldown": 9,
+          "description": "Sustain field that out-heals dive chip."
+        }
+      ],
+      "targetPreference": [
+        "support",
+        "dps",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "peeling-allied-supports"
+      ],
+      "dataConfidence": "theoretical"
+    },
+    {
+      "id": "nightcrawler",
+      "name": "Nightcrawler",
+      "roles": [
+        "Strategist"
+      ],
+      "portrait": "assets/heroes/nightcrawler.png",
+      "dive": true,
+      "antiDive": "situational",
+      "antiDiveSeverity": 2,
+      "difficulty": 3,
+      "colors": [
+        "#4a3fa8",
+        "#0d0a1c"
+      ],
+      "initials": "NC",
+      "tags": [
+        "mobile",
+        "peel",
+        "stealth",
+        "sustain"
+      ],
+      "traits": {
+        "mobility": 5,
+        "burst": 3,
+        "sustain": 4,
+        "range": 2,
+        "escape": 5,
+        "peel": 3,
+        "ccResistance": 3,
+        "shieldBreak": 2,
+        "antiAir": 1
+      },
+      "threat": {
+        "cc": 2,
+        "burst": 3,
+        "mobilityDenial": 2,
+        "defensiveCd": 2,
+        "deployables": 0,
+        "peel": 3,
+        "reveal": 0
+      },
+      "strengths": [
+        "Teleport mobility",
+        "Difficult to pin down"
+      ],
+      "weaknesses": [
+        "Low damage",
+        "Support-oriented kit"
+      ],
+      "abilities": [
+        {
+          "name": "Bamf",
+          "type": "mobility",
+          "tag": "mobility",
+          "cooldown": 8,
+          "description": "Teleport repositioning for support rotations and escapes."
+        },
+        {
+          "name": "Shadow Strike",
+          "type": "burst",
+          "tag": "burst",
+          "cooldown": 10,
+          "description": "Short burst that punishes an isolated diver."
+        }
+      ],
+      "targetPreference": [
+        "support",
+        "dps",
+        "vanguard"
+      ],
+      "responsibilities": [
+        "sustain-allied-dives",
+        "peeling-allied-supports"
+      ],
+      "dataConfidence": "theoretical"
+    }
+  ]
+}

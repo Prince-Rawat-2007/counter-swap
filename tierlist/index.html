@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="description" content="Marvel Rivals hero matchup list: pick a hero on the left, then the heroes they counter or are good into on the right." />
+  <title>Marvel Rivals — Matchup List</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to matchup list</a>
+
+  <header class="app-header">
+    <div class="brand">
+      <span class="brand-badge" aria-hidden="true">MR</span>
+      <div>
+        <h1>Matchup List</h1>
+        <p class="brand-sub">Marvel Rivals &middot; <span id="hero-total">0</span> heroes &middot; pick a hero, then who they beat</p>
+      </div>
+    </div>
+    <div class="header-actions">
+      <div class="icon-switch" id="icon-switch" role="group" aria-label="Icon style">
+        <button type="button" class="chip is-active" data-icon="default">Default</button>
+        <button type="button" class="chip" data-icon="lord">Lord</button>
+        <button type="button" class="chip" data-icon="champ" title="Dynamic Deluxe (Champion) animated avatars">Dynamic</button>
+      </div>
+      <button type="button" class="btn" id="btn-add-row">Add slot</button>
+      <button type="button" class="btn" id="btn-export">Export JSON</button>
+      <button type="button" class="btn" id="btn-import">Import JSON</button>
+      <button type="button" class="btn btn-danger" id="btn-reset">Reset</button>
+      <input type="file" id="import-file" accept="application/json" hidden />
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="row-head" aria-hidden="true">
+      <span class="row-head-left">Your hero</span>
+      <span class="row-head-right">Good into / counters</span>
+    </div>
+
+    <section id="rows" class="rows" aria-label="Matchup rows"></section>
+
+    <button type="button" class="add-row" id="btn-add-row-bottom">+ Add matchup slot</button>
+
+    <section class="pool-section" aria-labelledby="pool-title">
+      <div class="pool-head">
+        <h2 id="pool-title"><span id="pool-label">All heroes</span> <span class="count" id="pool-count">0</span></h2>
+        <div class="pool-tools">
+          <label class="search">
+            <span class="sr-only">Filter heroes by name</span>
+            <input type="search" id="search" placeholder="Filter heroes…" autocomplete="off" />
+          </label>
+          <div class="role-filter" id="role-filter" role="group" aria-label="Filter by role">
+            <button type="button" class="chip is-active" data-role="all">All</button>
+            <button type="button" class="chip" data-role="Vanguard">Vanguard</button>
+            <button type="button" class="chip" data-role="Duelist">Duelist</button>
+            <button type="button" class="chip" data-role="Strategist">Strategist</button>
+          </div>
+          <div class="role-filter" id="style-filter" role="group" aria-label="Filter by playstyle">
+            <button type="button" class="chip is-active" data-style="all">Any style</button>
+            <button type="button" class="chip" data-style="dive">Dive</button>
+            <button type="button" class="chip" data-style="antiDive">Counters dive</button>
+          </div>
+        </div>
+      </div>
+      <div id="pool" class="pool" aria-label="All heroes"></div>
+      <p class="hint-line" id="pool-empty" hidden>No heroes match that filter.</p>
+
+      <div class="custom-lists" role="group" aria-label="Custom filter lists">
+        <span class="custom-label">Edit custom list</span>
+        <button type="button" class="chip chip-count" data-custom="dive">My Dive <span id="custom-dive-count">0</span></button>
+        <button type="button" class="chip chip-count" data-custom="antiDive">My Counters <span id="custom-anti-count">0</span></button>
+        <button type="button" class="chip" id="btn-custom-clear">Reset to dataset</button>
+        <span class="custom-hint" id="custom-hint">Editing shows every hero — ＋ adds, ✓ removes.</span>
+      </div>
+    </section>
+  </main>
+
+  <p class="shortcuts">
+    Drag any hero from the list onto a row — the left cell sets that row's hero, the right side adds a
+    counter. Dragging never removes a hero from the list. In one row a hero appears only once. Click a
+    left portrait to change it, or focus a hero and press <kbd>Delete</kbd> to take it off the row.
+  </p>
+
+  <div class="overlay" id="picker-overlay" hidden>
+    <div class="picker" role="dialog" aria-modal="true" aria-labelledby="picker-title">
+      <div class="picker-head">
+        <h2 id="picker-title">Pick a hero</h2>
+        <button type="button" class="btn" id="picker-close">Close</button>
+      </div>
+      <div class="picker-tools">
+        <label class="search">
+          <span class="sr-only">Filter heroes by name</span>
+          <input type="search" id="picker-search" placeholder="Filter heroes…" autocomplete="off" />
+        </label>
+        <div class="role-filter" id="picker-roles" role="group" aria-label="Filter by role">
+          <button type="button" class="chip is-active" data-role="all">All</button>
+          <button type="button" class="chip" data-role="Vanguard">Vanguard</button>
+          <button type="button" class="chip" data-role="Duelist">Duelist</button>
+          <button type="button" class="chip" data-role="Strategist">Strategist</button>
+        </div>
+        <div class="role-filter" id="picker-styles" role="group" aria-label="Filter by playstyle">
+          <button type="button" class="chip is-active" data-style="all">Any style</button>
+          <button type="button" class="chip" data-style="dive">Dive</button>
+          <button type="button" class="chip" data-style="antiDive">Counters dive</button>
+        </div>
+      </div>
+      <div id="picker-grid" class="pool picker-grid" aria-label="Hero choices"></div>
+    </div>
+  </div>
+
+  <div id="ghost-layer" class="ghost-layer" aria-hidden="true"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/heroes.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

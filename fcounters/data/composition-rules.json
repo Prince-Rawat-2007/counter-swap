@@ -1,0 +1,258 @@
+{
+  "version": 2,
+  "notes": "Rules match on hero IDs AND ability tags so new heroes are picked up automatically. Effects are point adjustments on the 0-100 factor scale, applied once per rule.",
+  "rules": [
+    {
+      "id": "enemy-layered-mobility-denial",
+      "name": "Layered movement denial",
+      "category": "enemy_anti_dive_overlap",
+      "appliesTo": "enemy",
+      "require": { "tags": ["mobility-denial", "root", "trap"], "minCount": 3 },
+      "effects": [
+        { "when": { "candidateTags": ["committed"] }, "points": -12, "explanation": "Three or more movement-denial sources overlap, so a committed melee dive gets caught in at least one layer on the way in or out." },
+        { "when": { "candidateTags": ["flexible"] }, "points": -4, "explanation": "Layered denial limits entries, but ranged pressure is only partially affected." }
+      ],
+      "mechanisms": ["mobility-denial", "root", "trap"],
+      "gameplay": ["Do not fight inside denial zones", "Clear the zones or play outside them"],
+      "confidence": "medium"
+    },
+    {
+      "id": "enemy-triple-anti-dive-core",
+      "name": "The Thing + Namor + Peni overlap",
+      "category": "enemy_anti_dive_overlap",
+      "appliesTo": "enemy",
+      "require": { "heroIds": ["the-thing", "namor", "peni-parker"], "minCount": 3 },
+      "effects": [
+        { "when": {}, "points": -10, "explanation": "The three strongest anti-dive bodies overlap: charge displacement, tracking turrets and mine/snare denial all cover the same engage window, which is more than the sum of the parts." },
+        { "when": { "candidateTags": ["committed"] }, "points": -6, "explanation": "The overlap specifically punishes divers that must hold position to confirm a kill." }
+      ],
+      "mechanisms": ["cc", "deployable", "mobility-denial"],
+      "gameplay": ["Treat the backline as a no-commit zone until at least two of the three layers are spent", "Range pressure is the only value that does not pay a denial tax"],
+      "confidence": "medium"
+    },
+    {
+      "id": "enemy-dual-anti-dive",
+      "name": "Dual anti-dive pairing",
+      "category": "enemy_anti_dive_overlap",
+      "appliesTo": "enemy",
+      "require": { "heroIds": ["the-thing", "namor", "peni-parker", "rogue", "invisible-woman", "mister-fantastic"], "minCount": 2 },
+      "effects": [
+        { "when": { "candidateTags": ["committed"] }, "points": -6, "explanation": "Two dedicated peel bodies cover each other's cooldowns, removing the single window a committed dive normally waits for." },
+        { "when": { "candidateTags": ["flexible"] }, "points": -2, "explanation": "Two peel bodies limit safe angles but do not stop ranged value." }
+      ],
+      "mechanisms": ["cc", "deployable", "barrier"],
+      "gameplay": ["Force one cooldown from range, then test the other side"],
+      "confidence": "medium"
+    },
+    {
+      "id": "enemy-cc-stack",
+      "name": "Overlapping control",
+      "category": "enemy_anti_dive_overlap",
+      "appliesTo": "enemy",
+      "require": { "tags": ["cc"], "minCount": 3 },
+      "effects": [
+        { "when": { "candidateTags": ["committed"] }, "points": -8, "explanation": "Multiple control sources mean the first stun is usually followed by a second; the commit window is unsafe." },
+        { "when": { "candidateTags": ["flexible"] }, "points": -2, "explanation": "Control matters less when you do not need to enter its range." }
+      ],
+      "mechanisms": ["cc"],
+      "gameplay": ["Track each control cooldown individually", "Enter on the second cooldown, not the first"],
+      "confidence": "medium"
+    },
+    {
+      "id": "enemy-deployable-stack",
+      "name": "Automated damage coverage",
+      "category": "enemy_anti_dive_overlap",
+      "appliesTo": "enemy",
+      "require": { "tags": ["deployable"], "minCount": 3 },
+      "effects": [
+        { "when": { "candidateTags": ["committed"] }, "points": -7, "explanation": "Automated damage covers the exit, not the entry, so the dive gets confirmed and then loses the trade." },
+        { "when": { "candidateTags": ["flexible"] }, "points": -3, "explanation": "Deployables can be shot from range before committing." }
+      ],
+      "mechanisms": ["deployable"],
+      "gameplay": ["Clear deployables before the dive", "Never dive with an untraded turret on the exit line"],
+      "confidence": "medium"
+    },
+    {
+      "id": "enemy-protected-backline",
+      "name": "Barrier and invulnerability cover",
+      "category": "enemy_anti_dive_overlap",
+      "appliesTo": "enemy",
+      "require": { "tags": ["invulnerability", "barrier"], "minCount": 2 },
+      "effects": [
+        { "when": { "candidateTags": ["committed"] }, "points": -5, "explanation": "A single invulnerability or barrier blanks the entire burst window of a melee assassin." },
+        { "when": { "candidateTags": ["flexible"] }, "points": -3, "explanation": "Cover delays confirmation but accepts continuous pressure." }
+      ],
+      "mechanisms": ["invulnerability", "barrier"],
+      "gameplay": ["Force the cover ability with a fake commit", "Re-engage immediately on its cooldown"],
+      "confidence": "medium"
+    },
+    {
+      "id": "enemy-reveal-stack",
+      "name": "Reveal and tracking",
+      "category": "enemy_anti_dive_overlap",
+      "appliesTo": "enemy",
+      "require": { "tags": ["reveal"], "minCount": 2 },
+      "effects": [
+        { "when": { "candidateTags": ["stealth", "flanker"] }, "points": -8, "explanation": "Reveal removes the timing and angle advantage that stealth entries depend on." },
+        { "when": {}, "points": -2, "explanation": "Tracking reduces the value of map angles in general." }
+      ],
+      "mechanisms": ["reveal"],
+      "gameplay": ["Break line of sight before entering", "Vary timing instead of relying on an angle"],
+      "confidence": "medium"
+    },
+    {
+      "id": "enemy-wall-control",
+      "name": "Wall segmentation",
+      "category": "enemy_anti_dive_overlap",
+      "appliesTo": "enemy",
+      "require": { "tags": ["mobility-denial"], "minCount": 2 },
+      "effects": [
+        { "when": { "candidateTags": ["committed"] }, "points": -5, "explanation": "Walls segment the map into rooms the dive cannot cross cleanly." },
+        { "when": { "candidateTags": ["aerial"] }, "points": -2, "explanation": "Walls deny ground routes but not most aerial routes." }
+      ],
+      "mechanisms": ["mobility-denial"],
+      "gameplay": ["Play through the un-walled side", "Do not let the wall split you from follow-up"],
+      "confidence": "medium"
+    },
+    {
+      "id": "enemy-no-anti-dive",
+      "name": "No meaningful anti-dive",
+      "category": "enemy_opportunity",
+      "appliesTo": "enemy",
+      "require": { "minCount": 2 },
+      "condition": { "excludeTags": ["cc", "deployable", "invulnerability", "barrier", "mobility-denial"] },
+      "effects": [
+        { "when": { "candidateTags": ["committed"] }, "points": 10, "explanation": "The enemy lineup has no reliable answer to a committed dive, so its usual risk is largely removed." },
+        { "when": {}, "points": 5, "explanation": "The enemy lineup is dive-friendly in general." }
+      ],
+      "mechanisms": [],
+      "gameplay": ["Play aggressive, take the free engage"],
+      "confidence": "medium"
+    },
+    {
+      "id": "enemy-squishy-backline",
+      "name": "Exposed support line",
+      "category": "enemy_opportunity",
+      "appliesTo": "enemy",
+      "require": { "roles": ["Strategist"], "minCount": 2 },
+      "effects": [
+        { "when": { "candidateTags": ["committed", "burst"] }, "points": 6, "explanation": "Two or more supports give a burst diver viable targets even if the peel is good." },
+        { "when": {}, "points": 3, "explanation": "Multiple supports widen the assassination surface." }
+      ],
+      "mechanisms": [],
+      "gameplay": ["Trade a support for a support if the dive is even", "Vary which support you threaten"],
+      "confidence": "medium"
+    },
+    {
+      "id": "enemy-tank-wall",
+      "name": "Double tank frontline",
+      "category": "enemy_opportunity",
+      "appliesTo": "enemy",
+      "require": { "roles": ["Vanguard"], "minCount": 2 },
+      "effects": [
+        { "when": { "candidateTags": ["tank-shred"] }, "points": 8, "explanation": "Two tanks reward a tank-shred diver that can find value on the frontline." },
+        { "when": { "candidateTags": ["assassin"] }, "points": -2, "explanation": "A heavy frontline means the backline sits deeper." }
+      ],
+      "mechanisms": [],
+      "gameplay": ["Consider grinding the frontline instead of forcing the backline"],
+      "confidence": "medium"
+    },
+    {
+      "id": "ally-coordinated-dive",
+      "name": "Coordinated dive package",
+      "category": "ally_synergy",
+      "appliesTo": "ally",
+      "require": { "tags": ["dive"], "minCount": 2, "excludeSelf": true },
+      "effects": [
+        { "when": { "candidateTags": ["committed", "coordinated-dive"] }, "points": 8, "explanation": "Two or more allied divers split defensive cooldowns, which is worth more than any single strategic pick." },
+        { "when": { "candidateTags": ["flexible"] }, "points": 4, "explanation": "A dive package forces cooldowns this character can then convert from range." }
+      ],
+      "mechanisms": [],
+      "gameplay": ["Synchronize the engage", "Do not dive alone into a fight your allies started"],
+      "confidence": "medium"
+    },
+    {
+      "id": "ally-no-dive-support",
+      "name": "Passive allied lineup",
+      "category": "ally_synergy",
+      "appliesTo": "ally",
+      "require": { "tags": ["dive"], "maxCount": 0 },
+      "condition": { "allyCountMin": 2 },
+      "effects": [
+        { "when": { "candidateTags": ["committed"] }, "points": -5, "explanation": "No allied diver means your commit has no follow-up and the enemy can focus you." }
+      ],
+      "mechanisms": [],
+      "gameplay": ["Play for picks and resets, not for extended commits"],
+      "confidence": "medium"
+    },
+    {
+      "id": "ally-healing-stack",
+      "name": "Healing and sustain",
+      "category": "ally_synergy",
+      "appliesTo": "ally",
+      "require": { "roles": ["Strategist"], "minCount": 2 },
+      "effects": [
+        { "when": { "candidateTags": ["committed"] }, "points": 5, "explanation": "Two supports behind a dive cover the exit, which raises the value of committing." },
+        { "when": {}, "points": 3, "explanation": "Sustain support makes aggressive angles viable." }
+      ],
+      "mechanisms": [],
+      "gameplay": ["Play the aggressive angle while healing is available"],
+      "confidence": "medium"
+    },
+    {
+      "id": "ally-peel-stack",
+      "name": "Allied peel and barriers",
+      "category": "ally_synergy",
+      "appliesTo": "ally",
+      "require": { "tags": ["barrier", "peel"], "minCount": 2 },
+      "effects": [
+        { "when": {}, "points": 4, "explanation": "Allied peel tools make the risky exit far less risky." }
+      ],
+      "mechanisms": [],
+      "gameplay": ["Coordinate the exit with the peel cooldown"],
+      "confidence": "medium"
+    },
+    {
+      "id": "ally-no-peel",
+      "name": "No peel support",
+      "category": "ally_synergy",
+      "appliesTo": "ally",
+      "require": { "tags": ["barrier", "peel", "cc"], "minCount": 0 },
+      "condition": { "allyCountMin": 2 },
+      "effects": [
+        { "when": { "candidateTags": ["committed"] }, "points": -3, "explanation": "With no peel behind you, a failed commit is a death rather than a reset." }
+      ],
+      "mechanisms": [],
+      "gameplay": ["Reset early", "Take the sure pick instead of the deep dive"],
+      "confidence": "medium"
+    },
+    {
+      "id": "enemy-hypermobile",
+      "name": "Hyper-mobile enemy lineup",
+      "category": "enemy_opportunity",
+      "appliesTo": "enemy",
+      "require": { "tags": ["aerial", "clean-disengage"], "minCount": 3 },
+      "effects": [
+        { "when": { "candidateTags": ["committed"] }, "points": -3, "explanation": "Mobile targets are hard to confirm and often trade back." },
+        { "when": { "candidateTags": ["anti-air"] }, "points": 6, "explanation": "Their mobility is exactly what this character exists to punish." }
+      ],
+      "mechanisms": [],
+      "gameplay": ["Punish the landing rather than chasing"],
+      "confidence": "medium"
+    },
+    {
+      "id": "enemy-glass-cannon",
+      "name": "Fragile enemy damage line",
+      "category": "enemy_opportunity",
+      "appliesTo": "enemy",
+      "require": { "roles": ["Duelist"], "minCount": 3 },
+      "condition": { "excludeTags": ["brawler", "sustain-duelist"] },
+      "effects": [
+        { "when": { "candidateTags": ["committed"] }, "points": 6, "explanation": "Three fragile damage dealers mean any successful entry is a confirmed kill." }
+      ],
+      "mechanisms": [],
+      "gameplay": ["Take the fastest kill, not the highest-value one"],
+      "confidence": "low"
+    }
+  ]
+}

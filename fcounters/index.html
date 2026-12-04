@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="description" content="Marvel Rivals dive counter-pick assistant: recommends the dive DPS that maximizes enjoyment while staying competitive." />
+  <title>Marvel Rivals — Dive Counter-Pick Assistant</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to recommendations</a>
+  <header class="app-header">
+    <div class="app-brand">
+      <span class="app-logo" aria-hidden="true">MR</span>
+      <div class="app-brand-text">
+        <h1>Dive Counter-Pick Assistant</h1>
+        <p class="app-brand-sub">Marvel Rivals &middot; <span id="meta-season">season loading</span> &middot; <span id="meta-patch">patch unknown</span></p>
+      </div>
+    </div>
+    <div class="app-header-actions">
+      <div class="mode-switch" role="group" aria-label="Recommendation mode">
+        <button type="button" class="mode-btn" data-action="set-mode" data-mode="fun">Max Fun</button>
+        <button type="button" class="mode-btn" data-action="set-mode" data-mode="balanced">Balanced</button>
+        <button type="button" class="mode-btn" data-action="set-mode" data-mode="competitive">Max Competitive</button>
+      </div>
+      <button type="button" class="btn btn-ghost" data-action="toggle-advanced" aria-expanded="false">Settings</button>
+      <button type="button" class="btn btn-ghost" data-action="toggle-dataset" aria-expanded="false">Dataset</button>
+    </div>
+  </header>
+
+  <div class="app-banner" id="app-banner" hidden></div>
+  <div class="app-banner" id="protocol-banner" hidden></div>
+
+  <main id="main" class="app-main">
+    <section class="panel panel-config" aria-labelledby="config-title">
+      <div class="panel-head">
+        <h2 id="config-title">Match configuration</h2>
+        <span class="panel-hint">Every field is optional. Unknown inputs are not treated as unfavorable.</span>
+      </div>
+      <div class="config-grid">
+        <label class="field">
+          <span class="field-label">Map</span>
+          <select id="field-map" data-action="set-map">
+            <option value="">Unknown / not selected</option>
+          </select>
+        </label>
+        <label class="field">
+          <span class="field-label">Game mode</span>
+          <select id="field-mode" data-action="set-mode-id">
+            <option value="neutral">Unknown / neutral</option>
+          </select>
+        </label>
+        <label class="field">
+          <span class="field-label">Side</span>
+          <select id="field-side" data-action="set-side">
+            <option value="neutral">Neutral / unknown</option>
+            <option value="attack">Attack</option>
+            <option value="defense">Defense</option>
+          </select>
+        </label>
+        <label class="field">
+          <span class="field-label">Rank</span>
+          <select id="field-rank" data-action="set-rank">
+            <option value="">Not selected</option>
+          </select>
+        </label>
+        <label class="field">
+          <span class="field-label">Current hero</span>
+          <select id="field-current" data-action="set-current-hero">
+            <option value="">Not selected</option>
+          </select>
+        </label>
+        <div class="field">
+          <span class="field-label">Banned heroes <span class="field-count" id="ban-count">0</span></span>
+          <button type="button" class="btn btn-outline" data-action="open-selector" data-target="ban">Choose bans</button>
+          <div class="ban-chips" id="ban-chips"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="teams" aria-labelledby="teams-title">
+      <h2 id="teams-title" class="sr-only">Team compositions</h2>
+      <div class="panel panel-team panel-enemy">
+        <div class="panel-head">
+          <h2>Enemy team <span class="counter" id="enemy-counter">0/6</span></h2>
+          <span class="panel-hint">Zero to six. One hero is enough for a recommendation.</span>
+        </div>
+        <div class="team-grid team-grid-enemy" id="enemy-slots"></div>
+      </div>
+      <div class="panel panel-team panel-ally">
+        <div class="panel-head">
+          <h2>Allied team <span class="counter" id="ally-counter">0/5</span></h2>
+          <span class="panel-hint">Excludes you. Any composition, no role enforcement.</span>
+        </div>
+        <div class="team-grid team-grid-ally" id="ally-slots"></div>
+      </div>
+    </section>
+
+    <section class="panel panel-analysis" aria-labelledby="analysis-title">
+      <div class="panel-head">
+        <h2 id="analysis-title">Composition read</h2>
+        <span class="panel-hint" id="coverage-note"></span>
+      </div>
+      <div class="analysis-body" id="analysis-body"></div>
+    </section>
+
+    <section class="results" aria-labelledby="results-title">
+      <div class="results-head">
+        <h2 id="results-title">Recommendations</h2>
+        <div class="results-meta" id="results-meta"></div>
+      </div>
+      <div class="top-picks" id="top-picks"></div>
+      <div class="ranking" id="ranking"></div>
+    </section>
+
+    <section class="panel panel-explorer" aria-labelledby="explorer-title">
+      <div class="panel-head">
+        <h2 id="explorer-title">Matchup explorer</h2>
+        <button type="button" class="btn btn-outline" data-action="toggle-explorer" aria-expanded="false">Open explorer</button>
+      </div>
+      <div id="explorer-body"></div>
+    </section>
+
+    <section class="panel panel-tier" aria-labelledby="tier-title">
+      <div class="panel-head">
+        <h2 id="tier-title">Create your own hero matchup tier list</h2>
+        <button type="button" class="btn btn-outline" data-action="toggle-tier" aria-expanded="false">Open tier list</button>
+      </div>
+      <p class="panel-hint">Pick a hero you play on the left, list the heroes it is good into on the right, then pivot the axes so countered heroes move left and their counters move right. Sort by who counters the most or who gets countered the most. Stored in this browser; export/import as JSON.</p>
+      <div id="tier-body"></div>
+    </section>
+
+    <section class="panel panel-swap" aria-labelledby="swap-title">
+      <div class="panel-head">
+        <h2 id="swap-title">Counter-swap assistant</h2>
+        <span class="panel-hint">Decision flow from the actual selected composition, not a fixed counter circle.</span>
+      </div>
+      <div id="swap-body"></div>
+    </section>
+
+    <section class="panel panel-advanced" id="advanced-panel" aria-labelledby="advanced-title" hidden>
+      <div class="panel-head">
+        <h2 id="advanced-title">Advanced settings</h2>
+        <span class="panel-hint">Weights are starting estimates, not validated statistics.</span>
+      </div>
+      <div class="advanced-body">
+        <div class="advanced-col">
+          <h3>Scoring weights</h3>
+          <div id="weight-controls"></div>
+          <button type="button" class="btn btn-outline" data-action="reset-weights">Reset weights to dataset defaults</button>
+        </div>
+        <div class="advanced-col">
+          <h3>Preferences</h3>
+          <div id="preference-controls"></div>
+          <div class="advanced-note">Preference edits are saved to LocalStorage and override the dataset defaults.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel panel-dataset" id="dataset-panel" aria-labelledby="dataset-title" hidden>
+      <div class="panel-head">
+        <h2 id="dataset-title">Dataset management</h2>
+        <span class="panel-hint">Edits persist in LocalStorage. Exports download JSON; project files are never modified.</span>
+      </div>
+      <div id="dataset-body"></div>
+    </section>
+  </main>
+
+  <div class="selector-overlay" id="selector-overlay" hidden>
+    <div class="selector-panel" role="dialog" aria-modal="true" aria-labelledby="selector-title-a11y">
+      <h2 id="selector-title-a11y" class="sr-only">Hero selection</h2>
+      <div id="selector-body"></div>
+    </div>
+  </div>
+
+  <div class="toast-stack" id="toast-stack" aria-live="polite"></div>
+
+  <script>
+    // ES modules and JSON fetches cannot load from file://, which would leave the
+    // selects empty. Explain it plainly instead of failing silently.
+    if (location.protocol === "file:") {
+      var notice = document.getElementById("protocol-banner");
+      notice.hidden = false;
+      notice.className = "app-banner app-banner-error";
+      notice.innerHTML = "<span><strong>This page must be served over HTTP.</strong> Opening the file directly blocks ES modules and the JSON dataset, so the selectors stay empty. In this folder run <code>python3 -m http.server 8000</code> (or <code>npx serve</code>) and open <code>http://localhost:8000</code>.</span>";
+      document.documentElement.dataset.protocolBlocked = "true";
+    }
+  </script>
+  <script type="module" src="js/app.js"></script>
+  <noscript>
+    <p class="noscript">This assistant needs JavaScript enabled. It runs entirely in your browser with no backend.</p>
+  </noscript>
+</body>
+</html>

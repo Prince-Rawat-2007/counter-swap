@@ -1,0 +1,104 @@
+/* Tablet */
+@media (max-width: 1120px) {
+  .teams { grid-template-columns: minmax(0, 1fr); }
+  .team-grid-ally { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .top-picks { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+  .selector-filter-row { grid-template-columns: minmax(0, 1fr); }
+  .pref-row { grid-template-columns: 30px minmax(0, 1.4fr) minmax(0, 1fr) minmax(0, 1fr); }
+  .pref-row .pref-slider:nth-of-type(n+2) { grid-column: span 1; }
+}
+
+/* Small tablet / large phone */
+@media (max-width: 860px) {
+  .app-header { gap: 0.6rem; padding: 0.7rem 0.9rem; }
+  .app-main { padding: 0.8rem 0.9rem 3rem; }
+  .team-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .team-grid-ally { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .rec-score-value { font-size: 1.25rem; }
+  .score-bar-row { grid-template-columns: 6.6rem minmax(0, 1fr) 2.1rem 2.3rem; }
+  .selector-panel { padding: 0.7rem; }
+  .hero-grid { grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); }
+  .rank-row-main { grid-template-columns: 1.4rem 30px minmax(0, 1fr) auto 2.6rem; }
+  .rank-roles { display: none; }
+  .pref-row { grid-template-columns: 30px minmax(0, 1fr) minmax(0, 1fr); }
+  .pref-row .btn-sm { grid-column: span 1; }
+}
+
+/* Phone */
+@media (max-width: 620px) {
+  body { font-size: 13.5px; }
+  .app-header { position: static; }
+  .app-brand-sub { font-size: 0.66rem; }
+  .mode-switch { width: 100%; }
+  .mode-btn { flex: 1 1 auto; text-align: center; }
+  .app-header-actions { width: 100%; }
+  .config-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .team-grid,
+  .team-grid-ally { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .team-slot-remove { opacity: 1; }
+  .top-picks { grid-template-columns: minmax(0, 1fr); }
+  .rec-head { grid-template-columns: auto auto minmax(0, 1fr); row-gap: 0.35rem; }
+  .rec-score { grid-column: 1 / -1; align-items: flex-start; flex-direction: row; gap: 0.45rem; flex-wrap: wrap; }
+  .rec-score-value { font-size: 1.15rem; }
+  .score-bar-row { grid-template-columns: 5.6rem minmax(0, 1fr) 1.9rem; }
+  .score-bar-weight { display: none; }
+  .analysis-row { flex-direction: column; gap: 0.2rem; }
+  .analysis-row-label { min-width: 0; }
+  .rank-row-main { grid-template-columns: 1.2rem 26px minmax(0, 1fr) 2.4rem; gap: 0.35rem; }
+  .rank-row-main .grade-chip { display: none; }
+  .swap-grid { grid-template-columns: minmax(0, 1fr); }
+  .swap-flow { grid-template-columns: minmax(0, 1fr); }
+  .dataset-grid,
+  .dataset-editor,
+  .advanced-body { grid-template-columns: minmax(0, 1fr); }
+  .pref-row { grid-template-columns: 26px minmax(0, 1fr); }
+  .pref-row .pref-slider,
+  .pref-row .btn-sm { grid-column: 2; }
+  .selector-overlay { padding: 0.4rem; }
+  .selector-panel { max-height: 94vh; }
+  .hero-grid { grid-template-columns: repeat(auto-fill, minmax(88px, 1fr)); }
+  .hero-card-name { font-size: 0.68rem; }
+  .hero-card-badges .badge { font-size: 0.55rem; padding: 0.02rem 0.22rem; }
+  .toast-stack { left: 0.6rem; right: 0.6rem; max-width: none; }
+}
+
+/* Very small phones */
+@media (max-width: 400px) {
+  .config-grid { grid-template-columns: minmax(0, 1fr); }
+  .team-grid,
+  .team-grid-ally { grid-template-columns: minmax(0, 1fr); }
+  .hero-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+
+/* High contrast / light fallback */
+@media (prefers-contrast: more) {
+  :root {
+    --border: #3a425e;
+    --border-strong: #556189;
+    --text-dim: #c8d0e6;
+    --text-faint: #9aa4c2;
+  }
+}
+
+/* Custom tier list */
+@media (max-width: 860px) {
+  .tier-builder { grid-template-columns: minmax(0, 1fr); }
+  .tier-transfer { margin-left: 0; }
+}
+
+@media (max-width: 620px) {
+  .tier-controls { align-items: stretch; }
+  .tier-sort { min-width: 0; width: 100%; }
+  .tier-pivot, .tier-transfer { width: 100%; }
+  .tier-transfer .btn { flex: 1 1 auto; }
+  .tier-row-metrics { display: none; }
+}

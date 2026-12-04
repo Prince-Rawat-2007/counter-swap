@@ -1,0 +1,244 @@
+{
+  "app": "marvel-rivals-matchup-list",
+  "version": 3,
+  "exportedAt": "2026-12-04T08:32:51.778Z",
+  "rows": [
+    {
+      "hero": "psylocke",
+      "counters": [
+        "the-thing",
+        "peni-parker",
+        "namor",
+        "mister-fantastic",
+        "rogue",
+        "emma-frost",
+        "gorr",
+        "hulk",
+        "thor",
+        "rocket",
+        "jeff",
+        "cloak-dagger",
+        "invisible-woman",
+        "devil-dinosaur"
+      ]
+    },
+    {
+      "hero": "star-lord",
+      "counters": [
+        "the-thing",
+        "peni-parker",
+        "namor",
+        "mister-fantastic",
+        "rogue",
+        "emma-frost",
+        "gorr",
+        "hulk",
+        "thor",
+        "rocket",
+        "jeff",
+        "devil-dinosaur"
+      ]
+    },
+    {
+      "hero": "black-panther",
+      "counters": [
+        "rocket",
+        "jeff",
+        "invisible-woman"
+      ]
+    },
+    {
+      "hero": "black-cat",
+      "counters": [
+        "winter-soldier",
+        "rocket",
+        "jeff",
+        "invisible-woman",
+        "thor"
+      ]
+    },
+    {
+      "hero": "spider-man",
+      "counters": [
+        "iron-man",
+        "human-torch",
+        "storm",
+        "ultron",
+        "rocket",
+        "jeff"
+      ]
+    },
+    {
+      "hero": "daredevil",
+      "counters": [
+        "winter-soldier",
+        "scarlet-witch",
+        "cloak-dagger",
+        "invisible-woman",
+        "jeff",
+        "deadpool"
+      ]
+    },
+    {
+      "hero": "gorr",
+      "counters": [
+        "hulk",
+        "thor",
+        "mister-fantastic",
+        "devil-dinosaur",
+        "scarlet-witch",
+        "cloak-dagger",
+        "jeff"
+      ]
+    },
+    {
+      "hero": "magik",
+      "counters": [
+        "scarlet-witch",
+        "winter-soldier",
+        "cloak-dagger",
+        "jeff",
+        "deadpool"
+      ]
+    },
+    {
+      "hero": "iron-fist",
+      "counters": [
+        "iron-man",
+        "human-torch",
+        "storm",
+        "ultron",
+        "jeff"
+      ]
+    },
+    {
+      "hero": "human-torch",
+      "counters": [
+        "the-thing",
+        "peni-parker",
+        "mister-fantastic",
+        "rogue",
+        "hulk",
+        "thor",
+        "gorr",
+        "emma-frost",
+        "devil-dinosaur"
+      ]
+    },
+    {
+      "hero": "scarlet-witch",
+      "counters": [
+        "nightcrawler",
+        "iron-man",
+        "human-torch",
+        "storm",
+        "ultron",
+        "rocket",
+        "jeff"
+      ]
+    },
+    {
+      "hero": "venom",
+      "counters": [
+        "rocket",
+        "jeff",
+        "cloak-dagger",
+        "scarlet-witch"
+      ]
+    },
+    {
+      "hero": "captain-america",
+      "counters": [
+        "winter-soldier",
+        "rocket",
+        "jeff",
+        "cloak-dagger",
+        "namor"
+      ]
+    },
+    {
+      "hero": "rogue",
+      "counters": [
+        "mister-fantastic",
+        "gorr",
+        "thor",
+        "hulk",
+        "scarlet-witch",
+        "deadpool"
+      ]
+    },
+    {
+      "hero": "hulk",
+      "counters": [
+        "iron-man",
+        "human-torch",
+        "storm",
+        "ultron",
+        "rocket",
+        "jeff",
+        "scarlet-witch"
+      ]
+    },
+    {
+      "hero": "angela",
+      "counters": [
+        "iron-man",
+        "human-torch",
+        "storm",
+        "ultron",
+        "rocket",
+        "jeff",
+        "cloak-dagger"
+      ]
+    }
+  ],
+  "custom": {
+    "dive": [
+      "angela",
+      "black-cat",
+      "black-panther",
+      "captain-america",
+      "daredevil",
+      "gorr",
+      "human-torch",
+      "iron-fist",
+      "magik",
+      "psylocke",
+      "spider-man",
+      "star-lord",
+      "venom",
+      "hulk",
+      "rogue",
+      "scarlet-witch"
+    ],
+    "antiDive": [
+      "cloak-dagger",
+      "devil-dinosaur",
+      "elsa-bloodstone",
+      "emma-frost",
+      "gambit",
+      "gorr",
+      "hulk",
+      "invisible-woman",
+      "mister-fantastic",
+      "namor",
+      "nightcrawler",
+      "peni-parker",
+      "rocket",
+      "rogue",
+      "scarlet-witch",
+      "storm",
+      "the-thing",
+      "thor",
+      "ultron",
+      "white-fox",
+      "winter-soldier",
+      "angela",
+      "iron-man",
+      "jeff",
+      "human-torch",
+      "deadpool"
+    ]
+  },
+  "iconSet": "lord"
+}

@@ -1,0 +1,150 @@
+{
+  "version": 2,
+  "notes": "preferenceScore is 0-100. Tier order is strict inside Tier 1 and flat across Tier 2 except the stated Psylocke edge.",
+  "defaults": {
+    "primaryPool": [
+      "black-panther",
+      "daredevil",
+      "psylocke",
+      "black-cat"
+    ],
+    "preferredMode": "balanced",
+    "favorites": [
+      "black-panther",
+      "daredevil",
+      "psylocke"
+    ],
+    "proficiency": {},
+    "ultimateCharge": {}
+  },
+  "heroPreferences": [
+    {
+      "heroId": "black-panther",
+      "tier": 1,
+      "tierLabel": "Main",
+      "preferenceScore": 100,
+      "order": 1,
+      "notes": "Highest preference: prioritize whenever reasonably viable."
+    },
+    {
+      "heroId": "daredevil",
+      "tier": 1,
+      "tierLabel": "Main",
+      "preferenceScore": 88,
+      "order": 2,
+      "notes": "Strong second preference; flexible brawler."
+    },
+    {
+      "heroId": "black-cat",
+      "tier": 1,
+      "tierLabel": "Main",
+      "preferenceScore": 74,
+      "order": 3,
+      "notes": "Additional situational option rather than a core pool pick."
+    },
+    {
+      "heroId": "spider-man",
+      "tier": 1,
+      "tierLabel": "Main",
+      "preferenceScore": 70,
+      "order": 4,
+      "notes": "High enjoyment, high variance."
+    },
+    {
+      "heroId": "psylocke",
+      "tier": 2,
+      "tierLabel": "Secondary",
+      "preferenceScore": 55,
+      "order": 5,
+      "notes": "Slightly preferred over Star-Lord; comfortable primary pool pick."
+    },
+    {
+      "heroId": "star-lord",
+      "tier": 2,
+      "tierLabel": "Secondary",
+      "preferenceScore": 50,
+      "order": 6,
+      "notes": "Slightly below Psylocke."
+    },
+    {
+      "heroId": "iron-fist",
+      "tier": 2,
+      "tierLabel": "Secondary",
+      "preferenceScore": 50,
+      "order": 7,
+      "notes": "Equal preference band."
+    },
+    {
+      "heroId": "magik",
+      "tier": 2,
+      "tierLabel": "Secondary",
+      "preferenceScore": 50,
+      "order": 8,
+      "notes": "Equal preference band."
+    },
+    {
+      "heroId": "gorr",
+      "tier": 2,
+      "tierLabel": "Secondary",
+      "preferenceScore": 48,
+      "order": 9,
+      "notes": "Equal preference band."
+    },
+    {
+      "heroId": "deadpool",
+      "tier": 3,
+      "tierLabel": "Least preferred",
+      "preferenceScore": 26,
+      "order": 10,
+      "notes": "Slightly preferred over the rest of tier 3."
+    },
+    {
+      "heroId": "human-torch",
+      "tier": 3,
+      "tierLabel": "Least preferred",
+      "preferenceScore": 18,
+      "order": 11,
+      "notes": "Least preferred band. Note: strongest anti-dive breadth in the research despite low enjoyment."
+    },
+    {
+      "heroId": "wolverine",
+      "tier": 3,
+      "tierLabel": "Least preferred",
+      "preferenceScore": 16,
+      "order": 12,
+      "notes": "Least preferred band. Note: excellent into anti-dive Vanguards as a specialist."
+    },
+    {
+      "heroId": "blade",
+      "tier": 3,
+      "tierLabel": "Least preferred",
+      "preferenceScore": 15,
+      "order": 13,
+      "notes": "Least preferred band."
+    },
+    {
+      "heroId": "phoenix",
+      "tier": 3,
+      "tierLabel": "Unranked specialist",
+      "preferenceScore": 20,
+      "order": 14,
+      "notes": "Not in the stated preference tiers. Treated as a neutral specialist until you rank her."
+    },
+    {
+      "heroId": "gambit",
+      "tier": 3,
+      "tierLabel": "Unranked specialist",
+      "preferenceScore": 22,
+      "order": 15,
+      "notes": "Not in the stated preference tiers. Treated as a neutral specialist until you rank him."
+    },
+    {
+      "heroId": "nightcrawler",
+      "tier": 3,
+      "tierLabel": "Unranked specialist",
+      "preferenceScore": 20,
+      "order": 16,
+      "notes": "Not in the stated preference tiers. Treated as a neutral specialist until you rank him."
+    }
+  ]
+}

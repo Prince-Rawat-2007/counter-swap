@@ -1,0 +1,67 @@
+{
+  "version": 3,
+  "game": "Marvel Rivals",
+  "season": "Season 11",
+  "patchVersion": "Season 11 balance patch (13 Nov 2026)",
+  "lastUpdated": "2026-12-03",
+  "datasetVersion": 3,
+  "heroCount": 55,
+  "sources": [
+    "Local research synthesis in chatgpt.md (Season 11, 1 Dec 2026), which itself cites Counterwatch-style fight-outcome ratings and large ranked samples.",
+    "Hero identities, roles, ability mechanics and Season 11 changes are taken from that synthesis.",
+    "Trait and threat values remain analytical estimates on a 0-5 scale, NOT official statistics.",
+    "Pairwise matchup scores are a synthesis of third-party fight-outcome data and mechanical analysis, not NetEase ground truth."
+  ],
+  "dataPolicy": {
+    "verifiedMechanicalInteractions": "Ability types and Season 11 changes follow the research synthesis.",
+    "coachingObservations": "Embedded in diveNotes/antiDiveNotes and the reason/coordination fields.",
+    "communityOpinions": "Flagged with dataConfidence 'community' or 'theoretical'.",
+    "statisticalEvidence": "Matchup scores derive from cited third-party fight-outcome samples (240+ entries); no official win rates are reproduced.",
+    "theoreticalMatchupAnalysis": "Flagged with confidence 'low' where the synthesis is mechanics-based."
+  },
+  "datasetCompleteness": {
+    "diveDpsCovered": 14,
+    "antiDiveHeroesCovered": 20,
+    "researchMatchupEntries": 257,
+    "handAuthoredEntries": 133,
+    "totalMatchupEntries": 390,
+    "synergyPairsAuthored": 106,
+    "compositionRules": 18,
+    "maps": 9,
+    "estimate": "The research-sourced 13 dive DPS x 20 anti-dive matrix is fully authored. Entries outside that matrix (e.g. dive-vs-dive, Gambit, Phoenix) are hand-authored or explicitly UNKNOWN.",
+    "unresearchedAreas": [
+      "Patch-specific damage, healing and exact cooldown numbers (intentionally approximate).",
+      "Statistically verified six-player composition win rates.",
+      "Map-specific per-hero win rates.",
+      "Phoenix, Nightcrawler and the newly added roster (Black Widow, Cyclops, Jubilee) have no research-sourced directional matrix; they rely on derived trait estimates.",
+      "Rank-filtered matchup deltas beyond the qualitative high-rank notes in the research."
+    ]
+  },
+  "rosterCorrections": [
+    {
+      "hero": "Gambit",
+      "change": "Duelist -> Strategist",
+      "source": "Fandom wiki infobox (role = Strategist)"
+    },
+    {
+      "hero": "Ultron",
+      "change": "Removed unsupported Duelist variant; Strategist only",
+      "source": "Fandom wiki infobox (role = Strategist)"
+    },
+    {
+      "hero": "Deadpool",
+      "change": "Roles set to Duelist/Vanguard/Strategist",
+      "source": "Fandom wiki infobox lists all three roles"
+    },
+    {
+      "hero": "Phoenix",
+      "change": "Kept as Duelist; classified as a conditional ranged-hybrid dive",
+      "source": "Fandom wiki infobox (role = Duelist); dive classification is analytical"
+    },
+    {
+      "hero": "Added",
+      "change": "Black Widow (Duelist), Cyclops (Duelist), Jubilee (Strategist), Nightcrawler (Strategist)",
+      "source": "Fandom wiki infobox, previously missing from the roster"
+    }
+  ]
+}
